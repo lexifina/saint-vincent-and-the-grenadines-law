@@ -1,402 +1,387 @@
-5.  Agent's details
+5.	 The signature of the person signing a document and the date of signature shall be placed on
+the last sheet of the document.
+6. The name of a person signing a document shall be legibly written under or beside the
+signature of that person.
+7. An alteration made in a document before it is filed at the Commerce and Intellectual
+Property Office shall be initialed by the person who signs the document in the margin of the
+document opposite to the alteration.
+8. The use of correction fluid on documents is prohibited and such documents will not be
+accepted for filing.
+9. Documents shall be filed in duplicate original.
+10. Documents which pertain to applications under the Act shall be accompanied by an
+authorisation of agent form in the form prescribed in Form 2 of Schedule 6.
+
+SCHEDULE 4
+
+COSTS, EXPENSES AND ALLOWANCE
+
+PART 1
+
+COSTS
+
+Column 1 Column 2 Column 3
+Item Matter Amount
+1 Notice of opposition $180
+2 Evidence in support $480
+3 Receiving and perusing notice of opposition $100
+4 Receiving and perusing evidence in support $100
+5 Evidence in answer $300
+6 Receiving and perusing evidence in answer $150
+7 Evidence in reply $150
+8 Receiving and perusing evidence in reply $100
+9 Preparation of cases for hearing $300
+10 Attendance at hearing by attorney-at-law $200 per hour
+PART2
+EXPENSES AND ALLOWANCES
+EXPENSES
+1.	 A person who has paid a fee prescribed in these Regulations in relation to proceedings
+before the Registrar may be paid the amount of the fee.
+2.	 A person attending proceedings before the Registrar shall be paid —
+(a) a reasonable amount for allowances for transport between the usual
+place of residence of the person and the place that he or she attends for that purpose;
+and
+(b) if the person is required to be absent overnight from his or her usual place of
+residence-a reasonable amount for allowances up to a daily maximum of $400 for
+meals and accommodation.
+ALLOWANCES
+1.	 A person who, because of his or her professional, scientific or other special skill or
+knowledge, is summoned to appear as a witness before the Registrar shall be paid—
+(a)	 if the person is remunerated in his or her occupation by wages, salary or fees-an
+amount equal to the amount of wages, salary or fees not aid to the person because of
+his or her attendance for that purpose; and
+(b)	 in any other ease-an amount of not less than $100, or more than $500, for each day
+on which he or she so attends.
+2. A person summoned to appear as a witness, other than a witness referred to in clause 3,
+before the Registrar shall be paid —
+(a)	 if the person is remunerated in his or her occupation by wages, salary or fees-an
+amount equal to the amount of wages, salary or fees not paid to the person because
+of his or her attendance for that purpose; and
+(b)	 in any other case-an amount of not less than $60, or more than $100, for each day on which
+he or she so attends.
+
+SCHEDULE 5
+
+(regulation 96)
+FEES
+ITEM	 MATTER
+1	 Filing an application to register a trade mark / certification /
+defensive or collective trade mark in respect of:
+(a) goods or services in a single prescribed class
+(b) goods and/or services in more than 1 prescribed class
+2	 Filing of divisional application
+3	 Filing of an application to register 2 or more trade marks as a
+series under section 32
+4	 Additional fee for filing application under item 1,2, or 3 if a
+representation of the mark exceeds 8cm x 8cm or 3” x 3”
+5 Request for deferment of acceptance of an application
+6 Request for expedited examination of application for
+registration of a trade mark
+7 Filing of any notice of opposition
+8 Filing of application for extension of period or time:
+(a)	 for each month or part of a month for which the
+extension is sought
+ (b) additional fee if application or request is filed after the
+end of the period or time to extend
+9 Filing of notice or evidence in opposition proceedings
+10 Certificate of registration of trade mark
+11 Publication/Gazette fee
+ (a) word mark up to 2 classes
+ for each additional class
+ (b) combined marks up to 2 classes
+ for each additional class
+ (c) logos up to 2 classes
+ for each additional class
+FEES
+$100.00
+$100.00 for the first
+class and $50.00 for
+each additional
+class
+$100.00 for each
+class
+$200.00 in respect
+of 2 trade marks
+plus $50.00 for
+each additional
+mark of the series
+$65.00 per
+application
+$50.00
+$40.00
+$200.00
+$50.00
+$100.00
+$60.00
+$100.00
+$100.00
+$100.00
+$125.00
+$100.00
+$200.00
+$100.00
+12 Renewal of registration of trade mark in respect of:
+ (a) goods or services in a single prescribed class $100.00
+(b) goods and/or services in more than 1 prescribed class $100.00 plus
+$20.00 for each
+additional class
+13 Additional fee on renewal of registration of trade mark where
+request is made within 12 months after the expiry date
+in addition to fees
+in 12(a) and 12(b),
+$25.00 for each
+class and for each
+month or part of a
+month after the
+expiry date
+14 Application for amendment of trade mark application before or
+after publication of notice of application $50.00
+15 Application for amendment of Register $80.00 per mark
+Application for amendment of documents other than
+application for registration of trade mark
+Filing authorisation of agent
+$40.00
+(a) first filing $5.00
+(b) if already filed
+Application for cancellation of a mark
+$2.00
+$50.00
+Filing an application for recording of assignment or
+transmission of trade mark
+Application to record a claim to an interest in or a right in
+respect of a trade mark
+Request for an amendment or cancellation of recorded
+particulars of a claim to an interest in, or a right in respect of a
+trade mark
+Filing a copy of rules governing use of a certification trade
+mark
+Filing evidence supporting an application for registration of a
+defensive trade mark
+Request for hearing
+Attendance at hearing
+$100.00 per mark
+$100.00
+$80.00
+$80.00
+$80.00
+$200.00
+$50.00
+26 Withdrawal of an application, notice or request $20.00
+27 Request for change of address of registered owner $50.00 per mark
+28 Request for change of name of registered owner $50.00 per mark
+29 Filing of application for costs $25.00
+30 Taxation of costs $60.00
+31 Certified copy of a certificate of registration $20.00
+32 Certified copy of a document other than a certificate of $10.00
+registration
+33 Uncertified photographic copy of document $1.00 per page
+34 Filing of any document for which a fee is not provided $20.00
+35 Search $2.00 for each file
+36 Request for Certificate in relation to an entry or matter under $30.00
+regulation 108(18) and (19)
+
+ SCHEDULE 6
+
+(regulations 6;109)
+ FORMS
+FORM 1
+APPLICATION FOR REGISTRATION OF A TRADE MARK
+(reproduction of mark should not exceed 8cm x 8cm or 3in x 3in)
+Please refer to the notes for the completion of this form.
+Trade Marks Act 2003: Section 13 and Parts 18, 19 & 20
+
+1. Indicate if this application is for
+(i) a trade mark
+(ii) a collective trade mark
+(iii) a certification trade mark
+(iv) a defensive trade mark
+2. The applicant claims to be the owner of the trade mark and
+(i) is using or intends to use the trade mark
+(ii) has authorised or intends to authorise another
+person to use the trade mark
+(iii) intends to assign the trade mark to a body corporate
+3. Representation of trade mark
+4. State “Yes” here if the trade mark is a word or words
+without any particular form of presentation
+5. If the mark contains or consists of a sign that is a colour,
+shape, an aspect of packaging, sound or any combination
+of those elements, give concise and accurate description
+of trade mark
+6. If the application is for a series of marks indicate how
+many in the series
+
+7. If this application claims priority
+indicate the priority date(s) claimed, the
+country and the number
+Date of filing Country Number
+8. Certified copy of application
+of which priority is claimed
+Is attached
+Will be furnished within 6 months
+9. Translation of certified copy
+Is attached
+Will be furnished within
+1 month of the filing date
+10. Specification of goods or services
+List the classes in consecutive order and list
+alongside each class the goods or services
+appropriate to that class
+Class
+number
+List of goods / services
+11. If colour(s) claimed, as feature of
+the mark, indicate and state colour(s) claimed
+12. Indicate any limitation or
+disclaimers
+13. Full name and address
+of applicant
+14. Full name and address of agent
+
+15. Authorisation of Agent
+is attached
+ Yes No
+16. The mark is 3 dimensional
+Reproduction of the mark
+in black and white is attached
+Reproduction of the mark
+in colour is attached
+17. State the number of sheets
+attached to this application
+Dated this day of 20
+Signature: ___________________________
+Agent
+Notes: 1. If your answer to any item of this form is too lengthy to fit in the space provided, the
+information may be given on annexed sheets, numbered consecutively and incorporated by
+reference using the words “The annexed schedule to item (insert item number) is
+incorporated in this form” or words to such effect. The number of additional sheets used is
+to be noted at item 17 of the form.
+2. Applications must be accompanied by 6 representations of the mark for which
+registration is sought.
+For Official Use only:
+Mark type: Word only
+ Word and device
+ Device only
+
+FORM 2
+
+(regulation 108(1))
+AUTHORISATION OF AGENT
+(Trade Marks Act 2003: Section 174)
+I/We1 2
+have appointed3
+of 4
+to act as my/our1
+ agent in relation to5
+1. Application for registration and post registration matters relating to the following trade
+mark(s):
+2. Opposition proceedings relating to the following trade mark(s):
+3. The following application(s) or registration(s) in relation to the following registered
+mark(s):
+4. Registration of and other proceedings in relation to all trade marks in which we may
+now or hereafter have any right or interest.
+I/We1
+ request that all notices, requisitions and communications relating thereto be sent to the
+agent at the above address.
+I/We1
+ hereby revoke all previous authorisations, if any, in respect of the same matter or
+proceeding.
+I/We1
+ hereby declare that I am/we are1 6
+Dated this day of 20 .
+
+Signature7
+:………...……………………………………………..
+
 Name:
+
 Address:
-6.
-Signature
+ Delete ‘I’ or ‘We’ as appropriate.
+ State full name and registered office address of company or residential address of individual.
+ State full name of agent.
+ State full business address of agent.
+ 5 Check appropriate box and insert trade mark details or in the case of a registered mark, the registration number.
+ State nationality of applicant, e.g. a corporation organised and existing under the laws of [State].
+ To be signed by person or authorised officer of the company appointing the agent .
+
+N.B.: Where the applicant is a company, the authorisation must bear the seal or stamp of the company. The
+
+authorisation must be signed before a Notary Public or other person before whom a statutory declaration may be
+made under the law of the State where it is executed.
+
+FORM 3
+(regulation 22)
+REQUEST TO DIVIDE AN APPLICATION
+((Trade Marks Act 2003: Part 4)
+1. Give details of application to be divided
+2. Is this request to divide the specification
+ of goods or services?
+3. If this request is to divide an application into
+more than two parts, indicate how many parts you
+want it divided into.
+4. Full name and address of applicant
+5. Full name and address of agent
+6. Signature
 Date
-Agent
-day
- month
-     year
-1 Tick appropriate box
+/ /
+Day Month Year
+7. State number of sheets attached to this form
+NOTE: List on a separate sheet (a) the goods or services by class number to be removed to a
+divisional application and (b) representation of the marks which will form part of a divisional
+application.
+You cannot divide a registered trademark.
 
-FORM 7
-(regulation 50(2))
-REQUEST FOR THE RENEWAL OF A TRADEMARK
-(Trade Marks Act 2003: Section 55)
-1.
-Indication that a renewal is sought
-The renewal of the registration identified in the present request is hereby requested.
-2.
-Registration Concerned
-Registration Number:
-3.
-Proprietor
-Name:
-Address:
-4.
-Agent
-Name:
-Address:
-Date:
-/
-/
- day
-month
-year
-Signature:
-Agent
-
-FORM 8
-(regulation 108 (3))
-APPLICATION FOR THE CANCELLATION OR AMENDMENT OF REGISTRATION
-OF A TRADE MARK ON THE REGISTER
-(Trade Marks Act 2003: Sections 61-64)
-1.
-Registration Number(s) and Class number(s) of the marks for which cancellation or
-amendment is sought
-2.
-Full name of registered proprietor
-3.
-Is this application for amendment or cancellation of a mark?1
-Amendment
-Cancellation
-4.
-Details to be amended
-5.
-Agent’s details
-Name
-Address
-Signature
- Date
-Agent
-Day
-Month
-Year
-1 Tick the appropriate box
-
-FORM 9
-(regulation 55)
-APPLICATION FOR THE REMOVAL OF A TRADEMARK FROM THE REGISTER
-(Trade Marks Act 2003: Sections 72)
-1.  Registration Number (s) and Class number(s) of the marks for which removal is sought
-2. Full name of registered proprietor
-3.  Is this application for removal of a mark in respect of?1
-All goods / services
-Some goods / services2
-in respect of which the trademark is registered
-4. Grounds for the Removal applied for
-5.  Agents details
-Name
-Address
-Signature:
-Date
-Agent
- Day Month Year
-1 Tick the appropriate box
-2 List goods/services for which removal of trademark is sought
-
-FORM 10
-(regulation 59)
-APPLICATION FOR RECORDING OF ASSIGNMENT OR
-TRANSMISSION OF TRADE MARK
-(Trade Marks Act 2003: Sections 87-89)
-Registration number(s), Application number(s) and Class number(s) of the trade marks
-concerned and the goods and services for which the trade mark(s) have been used:
-Registration No./Application No.
-Class No.
-Goods or services for which the trade mark has been used and is assigned.
- 1. Full name of current Registered Owner (Assignor)
-Name:
-Address:
- 2. Full name and address of assignee
-Name:
-Address:
-3. Date of Assignment
-/
-/
-4.  Is the applicant the
-Current registered proprietor (Assignor)
-or
-Assignee
-5. Certified copy of evidence of assignment or transmission of trade mark is attached 1
-Yes
-No
-6. Agent's Details
-Name:
-Address:
-7. Signature
-Date
-/
-/
-Agent
- Day
-Month Year
-1 Tick appropriate box
-
-FORM 11
-(regulation 108 (4))
-APPLICATION TO RECORD CLAIMS TO INTEREST IN AND
-RIGHTS IN RESPECT OF A TRADE MARK
-(Trade Marks Act 2003: Section 111(1))
-1. Trade mark Concerned
-Class No.
-Trade Mark No.
-2. Applicant’s Details
+FORM 4
+(regulations 24 (2); 57)
+NOTICE OF OPPOSITION TO
+REGISTRATION/REMOVAL OF TRADE MARK
+(Trade Marks Act 2003: Sections 33(2) & 76)
+1. Number of the application against which opposition is lodged.
+Class(es)
+2. Please give details of the Publication in which the application was advertised.
+Publication Details
+ / /
+day month year
+ Publication Name, Vol. No., Issue No.
+3. Full name and address of opponent
+4. Grounds of Opposition to Registration/Removal:
 (Name)
 (Address)
-(Agent)
-3. Registered Owner
-(Name)
-(Agent)
-4. Particulars of claims to interest in, or to right on respect of trademark
-5. Signature
-Date
-Day
-Day
-   Month
- Month
-Year
-Year
-
-FORM 12
-(regulations 67; 108 (5))
-NOTICE OF OBJECTION TO IMPORTATION
-(Trade Marks Act 2003: Section 111(1))
-TO: Comptroller of Customs & Excise
-I/We1
-of 2
-being the registered owner/authorised user3 of the trademark(s) mentioned in the schedule to this
-Notice under the Trade Marks Act 2003 object to the importation into Saint Vincent and the
-Grenadines of any goods made outside of Saint Vincent and the Grenadines being goods which
-section 112 of the Trade Marks Act 2003 applies and which infringe the trademark.
-I/We hereby give to the Comptroller of Customs and Excise, and his agents, for the purposes of
-section 112(3) of the Trade Marks Act 2003 security in the amount of4
- in respect of
-any liability or expenses that may be incurred by the Comptroller and his agents as a result of
-seizure under section 112 of the Trade Marks Act 2003 of any goods to which this notice relates.
-Dated:
- Day
- Month
-Year
-Signature:
-____________________________________
-Name of Agent:
-Address:
-Contact No.:
-1 Delete the appropriate one
-2 State address
-3 Delete as appropriate
-4 State amount of security given
-
-FORM 13
- (regulation 108 (6))
-REVOCATION OF NOTICE OF OBJECTION TO IMPORTATION
-(Trade Marks Act 2003: Section 111(5))
-To: Comptroller of Customs & Excise
-Re:  Notified trade mark(s)1
-Pursuant to notice dated:
-Day
-Month Year
-I/We2
-of3
-being the registered owner/authorised user4 named in the above notice hereby revokes the said
-notice in relation to the above mentioned trade mark(s)
-Dated:
- day
- month
-year
-Signature:
-____________________________________
-Name of Agent:
-Address:
-Contact No.:
-1 State registration number(s) and names of trade mark(s)
-2 Delete as appropriate and state full name of company or individual
-3 State address
-4 Delete as appropriate
-
-FORM 14
-(regulation 108 (7))
-APPLICATION FOR EXTENSION OF TIME IN WHICH TO BRING ACTION
-(Trade Marks Act 2003: Section 116(1)(b))
-To: The Comptroller of Customs and Excise
-Re:
-Notified Trade Mark
-Pursuant to notice of objection to importation dated
-DD
- MM
-YY
-I/We1
-of2
-being the objector(s) in relation to goods seized pursuant to notice of the Comptroller of Customs
-and Excise dated
-DD
-MM
-YY
-hereby request an extension of time for a period
-days in which to bring the action with
-respect to the infringement of the notified trademark(s). The reason for this request is stated
-hereunder:3
-Dated:
-Day
-Month
-Year
-Signature: _______________________________
-Name of Agent:
-Address:
-Contact No.:
-1 Delete as appropriate and state full name of company or individual
-2 State address
-3 Give full explanation
-
-FORM 15
-(regulations 108(8))
-NOTICE OF SEIZURE OF INFRINGING GOODS
-(Trade Marks Act 2003: Section 113 (a))
-To:
-of
-(Designated owner)
-Notice is hereby given that the undermentioned goods have been seized under Section 116 of the
-Trade Marks Act 2003.
-Dated:
-/
-/
-Day
-Month
-Year
-Signature:
-Comptroller of Customs and Excise
-
-FORM 16
- (regulation 108(9))
-NOTICE OF SEIZURE OF INFRINGING GOODS
-(Trade Marks Act 2003: Section 113 (b))
-To:
-(Objector)
-Notice is hereby given that the undermentioned goods have been seized under Section 112 of the
-Trade Marks Act 2003.
-The designated owner(s) of the goods is/are
-of
-Take notice that the said goods will be released to the designated owner unless you or one of the
-objectors bring an action for infringement of the notified trade mark and give notice under
-section 116(1)(a) of the Trade Marks Act 2003 within 1 month from the date of this notice or if
-the period of notice has been extended under section 116 (1)(b) the extended period.
-Dated: ____________/__________/_____________
-Day
-Month
-Year
-Signature:
-Comptroller of Customs and Excise
-
-FORM 17
-(regulation 108(10))
-NOTICE OF CONSENT TO GOODS BEING FORFEITED TO THE CROWN
-(Trade Marks Act 2003: Section 114)
-To: The Comptroller of Customs and Excise
-I/We8
-of 9
-the designated owner(s) of goods seized pursuant to notice of the Comptroller of Customs and
-Excise dated
-dd
-mm
- yy
-hereby consent to the goods mentioned in the above notice being forfeited to the Crown.
-Dated: ____________/__________/_____________
-Day
-Month
-Year
-Signature: _______________________________
-Name of Agent:
-Address:
-Contact No.:
-8Delete as appropriate and state full name of company or individual
-9State address
-
-FORM 18
-(regulation 108 (11))
-NOTICE OF CONSENT TO THE GOODS BEING
-RELEASED TO THE DESIGNATED OWNER
-(Trade Marks Act 2003: Section 115 (2))
-To: The Comptroller of Customs and Excise
-I/We1
-of2
-being the objector(s) in relation to goods seized pursuant to notice of the Comptroller of Customs
-and Excise dated
-/
-/
-DD
-MM
-YY
-hereby consent to the goods mentioned in the above notice /the goods listed hereunder3 to be
-released to the designated owner
-Dated: ____________/__________/_____________
-Day
- Month
- Year
-Signature: _______________________________
-Name of Agent:
-Address:
-Contact No.:
-1 Delete as appropriate and state the full name of company or individual
-2 State address
-3 If the notice of consent relates to only some of the goods seized and listed in the Notice of the Comptroller, list
-those goods to which the notice of consent applies.
-
-FORM 19
-NOTICE OF ACTION FOR INFRINGEMENT OF NOTIFIED TRADE MARK
-(Trade Marks Act 2003: Section 116(1))
-To: The Comptroller of Customs and Excise
-Re:
-Notified trade mark(s)1
-Pursuant to notice dated
- /
-/
-DD
-MM
-YY
-I/We2
-of3
-being the objector(s) in relation to goods seized pursuant to notice of the Comptroller of Customs
-and Excise dated
-/
-/
-hereby give
-DD
-MM
-YY
-notice that action no.
-has been commenced on
-/
-/
-in4
-with respect to the infringement of the notified mark.
-Dated:
-/
-/
-Day
-Month
-Year
-Signature: _______________________________
-Name of Agent:
-Address:
-Contact No.:
-1 Insert registration number(s) and names
-2 Delete as appropriate and state full name of company or individual
-3 State address
-4 Insert the full name and jurisdiction in which the action has been commenced
-
-FORM 20
-(Regulation 108 (13))
-APPLICATION FOR CONSENT TO ASSIGNMENT OF CERTIFICATION TRADEMARK
-(Trade Marks Act 2003: Section 149)
-To: Commerce & Intellectual Property Office
-1.
-Registration No:
-Class:
-2.
-Registered owner:
+5. Agent’s details
 (Name)
 (Address)
-3.
-Agent
-(Name)
-4.
-Assignee
-(Name)
-(Address)
-5.  The assignee proposes to continue after assignment to apply the same rules governing use of
-the registered certification trademark that the registered owner applies:
-Yes
-No
-6. The assignee proposes to apply the following variation of the rules after the assignment
+(Contact No.)
+ Signature of agent
+Dated this day of , 20 .
+
+________________________________________________
+
+FORM 5
+
+(regulation 40(6))
+NOTICE OF ATTENDANCE
+(Trade Marks Act 2003: Section 35)
+OPPOSITION HEARING
+To: Registrar, Commerce & Intellectual Property
+Take notice that _________________________________________ 1
+ acting by his agent
+intends to appear in opposition proceedings relating to trade mark application (number).
+Dated this day of , 20 .
+ Signature of Agent
+ State name of opponent or applicant as applicable 2
+ State name and address of agent
+
+FORM 6
+(regulation 108(2))
+REQUEST FOR CORRECTION OF CLERICAL ERROR, OR AMENDMENT OF
+APPLICATION OF REGISTRATION OF TRADEMARK AND OTHER DOCUMENTS
+(Trade Marks Act 2003: Sections 43-46)
+1. Application Number or Registration Number (if applicable)
+2.	 Is the application in relation to 1
+A trademark application
+Other document
+3.	 Full name and address of applicant for registration or registered proprietor
+Name:
+Address:
+4. Details to be amended or corrected:
+5.	 Agent's details
+Name:
+Address:
