@@ -1,0 +1,12 @@
+70. Design documents and models
+( l) It is not an infringement of any copyright in a design document or in a model that
+records or embodies a design for anything save for an artistic work or a typeface, to make
+an article to the design or to copy an article made to the design.
+(2) It is not an infringement of any copyright to issue to the public or to include in a
+film, broadcast or cable programme service anything the making of which was, by virtue
+of subsection ( 1 ), not an infringement of that copyright.
+(3) For the purposes of this section-
+"design" means the design of any aspect of the shape or configuration whether
+internal or external, of the whole or part of an article other than surface decoration;
+"design document" means any record of a design, whether in the form of a draw-
+ing, a written description, a photograph, data stored in a computer or otherwise.

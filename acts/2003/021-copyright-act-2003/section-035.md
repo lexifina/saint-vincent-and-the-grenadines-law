@@ -1,0 +1,45 @@
+35. Infringement of right to object to derogatory treatment of work
+(I) For the purposes of this section, "derogatory treatment" has the same meaning
+as that specified in section 14.
+(2) The right conferred on an author and a director by section 13 to object to deroga-
+tory treatment of his work is infringed where the following acts are done in relation to
+that work-
+(a)
+in the case of a literary, dramatic or musical work, the right is infringed by
+a person who--
+(i)
+publishes commercially, performs in public, broadcasts or includes
+in a cable programme service, a derogatory treatment of the work, or
+(ii)
+issues to the public copies of a film or sound recording of or includ-
+ing a derogatory treatment of the work;
+(b)
+in the case of an artistic work, the right is infringed by a person who--
+(i)
+publishes commercially or exhibits in public a derogatory treatment
+of the work, or broadcasts or includes in a cable programme service
+a visual image of a derogatory treatment of the work,
+(ii)
+shows in public a film which includes a visual image of a derogatory
+treatment of the work or issues to the public copies of such film, or
+(iii)
+in the case of a work of architecture in the form of a model for a
+building or in the case of a sculpture or work of craftsmanship issues
+to the public copies of a graphic work representing or of a photo-
+graph of, a derogatory treatment of the work;
+(c)
+paragraph (b) does not apply to a work of architecture in the form of a
+building; but where the author of such a work is identified on the building
+and it is the subject of derogatory treatment, he has the right to require the
+identification to be removed;
+
+CAP. 311
+(d)
+in the case of a film, the right is infringed by a person who-
+(i)
+shows in public, broadcasts or includes in a cable programme service
+a derogatory treatment of the film, or
+(ii)
+issues to the public copies of a derogatory treatment of the film,
+or who, along with the film, plays in public, broadcasts or includes in a cable programme
+service, or issues to the public copies of, a derogatory treatment of the film sound track.

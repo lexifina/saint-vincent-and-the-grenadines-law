@@ -1,0 +1,9 @@
+74. Reading or recitation in public
+( 1) The reading or recitation in public of any reasonable extract from a published lit-
+erary or dramatic work is not an infringement of copyright in the work, if accompanied
+by a sufficient acknowledgement.
+(2) Copyright in a work is not infringed by the making of a sound recording, or the
+broadcasting or inclusion in a cable programme service of a reading or recitation which,
+by virtue of subsection (1 ), does not infringe copyright in the work, if the recording,
+broadcast or cable programme consists mainly of material in relation to which it is not
+necessary to rely on that subsection.
