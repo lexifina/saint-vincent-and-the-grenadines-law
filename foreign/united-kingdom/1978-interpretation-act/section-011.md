@@ -1,0 +1,3 @@
+# 11. Construction of subordinate legislation
+
+Where an Act confers power to make subordinate legislation, expressions used in that legislation have, unless the contrary intention appears, the meaning which they bear in the Act.
