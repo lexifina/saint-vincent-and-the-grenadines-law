@@ -1,0 +1,20 @@
+21. Ownership of copyright
+(I) Subject to this Act the author of a protected work is the first owner of any copy-
+right in that work unless there is an agreement to the contrary.
+(2) Subsection (I) shall not apply to copyright subsisting in a work pursuant to sec-
+tion 41.
+(3) Where a protected work is a work of joint authorship the authors of the work shall
+be co-owners of the copyright in that work.
+(4) Where a protected work has been made by or under the direction or control of the
+Government and, apart from this subsection, no copyright would subsist in the work, then
+copyright shall subsist therein by virtue of this subsection and shall belong to the Crown.
+(5) The copyright subsisting in a protected work which has, with the author's written
+consent been first published in Saint Vincent and the Grenadines by or under the direc-
+tion of control of the Government shall initially belong to the Crown.
+
+CAP.3ll
+(6) Subsection (5) shall have effect subject to any agreement whereby it is agreed that
+the copyright in the work shall vest in the author or in some other person designated in
+the agreement.
+(7) For the purposes of this section, the term "agreement" includes any conditions
+regulating or applying to the employment of a person in the service of the Crown.

@@ -1,0 +1,14 @@
+94. Application for review of order as to licence
+(1) Where the Court has made an order under section 92 or 93, the licensing body or
+the person entitled to the benefit of the order may apply to the Court to review its order.
+(2) An application shall not be made, except with the special leave of the Court-
+(a)
+within twelve months from the date of the order or of the decision on pre-
+vious application under this section; or
+(b)
+if the order was made so as to be in force for fifteen months or less, or as a
+result of the decision on a previous application under this section is due to
+expire within fifteen months to that decision, until the last three months
+before the expiry date.
+(3) The Court shall on an application for review confrrm or vary its order as the Court
+may determine to be reasonable in the circumstances.

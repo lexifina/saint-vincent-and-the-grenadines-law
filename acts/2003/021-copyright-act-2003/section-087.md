@@ -1,0 +1,28 @@
+87. Further reference to Court
+(1) Where the Court has on a previous reference of a licensing scheme under sec-
+tion 85 or 86, or under this section, made an order with respect to the scheme then, while
+the order remains in force-
+(a)
+the licensing body;
+(b)
+a person claiming that he requires a licence in a case of the description to
+which the order applies; or
+(c)
+an organisation claiming to be representative of such person,
+may refer the scheme again to the Court so as it relates to cases of that description.
+(2) A licensing scheme shall not, except with the special leave of the Court be referred
+to again in respect of the same description of cases-
+( a)
+within twelve months from the date of the order on the previous reference;
+or
+(b)
+if the order was made so as to be in force for fifteen months or less, until
+the last three months before the expiry of the order.
+(3) A scheme which has been referred to the Court under this section shall remain in
+operation until proceedings on the reference are concluded.
+(4) The Court shaH consider the matter in dispute and make such order, either confirm-
+ing, varying or further varying the scheme so far only as it relates to cases of the description
+to which the reference relates, as the Court may determine to be reasonable in the circum-
+stances.
+(5) The order may be made so as to be in force indefmitely or for such period as the
+Court may determine.
