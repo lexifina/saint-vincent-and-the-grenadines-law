@@ -2,7 +2,7 @@
 text under foreign/united-kingdom/<year>-<name>/, and optionally commits it.
 
     python -X utf8 tools/constitution/uk_act.py --act ukpga/1978/30 --version enacted --name interpretation-act
-        --title "Interpretation Act 1978" --in-force 1979-01-01 --named-by "section 127(16)" [--src DIR]
+        --title "Interpretation Act 1978" --in-force 1979-01-01 --named-by "section 127(16)" [--year YYYY] [--src DIR]
         [--commit SLUG]
 
 What it does
@@ -157,10 +157,13 @@ def main() -> int:
     ap.add_argument('--title', required=True)
     ap.add_argument('--in-force', required=True)
     ap.add_argument('--named-by', default='')
+    ap.add_argument('--year', help='year of the Act, when the citation has none (e.g. ukpga/Geo6/11-12/56: 1948)')
     ap.add_argument('--src', type=Path)
     ap.add_argument('--commit', metavar='SLUG')
     a = ap.parse_args()
-    year = a.act.split('/')[1]
+    year = a.year or a.act.split('/')[1]
+    if not year.isdigit():
+        sys.exit('--year is needed for a regnal-year citation')
     url = f'https://www.legislation.gov.uk/{a.act}/{a.version}/data.xml'
     saved = a.src / (a.act.replace('/', '_') + f'_{a.version}.xml') if a.src else None
     if saved and saved.exists():
