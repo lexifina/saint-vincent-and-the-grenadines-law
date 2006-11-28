@@ -1,0 +1,48 @@
+SCHEDULE 1
+ZERO-RATED SUPPLIES:
+EXPORTS OF GOODS AND OTHER SUPPLIES OF GOODS
+FOR CONSUMPTION OUTSIDE SAINT VINCENT AND THE
+GRENADINES
+(1) A taxable supply of goods is zero-rated for the purposes of this
+Act if it is listed in one of the items below:
+1. A supply of goods, if the supplier has entered or will enter
+the goods for export under the Customs (Control and Management) Act
+and the goods have been or will be exported.
+2. A supply of goods, if the Comptroller is satisfied that the
+goods have been or will be exported from Saint Vincent and the Grenadines
+by the supplier.
+3. A supply of goods, if
+(a) the goods are supplied in Saint Vincent and the
+Grenadines to a non-resident recipient who is not a
+taxable person, or to the agent of that recipient; and
+(b) the goods are or will be exported without being altered
+or used in any way between the time they are delivered
+or made available to the recipient and the time they are
+exported, except to the extent, if any, necessary to
+prepare them for export;
+but only if, within 90 days of the date on which the goods are delivered or
+made available by the supplier to the recipient, the supplier holds sufficient
+documentary evidence to establish that the recipient or agent entered the
+goods for export under the Customs (Control and Management) Act.
+4. A supply of goods to a tourist or visitor, if the supplier is a
+licensed duty-free vendor who holds documentary evidence, collected at
+the time of the supply, which establishes that the goods are to be removed
+from Saint Vincent and the Grenadines without being effectively used or
+enjoyed in Saint Vincent and the Grenadines.
+5. A supply of goods in the course of repairing, maintaining,
+cleaning, renovating, modifying, treating, or otherwise physically affecting
+other goods referred to in item 3, 4, or 5 in paragraph (1) of Schedule 2, if
+the goods supplied are:
+(a) attached to or become part of those other goods; or
+(b) become unusable or worthless as a direct result of being
+used to repair, renovate, modify or treat the other goods.
+6. A supply of goods if the goods are located outside Saint
+Vincent and the Grenadines at the time of supply and will not be imported
+into Saint Vincent and the Grenadines by the supplier.
+7. A supply of real property relating to land located outside
+Saint Vincent and the Grenadines.
+(2) A supply of goods is not zero-rated under paragraph (1) if the
+goods have been or will be re-imported into Saint Vincent and the
+Grenadines by the supplier.
+(3) A supply of unprocessed agricultural products is not zero-rated
+under paragraph (1).
