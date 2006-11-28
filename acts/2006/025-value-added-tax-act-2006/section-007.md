@@ -1,0 +1,3 @@
+7. Taxable activity
+PARTII
+IMPOSITION OF VALUE ADDED TAX
