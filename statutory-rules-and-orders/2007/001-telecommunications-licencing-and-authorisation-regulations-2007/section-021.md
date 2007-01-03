@@ -1,0 +1,3 @@
+21. Transfer of Frequency Authorization
+PART X – ENFORCEMENT OF A LICENCE OR
+FREQUENCY AUTHORIZATION
