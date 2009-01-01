@@ -1,0 +1,15 @@
+8. Registration of partial alteration of rules. (1) An application for the registration of
+ a partial must be made by seven members of the trade union, and must be made in
+ Form C in the Schedule, and must be accompanied by a statutory declaration in Form
+ D in the Schedule, and by a printed copy of the existing rules, and by the following
+ documents -
+(a) if the partial alteration consists of the addition or substitution of a new rule or part
+of a rule or rules, two copies of such rule or part of a rule or rules, each copy
+being marked “O”, and signed by each of the applicants.
+(b) if the partial alteration consists of the rescission of any of the rules without any
+substitution, two copies of the resolution for such rescission, each copy being
+marked “O”, and signed by each of the applicants.
+(2) The Registrar, before registering the partial alteration of rules, shall ascertain that
+the rules of the trade union, if altered in accordance with the proposed partial
+alteration, will provide for all the matters required by the Act to be provided for
+the rules of a registered trade union.
