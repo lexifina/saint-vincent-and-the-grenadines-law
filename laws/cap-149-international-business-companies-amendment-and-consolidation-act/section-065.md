@@ -1,0 +1,4 @@
+65. Proceedings at meetings of members
+The Regulations may specify provisions for proceedings of members’ meetings which
+shall apply in respect of a company, except to the extent that the articles or by-laws of the
+company provide otherwise.

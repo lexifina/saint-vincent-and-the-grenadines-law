@@ -1,0 +1,7 @@
+91. Resignation of director
+(1) A director of a company may resign his office by giving written notice of his
+resignation to the company and the resignation has effect from the date the notice is
+received by the company or from such later date as may be specified in the notice.
+(2) A director of a company shall resign forthwith if he is, or becomes, disqualified to
+act as a director under section 86 or under the Companies Act.
+[Chapter 143.]

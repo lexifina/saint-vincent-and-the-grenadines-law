@@ -1,0 +1,9 @@
+83. Company without members
+If at any time there is no member of a company, any person doing business in the
+name of or on behalf of the company is personally liable for the payment of all debts of
+the company contracted during the time and the person may be sued therefore without
+joinder in the proceedings of any other person.
+PART VI
+Directors
+DIVISION 1
+Management by Directors

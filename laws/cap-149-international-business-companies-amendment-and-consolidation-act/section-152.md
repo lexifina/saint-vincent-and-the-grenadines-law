@@ -1,0 +1,25 @@
+152. Disposition of assets
+Any sale, transfer, lease, exchange or other disposition, other than a mortgage, charge
+or other encumbrance of the assets of an international business company, if not made in
+the usual or regular course of the business carried on by the company, shall be made as
+follows—
+(a)
+the proposed sale, transfer, lease, exchange or other disposition must be
+approved by resolution of the directors;
+(b)
+upon approval of the proposed sale, transfer, lease, exchange or other
+disposition, the directors must submit the proposal to the members for it to
+be authorised by a resolution of members;
+(c)
+if a meeting of members is to be held, notice of the meeting accompanied by
+an outline of the proposal, must be given to each member, whether or not he
+
+CAP. 149
+International Business Companies (Amendment and Consolidation) Act –
+Subsidiary Legislation
+is entitled to vote on the sale, transfer, lease, exchange or other disposition;
+and
+(d)
+if it is proposed to obtain the written consent of members, an outline of the
+proposal must be given to each member, whether or not he is entitled to
+consent to the sale, transfer, lease, exchange or other disposition.
