@@ -1,0 +1,42 @@
+64.   Special provisions
+(1)  If any goods chargeable with any import or export duty—
+
+(a)
+are imported or exported in any package intended for sale or of a kind
+normally sold with those goods, and the package is—
+
+(i) marked or labelled or commonly sold or reputed as containing a
+specified quantity of those goods, then the package shall be deemed to
+contain not less than that specified quantity,
+
+(ii) not marked or labelled, or commonly sold as, or reputed as containing
+a specified quantity of those goods unless the importer or exporter is
+able to satisfy the Comptroller as to the net weight of the goods, the
+duty shall be calculated on the gross weight of the package and the
+goods;
+
+(b)
+are imported or exported in any package or covering which in the opinion of
+the Comptroller—
+
+(i) is not the usual or proper package or covering for such goods, or
+
+(ii) is designed for separate use, other than as a package or covering for
+the same or similar goods, subsequent to the importation or
+exportation,
+that package or covering shall be deemed to be a separate article;
+
+(c)
+are brought or come into the State as derelict, jetsam, flotsam or as a wreck
+or part of a wreck, or as droits of Admiralty and are sold in the State, they
+shall be chargeable with the same duty as goods of that class or description
+would be subject at the time of their discovery or sale;
+
+(d)
+are imported or exported as a part or an ingredient of another article, duty
+shall be chargeable on those goods according to the proportion of those
+goods to other goods used in the manufacture or preparation of the article.
+(2)  The Minister may by Order, specify standard capacities for containers of liquid
+goods, and where goods liable to duty by liquid volume are, or are reputed to be sold in
+containers of the size specified in the Order, the quantity of goods in that container shall
+be deemed to be the specified quantity.
