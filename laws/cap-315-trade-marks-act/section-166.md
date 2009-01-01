@@ -1,0 +1,4 @@
+166. Exercise of power by Registrar
+The Registrar may not exercise a power under this Act in any way that adversely
+affects a person applying for the exercise of that power without first giving that person a
+reasonable opportunity ofbeing heard.

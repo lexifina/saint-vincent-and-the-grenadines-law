@@ -1,0 +1,8 @@
+178. Death of applicant, etc.
+(l) If an applicant for the registration of a trade mark dies before registration is
+granted on the application, his legal representative may proceed with the application.
+(2) If, at any time after a trade mark is registered, the Registrar is satisfied that the
+person in whose name the trade mark is registered had died, or, in the case of a body cor­
+porate, had ceased to exist, before registration was granted, the Registrar may amend the
+Register by substituting for the name entered in the Register the name of the person who
+should be the registered owner of the trade mark.

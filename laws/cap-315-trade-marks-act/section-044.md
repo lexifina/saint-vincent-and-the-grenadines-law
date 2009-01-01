@@ -1,0 +1,8 @@
+44.  Amendment before particulars of application are published
+If­
+(a)
+the particulars of the application have not yet been published under sec­
+tion 16( 1); and
+(b)
+the request for the amendment is made within the prescribed period,
+an amendment may be made to correct a clerical error or an obvious mistake.

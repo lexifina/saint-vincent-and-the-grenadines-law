@@ -1,0 +1,7 @@
+140. Infringement of collective trade mark
+In an action by an association in whose name a collective trade mark is registered
+seeking relief for infringement of the collective trade mark, the association may take into
+account, in claiming damages, any damage or loss of profits sustained or incurred by the
+members ofthe association as a result of the infringement.
+PART XIX
+Certification Trade Marks
