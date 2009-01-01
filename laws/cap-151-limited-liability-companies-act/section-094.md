@@ -1,0 +1,40 @@
+94. Contents of order
+(1) An order under section 93(2) shall include an order to investigate and an order
+appointing an inspector, who may be the Registrar, and fixing his remuneration and may
+include—
+(a)
+an order replacing an inspector;
+(b)
+an order determining the notice to be given to any interested person, or
+dispensing with notice to any person;
+(c)
+an order authorising the inspector to enter any premises in which the Court is
+satisfied there might be relevant information, and to examine any thing, and
+to make copies of any documents or records found on the premises;
+(d)
+an order requiring any person to produce documents or records to the
+inspector;
+(e)
+an order authorising an inspector to conduct a hearing, administer oaths or
+affirmations and examine any person upon oath or affirmation, and
+establishing rules for the conduct of the hearing;
+(f)
+an order requiring any person to attend a hearing conducted by an inspector
+and to give evidence upon oath or affirmation;
+(g)
+an order giving directions to an inspector or any interested person on any
+matter arising in the investigation;
+(h)
+an order requiring an inspector to make an interim or final report to the
+Court;
+(i)
+an order determining whether a report of an inspector should be published,
+and, if so, ordering the Registrar to publish the report in whole or in part, or
+to send copies to any person the Court designates; and
+(j)
+an order requiring an inspector to discontinue an investigation.
+(2) An inspector shall file with the Registrar a copy of every report made by the
+inspector under this section.
+(3) A report received by the Registrar under subsection (2) must not be disclosed to
+any person other than in accordance with an order of the Court made under
+subsection (1)(i).
