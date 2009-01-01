@@ -1,0 +1,5 @@
+75. Filing of international applications with the International Bureau
+An international application filed with the International Bureau as receiving office
+must be filed in the prescribed language and the prescribed transmittal fee shall be paid to
+the International Bureau.
+[Issue \/2009]
