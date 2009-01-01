@@ -1,0 +1,6 @@
+114. Enforcement by beneficiary trustee
+A beneficiary may enforce for his own benefit and a trustee appointed pursuant to
+section 109 may, in accordance with the terms of the contract or declaration, as the case
+may be, enforce payment of monies payable under a policy even though there is no
+privity of contract, but the insurer may invoke against the beneficiary or trustee any
+defence available against the policy-holder or his personal representative.

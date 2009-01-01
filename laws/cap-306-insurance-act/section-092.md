@@ -1,0 +1,7 @@
+92. Bona fide salaried employees
+Nothing in sections 90 and 91 shall affect any payment by way of dividend, bonus,
+profit or savings that is provided for by a policy, or shall be construed so as to prevent an
+insurer compensating a bona fide salaried employee of its head or branch office or a
+spouse or child of that employee, in respect of insurance issued by the employing insurer
+upon the life or property of that person or so as to require that the person be licensed as an
+insurance intermediary under this Part to effect the insurance.

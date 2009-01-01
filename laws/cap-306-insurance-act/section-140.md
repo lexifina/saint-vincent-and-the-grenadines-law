@@ -1,0 +1,12 @@
+140. Interpretation
+In this Part—
+“universal life insurance policy” means a policy where the mortality, investment
+income and administrative charges are expressed separately in the policy;
+“variable annuity” means an annuity where the contributions, after the deduction
+of administrative charges, are deposited in an investment fund and the benefits
+payable depend on the performance of that fund;
+“variable life insurance policy” means a policy where a fixed portion of the
+premium is placed in an investment fund and the benefits payable under the policy is
+dependent on the performance of that fund;
+“variable product” means a variable life insurance policy, a variable annuity
+contract, or an universal life insurance policy.
