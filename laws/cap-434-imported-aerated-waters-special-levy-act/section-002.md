@@ -1,0 +1,4 @@
+2. Interpretation
+
+In this Act, unless the context otherwise requires, “Minister” means the Minister
+responsible for finance.
