@@ -1,0 +1,4 @@
+49. Extent of avoidance of relevant dispositions
+A disposition shall be set aside pursuant to this Part only to the extent necessary to
+satisfy the obligation to a creditor at whose instance the disposition has been set aside
+together with such costs as the court may allow.
