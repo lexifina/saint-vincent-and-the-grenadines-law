@@ -1,0 +1,4 @@
+267. Application of Division
+This Division applies to a trust deed if the debentures issued or to be issued under the
+trust deed are part of a distribution to the public.
+Trustees

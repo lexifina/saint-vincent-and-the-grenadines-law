@@ -1,0 +1,49 @@
+344. Registering external companies
+(1) In order to register under this Act, an external company shall file with the Registrar
+a statement in the prescribed form setting out—
+(a)
+the name of the company;
+(b)
+the jurisdiction within which the company was incorporated;
+(c)
+the date of its incorporation;
+(d)
+the manner in which it was incorporated;
+(e)
+the particulars of its corporate instruments;
+(f)
+the period, if any, fixed by its corporate instruments for the duration of the
+company;
+(g)
+the extent, if any, to which the liability of the shareholders or members of the
+company is limited;
+(h)
+the business that the company will carry on in the State;
+(i)
+the date on which the company intends to commence any of its business in
+the State;
+(j)
+the authorised, subscribed and paid-up or stated capital of the company, and
+the shares that the company is authorised to issue and their nominal or par
+value, if any;
+(k)
+the full address of the registered or head office of the company outside of
+State;
+(l)
+the full address of the principal office of the company in the State; and
+(m) the full names, addresses and occupations of the directors of the company.
+(2) The statement under subsection (1) shall be accompanied by—
+(a)
+a statutory declaration by a director of the company that verifies on behalf of
+the company the particulars set out in the statement;
+(b)
+a copy of the corporate instruments of the company;
+(c)
+a statutory declaration by an attorney-at-law that this section has been
+complied with;
+(d)
+the prescribed fees; and
+(e)
+a power of attorney in accordance with section 346.
+(3) The Registrar may accept the declaration referred to in subsection (2)(c) as
+sufficient evidence of compliance with the requirements of this section.

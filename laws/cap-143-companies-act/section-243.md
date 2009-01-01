@@ -1,0 +1,5 @@
+243. Interim costs
+In an application made or an action brought or intervened in under this Part, the court
+may at any time order the company or its subsidiary to pay to the complainant interim
+costs, including legal fees and disbursements but the complainant may be held accountable
+for those interim costs upon the final disposition of the application or action.

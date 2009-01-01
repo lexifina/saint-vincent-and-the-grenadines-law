@@ -1,0 +1,3 @@
+118. Publishing immunity
+No company, or person acting on its behalf, incurs any liability by reason only of
+circulating a proposal or statement in compliance with this Act.

@@ -1,0 +1,5 @@
+273. Evidence relating to conditions
+Upon the demand of a trustee, the issuer or guarantor of debentures issued under a
+trust deed shall furnish the trustee with evidence in such form as the trustee may require
+as to compliance with any condition of the trust deed relating to any action required or
+permitted to be taken by the issuer or guarantor under the trust deed.

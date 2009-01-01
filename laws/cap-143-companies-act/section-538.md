@@ -1,0 +1,9 @@
+538. Affiliated corporations
+For the purposes of this Act—
+(a)
+one body corporate is affiliated with another corporate if one of them is the
+subsidiary of the other, or both are subsidiaries of the same body corporate,
+or each of them is controlled by the same person; and
+(b)
+if two bodies corporate are affiliated with the same body corporate at the
+same time, they are affiliated with each other.

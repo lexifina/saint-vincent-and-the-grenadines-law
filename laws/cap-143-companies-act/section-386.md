@@ -1,0 +1,5 @@
+386. Actions stayed on winding-up order
+When a winding-up order has been made, or a provisional liquidator has been
+appointed, no action or proceeding shall be proceeded with or commenced against the
+company except by leave of the court, and subject to such terms as the court may
+impose.

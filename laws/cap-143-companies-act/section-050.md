@@ -1,0 +1,6 @@
+50. Commission for share purchase
+The directors of a company acting honestly and in good faith with a view to the best
+interests of the company may authorise the company to pay a commission to any person
+in consideration of his purchasing or agreeing to purchase shares of the company from
+the company or from any other person, or procuring or agreeing to procure purchasers
+for any such shares.

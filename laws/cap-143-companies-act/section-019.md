@@ -1,0 +1,4 @@
+19. Validity of acts
+For the avoidance of doubt, it is declared that no act of a company, including any
+transfer of property to or by a company, is invalid by reason only that the act or transfer
+is contrary to its articles.

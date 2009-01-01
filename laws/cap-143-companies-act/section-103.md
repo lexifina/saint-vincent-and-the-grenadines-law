@@ -1,0 +1,9 @@
+103. Court approval of indemnity
+(1) A company or person referred to in section 99 may apply to the court for an order
+approving an indemnity under section 100 or 101; and the court may so order and make
+any further order as it thinks fit.
+(2) An applicant under subsection (1) shall give the Registrar notice of the application;
+and the Registrar may appear and be heard in person or by an attorney-at-law.
+(3) Upon an application under subsection (1), the court may order notice to be given
+to any interested person; and that person may appear and be heard in person or by an
+attorney-at-law.

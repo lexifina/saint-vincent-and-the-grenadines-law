@@ -1,0 +1,5 @@
+143. Documents for Registrar
+A person required to send a management proxy circular or dissident’s proxy circular
+shall concurrently send a copy thereof to the Registrar, together with a copy of the notice
+of the meeting, form of proxy and any other documents for use in connection with the
+meeting.

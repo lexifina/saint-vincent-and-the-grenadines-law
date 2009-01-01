@@ -1,0 +1,5 @@
+23. Bills and notes
+A bill of exchange or promissory note is presumed to have been made, accepted or
+endorsed, on behalf of the company, if made, accepted or endorsed in the name of the
+company or if expressed to be made, accepted or endorsed on behalf or on account of
+the company.

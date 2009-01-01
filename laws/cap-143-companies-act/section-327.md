@@ -1,0 +1,4 @@
+327. “Member” defined
+When used in relation to a non-profit company, “member” refers to a member of the
+non-profit company in accordance with the provisions of this Act and the articles and by­
+laws of the company.

@@ -1,0 +1,4 @@
+144. Exemption by Registrar
+Upon the application of an interested person, the Registrar may, on such terms as he
+thinks fit, exempt that person from any of the requirements of section 141 or 142, and
+the exemption may be given retroactive effect by the Registrar.

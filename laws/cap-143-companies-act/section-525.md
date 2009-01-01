@@ -1,0 +1,3 @@
+525. Client privileges
+Nothing in this Division affects the privileges that exist in respect of an attorney-at-law
+and his client.

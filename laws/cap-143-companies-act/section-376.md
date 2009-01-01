@@ -1,0 +1,14 @@
+376. Contributories in case of bankruptcy of members
+If a contributory becomes bankrupt, either before or after he has been placed on the
+list of contributories—
+(a)
+his trustee in bankruptcy shall represent him for all the purposes of the
+winding-up, and shall be a contributory accordingly, and may be called on to
+admit proof against the estate of the bankrupt, or otherwise to allow to be
+paid out of his assets in due course of law, any money due from the bankrupt
+in respect of his liability to contribute to the assets of the company; and
+(b)
+there may be proved against the estate of the bankrupt the estimated value
+of his liability to future calls as well as calls already made.
+DIVISION B
+Winding-up by the Court

@@ -1,0 +1,8 @@
+274. Certificate of compliance
+At least once in every twelve month period beginning on the date of the trust deed
+and at any other time upon the demand of a trustee, the issuer or guarantor of
+debentures issued under the trust deed shall furnish the trustee with a certificate that
+the issuer or guarantor has complied with all requirements contained in the trust deed
+that, if not complied with, would, with the giving of notice, lapse of time or otherwise,
+constitute an event of de-fault, or, if there has been failure to so comply, giving
+particulars of that failure.

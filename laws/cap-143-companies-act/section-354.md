@@ -1,0 +1,5 @@
+354. Previous activities
+Registration or revival of registration under this Act of an external company
+retroactively authorises all previous acts of the company as though the company had
+been registered at the time of those acts, except for the purposes of a prosecution for
+any offence under this Division.

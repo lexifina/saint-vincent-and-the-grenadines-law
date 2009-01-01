@@ -1,0 +1,9 @@
+211. Powers and order of court
+(1) Upon an application to the court under section 209, the court may determine
+whether any other person is a dissenting offeree who should be joined as a party; and the
+court shall then fix a fair value for the shares of all dissenting offerees.
+(2) The court may appoint one or more appraisers to assist the court to fix a fair value
+for the shares of a dissenting offeree.
+
+(3) The final order of the court shall be made in favour of each dissenting offeree
+against the offeror and be for the amount of the offeree’s shares as fixed by the court.

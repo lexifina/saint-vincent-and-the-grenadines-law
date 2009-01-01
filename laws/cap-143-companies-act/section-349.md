@@ -1,0 +1,9 @@
+349. Certificate of registration
+(1) When the Registrar has, in respect of an external company, received the
+statements and other documents required under this Act together with the prescribed
+fees, the Registrar shall issue a certificate showing that the company has been registered
+as an external company under this Act but subject to his discretionary powers under this
+Division.
+(2) A certificate of registration issued under this section to an external company is
+conclusive proof of the registration of the company on the date shown in the certificate
+and of any other facts that the certificate purports to certify.
