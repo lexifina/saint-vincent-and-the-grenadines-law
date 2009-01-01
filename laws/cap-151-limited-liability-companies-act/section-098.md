@@ -1,0 +1,5 @@
+98. Privilege absolute
+An oral or written statement or report made by an inspector or any other person in an
+investigation under this Part has absolute privilege.
+PART XIV
+Miscellaneous

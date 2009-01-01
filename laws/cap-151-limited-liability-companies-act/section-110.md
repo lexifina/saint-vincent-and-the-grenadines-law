@@ -1,0 +1,3 @@
+110. Civil remedies unaffected
+No civil remedy for any act or omission is affected by reason that the act or omission
+is an offence under this Act.
