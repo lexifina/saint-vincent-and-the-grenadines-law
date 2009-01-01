@@ -1,0 +1,3 @@
+137. Application for registration
+An application for the registration of a collective trade mark shall be made by the
+association to which the mark belongs.

@@ -1,0 +1,7 @@
+167. Registrar to act as soon as possible
+If­
+(a)
+the Registrar is required under this Act to do any act or thing; and
+(b)
+no time or period is provided within which the act or thing is to be done,
+the Registrar is to do the act or thing as soon as practicable.
