@@ -1,0 +1,5 @@
+58. Indemnity of Judicial Manager
+The Judicial Manager shall not be subject to any action, claim or demand by or
+liability to, any person in respect of anything done or omitted to be done in good faith in
+the exercise of or in connection with the exercise of the powers conferred on the Judicial
+Manager under this Part.
