@@ -1,0 +1,2 @@
+1.   Short title
+This Act may be cited as the Mutual Assistance in Criminal Matters Act, 1993.

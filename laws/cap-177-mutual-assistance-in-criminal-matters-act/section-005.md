@@ -1,0 +1,7 @@
+5.   Application of Act
+(1)  Subject to subsection (2), this Act, other than Part IV, shall apply in relation to all
+Commonwealth countries.
+(2)  The Governor-General may, by order published in the Gazette, direct that the
+application of this Act in relation to a particular Commonwealth country shall be subject
+to such conditions, exceptions or qualifications as are specified in the order, and in that
+event this Act shall apply accordingly.
