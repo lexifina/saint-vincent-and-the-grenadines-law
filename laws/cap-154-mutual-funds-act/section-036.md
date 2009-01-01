@@ -1,0 +1,9 @@
+36. Access to information and records
+For the purpose of discharging his duties under this Act and the regulations and
+subject to section 38, the Registrar or any other person authorised by the authority, may,
+at all reasonable times, in writing, direct any person to whom this Act applies to—
+(a) furnish information; or
+(b) provide access to any records, books, or other documents,
+relating to the business of that person being carried on under this act which, in the opinion
+of the Registrar, are necessary to enable him to ascertain compliance with the provisions
+of this Act or the regulations.

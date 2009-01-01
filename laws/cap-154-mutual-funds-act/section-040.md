@@ -1,0 +1,27 @@
+40. Offences and penalties
+(1) A person who—
+(a) wilfully makes a misrepresentation in any document required to be filed,
+furnished or delivered under this Act or the regulations;
+(b) wilfully makes any statement or gives any information required for the
+purposes of this Act or the regulations that he knows to be false or misleading;
+(c) knowingly fails to disclose any fact or information required to be disclosed
+for the purpose of this Act or the regulations; or
+(d) being in charge of or having possession of control over any information,
+records, books or other documents referred to in section 36, refuses or
+wilfully neglects to comply with any lawful direction given under that
+section,
+commits an offence under this Act and is liable on summary conviction to a fine of not
+less than five thousand dollars and not more than fifty thousand dollars or to
+imprisonment for a period not exceeding two years, or both such fine and imprisonment.
+[Subsection (1) amended by Act No. 12 of 1998.]
+(2) Any person who, without reasonable cause, contravenes a provision of this Act or
+the regulations for which no penalty is provided commits an offence against this Act or
+the regulations as the case may be and is liable on summary conviction—
+(a) in the case of a body corporate or unincorporated, a fine of not more than
+fifty thousand dollars; and
+(b) in the case of an individual, to a fine not more than five thousand dollars or
+to imprisonment for a period not exceeding one month, or to both such fine
+and imprisonment.
+[Subsection (2) amended by Act No. 12 of 1998.]
+(3) A prosecution for an offence under this Act may be commenced within five years
+from the date of the commission of the offence but not thereafter.
