@@ -1,0 +1,32 @@
+236. Re-organisation
+(1) In this section, “re-organisation” means—
+(a)
+a court order made under section 241;
+(b)
+a court order approving a proposal under the Bankruptcy and Insolvency Act;
+or
+(c)
+a court order that is made under any other enactment and that affects the
+rights among the company, its shareholders and creditors.
+[Chapter 136.]
+(2) If a company is subject to an order referred to in subsection (1), its articles may be
+amended by the order to effect any change that might lawfully be made by an
+amendment under section 213.
+(3) If the court makes an order referred to in subsection (1), the court may also—
+(a)
+authorise the issue of debentures of the company, whether or not convertible
+into shares of any class or series, or having attached any rights or options, to
+acquire shares of any class or series, and fix the terms thereof; and
+(b)
+appoint directors in place of, or in addition to, all or any of the directors then
+in office.
+(4) After an order referred to in subsection (1) has been made, articles of re-
+organisation in the prescribed form shall be sent by the company to the Registrar,
+together with the documents required by sections 69 and 176, if applicable.
+(5) Upon receipt of articles of re-organisation for a company, the Registrar shall issue
+a certificate of amendment in accordance with section 503.
+(6) A re-organisation of a company becomes effective on the date shown in the
+certificate of amendment, and its articles of incorporation are amended accordingly.
+(7) A shareholder of a company is not entitled to dissent under section 226 if an
+amendment to the articles of incorporation of the company is effected under this section.
+Arrangements

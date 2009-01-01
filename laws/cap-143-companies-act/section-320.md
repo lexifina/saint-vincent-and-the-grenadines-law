@@ -1,0 +1,6 @@
+320. Lodgement with Registrar of statement in lieu of prospectus
+A public company that does not issue a prospectus on, or with reference to, its
+formation may not allot any of its shares or debentures unless at least three days before
+the first allotment of either shares or debentures there has been lodged with the
+Registrar for registration a statement in lieu of prospectus that complies with the
+requirements of this Division.

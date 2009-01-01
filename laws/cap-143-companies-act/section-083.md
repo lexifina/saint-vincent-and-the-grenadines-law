@@ -1,0 +1,3 @@
+83. Validity of acts
+An act of a director or officer is valid notwithstanding any irregularity in his election or
+appointment, or any defect in his qualification.

@@ -1,0 +1,7 @@
+335. Transfer of members
+(1) Unless the articles of the company otherwise provide, the interest of a member in
+a non-profit company is not transferable, and lapses upon his death or when he ceases to
+be a member by resignation, or otherwise in accordance with the by-laws of the
+company.
+(2) Where the articles of a non-profit company provide that the interest of a member
+in the company is transferable, the by-law may not restrict the transfer of that interest.

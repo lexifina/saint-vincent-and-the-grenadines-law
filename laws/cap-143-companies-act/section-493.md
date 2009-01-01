@@ -1,0 +1,5 @@
+493. Service upon the Registrar
+A document may be served upon the Registrar by leaving it at the office of the
+Registrar or by sending it by telex, or telefax or by prepaid post or cable addressed to the
+Registrar at his office.
+Register of Companies

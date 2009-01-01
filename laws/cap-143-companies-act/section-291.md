@@ -1,0 +1,5 @@
+291. Directors’ powers stopped
+When a receiver-manager of a company is appointed by the court or under an
+instrument, the powers of the directors of the company that the receiver-manager is
+authorised to exercise may not be exercised by the directors until the receiver-manager is
+discharged.

@@ -1,0 +1,17 @@
+246. Refusal by Registrar
+(1) When the Registrar refuses to file any articles or other document required by this
+Act to be filed by him before the articles or other document become effective, the
+Registrar shall—
+(a)
+within sixty days after the receipt thereof by him, or sixty days after he
+receives any approval required under any other Act, whichever is the later
+date; and
+(b)
+after giving the person who sent the articles or document an opportunity to
+be heard,
+give written notice of the refusal to that person, together with the reasons for the
+refusal.
+
+(2) If the Registrar does not file or give written notice of his refusal to file any articles
+or document within the time limited therefor in subsection (1), then, for the purposes of
+section 247, the Registrar has refused to file the articles or document.

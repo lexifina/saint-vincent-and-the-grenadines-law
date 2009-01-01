@@ -1,0 +1,6 @@
+165. Removal of auditor
+(1) The shareholders of a company may by ordinary resolution at a special meeting
+remove an auditor other than an auditor appointed by a court order under section 167.
+(2) A vacancy created by the removal of an auditor may be filled at any meeting at
+which the auditor is removed, or, if the vacancy is not so filled, it may be filled under
+section 166.

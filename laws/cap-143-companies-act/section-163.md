@@ -1,0 +1,7 @@
+163. Dispensing with auditor
+(1) The shareholders of a company other than a company mentioned in section 154(1)
+may resolve not to appoint an auditor.
+(2) A resolution under subsection (1) is valid only until the next succeeding annual
+meeting of shareholders.
+(3) A resolution under subsection (1) is not valid unless it is consented to by all the
+shareholders, including shareholders not otherwise entitled to vote.

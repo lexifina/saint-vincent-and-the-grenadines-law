@@ -1,0 +1,7 @@
+306. Professional names
+A prospectus shall not contain the name of any person as a trustee for holders of
+debentures or as an auditor, a banker, an attorney-at-law, or a stockbroker of the
+company or proposed company, or for or in relation to the issue or proposed issue of
+shares or debentures, unless that person has consented in writing, before the issue of the
+prospectus, to act in that capacity in relation to the prospectus and a copy of the consent,
+verified as prescribed in section 506(2), has been lodged with the Registrar.

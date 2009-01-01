@@ -1,0 +1,5 @@
+526. Inquiries
+The Registrar may make of any person any inquiries that relate to compliance with this
+Act by any persons.
+DIVISION C
+Regulations

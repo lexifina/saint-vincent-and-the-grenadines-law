@@ -1,0 +1,19 @@
+133. Court review controversy
+(1) A company or a shareholder or director thereof may apply to the court to deter­
+mine any controversy with respect to an election or appointment of a director or auditor
+of the company.
+(2) Upon an application made under this section, the court may make any order it
+thinks fit including—
+(a)
+an order restraining a director or auditor whose election or appointment is
+challenged from acting, pending determination of the dispute;
+(b)
+an order declaring the result of the disputed election or appointment;
+(c)
+an order requiring a new election or appointment, and including in the order
+directions for the management of the business and affairs of the company
+until a new election is held, or appointment made; and
+(d)
+an order determining the voting rights of shareholders and of persons
+claiming to own shares.
+Shareholder Agreements

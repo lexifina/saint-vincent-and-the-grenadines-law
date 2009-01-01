@@ -1,0 +1,4 @@
+497. Presumption of receipt
+A notice or document sent in accordance with section 496 to a shareholder or director
+of a company is, for the purpose of this Act, presumed to be received by him at the time
+it would be delivered in the ordinary course of mail.

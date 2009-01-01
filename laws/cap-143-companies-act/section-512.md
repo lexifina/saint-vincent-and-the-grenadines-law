@@ -1,0 +1,5 @@
+512. Liability continues
+Where a body corporate is struck off the register, the liability of the body corporate
+and of every director, officer or shareholder of the body corporate continues and may be
+enforced as if it had not been struck off the register.
+Service

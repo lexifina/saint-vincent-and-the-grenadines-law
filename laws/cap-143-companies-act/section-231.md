@@ -1,0 +1,10 @@
+231. Joined parties
+Upon an application to the court under section 230—
+(a)
+all dissenting shareholders whose shares have not been purchased by the
+company are to be joined as parties and are bound by the decision of the
+court; and
+(b)
+the company shall notify each affected dissenting shareholder of the date,
+place and consequences of the application and of his right to appear and be
+heard in person or by an attorney-at-law.

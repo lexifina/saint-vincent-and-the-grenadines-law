@@ -1,0 +1,4 @@
+290. Functions of receiver-managers
+A receiver of a company may, if he is also appointed manager of the company, carry
+on any business of the company to protect the security interest of those on behalf of
+whom he is appointed.

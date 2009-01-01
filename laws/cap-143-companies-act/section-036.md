@@ -1,0 +1,10 @@
+36. Reserve shares
+Where a company—
+(a)
+has granted privileges to convert any debentures or shares issued by the
+company into shares or into shares of another class or series of shares; or
+(b)
+has issued or granted options or rights to acquire shares,
+if the articles of the company limit the number of authorised shares, the company shall
+reserve and continue to reserve sufficient authorised shares to meet the exercise of
+those conversion privileges, options and rights.

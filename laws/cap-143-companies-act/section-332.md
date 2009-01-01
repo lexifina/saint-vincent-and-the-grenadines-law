@@ -1,0 +1,6 @@
+332. Members unlimited
+(1) Unless the articles or by-laws of a non-profit company otherwise provide, there is
+no limit on the number of members of the company.
+(2) The articles or by-laws of a non-profit company may provide for more than one
+class of membership but, if they do so, they shall set forth the designation of, and the
+terms and conditions attached to, each class of members.

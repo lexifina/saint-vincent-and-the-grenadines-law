@@ -1,0 +1,13 @@
+95. Designation of offices, etc.
+Subject to this Act and to the articles or by-laws of a company or any unanimous
+shareholder agreement—
+(a)
+the directors of the company may designate the offices of the company,
+appoint as officers persons of full capacity, specify their duties and delegate
+to them powers to manage the business and affairs of the company, except
+powers to do anything referred to in section 82(2);
+(b)
+a director may be appointed to any office of the company; and
+(c)
+two or more offices of the company may be held by the same person.
+Borrowing Powers of Directors

@@ -1,0 +1,6 @@
+289. Functions of receivers
+A receiver of any property of a company may, subject to the rights of secured
+creditors, receive the income from the property, pay the liabilities connected with the
+property, and realise the security interest of those on behalf of whom he is appointed;
+but, except to the extent permitted by the court, he may not carry on the business of the
+company.

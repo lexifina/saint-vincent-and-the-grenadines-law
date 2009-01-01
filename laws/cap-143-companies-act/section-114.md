@@ -1,0 +1,10 @@
+114. “Proposals” of shareholders
+A shareholder of a company who is entitled to vote at an annual meeting of the
+shareholders may—
+
+(a)
+submit to the company notice of any matter that he proposes to raise at the
+meeting, in this Division referred to as a “proposal”; and
+(b)
+discuss at the meeting any matter in respect of which he would have been
+entitled to submit a proposal.

@@ -1,0 +1,4 @@
+168. Auditor’s right to notice
+The auditor of a company is entitled to receive notice of every meeting of the
+shareholders of the company, and, at the expense of the company, to attend and be
+heard at the meeting on matters relating to his duties as auditor.

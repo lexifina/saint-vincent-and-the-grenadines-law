@@ -1,0 +1,35 @@
+154. Registrar’s copies
+(1) A company—
+(a)
+that is a public company; or
+(b)
+the gross revenue of which, as shown in the most recent financial statements
+referred to in section 149, exceed four million dollars or the assets of which as
+shown in those financial statements exceed two million dollars, or such
+greater amounts as may be prescribed,
+shall send a copy of the documents referred to in section 149 to the Registrar, not less
+than twenty one days before each annual meeting of the shareholders or forthwith after
+the signing of a resolution under section 130(1)(b) in lieu of the annual meeting, and in
+any event not later than fifteen months after the last date when the last preceding
+annual meeting should have been held or a resolution in lieu of the meeting should have
+been signed.
+(2) For the purposes of subsection (1)(b), the gross revenues and assets of a company
+include the gross revenues and assets of its affiliates.
+(3) Upon the application of a company, the Registrar may exempt the company from
+the application of subsection (1) in the prescribed circumstances.
+(4) If a company referred to in subsection (1)—
+(a)
+sends interim financial statements or related documents to its shareholders;
+or
+(b)
+is required to file interim financial statements or related documents with, or
+to send them to, a public authority or a recognised stock exchange,
+the company shall forthwith send copies thereof to the Registrar.
+(5) A subsidiary company is not required to comply with this section if—
+(a)
+the financial statements of its holding company are in consolidated or
+combined form and include the accounts of the subsidiary; and
+(b)
+the consolidated or combined financial statements of the holding company
+are included in the documents sent to the Registrar by the holding company
+in compliance with this section.

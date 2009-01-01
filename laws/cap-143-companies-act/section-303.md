@@ -1,0 +1,6 @@
+303. Application of Division
+This Division applies whether any shares or debentures of a company are offered to
+the public on, or with reference to, the promotion of a company, or at any time after the
+company has come into existence.
+
+Prospectus Requirements
