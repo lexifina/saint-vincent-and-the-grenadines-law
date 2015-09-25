@@ -1,0 +1,14 @@
+..
+'.' ) J~ •
+',: .
+.. _(! ') ("
+\
+. ) • ~ ., I I
+-. ,. )"" , •. 1
+.·\ .. ' "'''/'
+SAINT VINCENT AND THE GRENADINES·;·,,,,, •( .. ~~:>'"
+FOREIGN ACCOUNT TAX COMPLIANCE (IMPLEMENTATWNJ\~ ~·. '-·'-I'_ . -
+ENFORCEMENT OF INTER-GOVERNMENTAL AGREEMEN1)
+ACT2015
+ARRANGEMENT OF SECTIONS
+SECTION
