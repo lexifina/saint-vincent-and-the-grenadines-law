@@ -1,0 +1,1 @@
+12. There shall be established a Central Procurement Office within the Ministry of Finance comprising the Chief Procurement Officer and other public officers qualified, trained or knowledgeable in procurement matters.

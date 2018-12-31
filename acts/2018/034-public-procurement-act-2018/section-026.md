@@ -1,0 +1,2 @@
+26. (1) Subject to such regulations as may be prescribed, every procuring entity shall indicate in the pre-qualification document, bidder registration document, request for proposals or quotations or bidding document, as the case may be, the expected time limit for completion of various stages of the process of procurement.
+(2) The procuring entity shall endeavour to adhere to the time limit specified under subsection (1) and shall record reasons for any modification of such time limit.
