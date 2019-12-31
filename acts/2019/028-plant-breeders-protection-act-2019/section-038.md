@@ -1,0 +1,3 @@
+38. Compulsory licence
+PART VIII
+NOTICE OF PROTECTION
