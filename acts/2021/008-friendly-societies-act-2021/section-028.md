@@ -1,0 +1,1 @@
+28. A registered friendly society is exempt from stamp duty with which, under a law for the time being in force, instruments executed by or on behalf of the registered friendly society or by an officer or a member and relating to the business of the registered friendly society, or any class of the instruments, are respectively charged.
