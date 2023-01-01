@@ -1,0 +1,6 @@
+46. Manufactures of straw, of esparto or of other plaiting materials; basketware
+and wickerwork
+SECTION X
+PULP OF WOOD OR OF OTHER FIBROUS CELLULOSIC MATERIAL;
+RECOVERED (WASTE AND SCRAP) PAPER OR PAPERBOARD;
+PAPER AND PAPERBOARD AND ARTICLES THEREOF

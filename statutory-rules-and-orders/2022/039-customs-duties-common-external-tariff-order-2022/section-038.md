@@ -1,0 +1,6 @@
+38. Miscellaneous chemical products
+Notes 38.01 38.08 38.12 38.23
+SECTION VII
+PLASTICS AND ARTICLES THEREOF;
+RUBBER AND ARTICLES THEREOF
+Section Notes
