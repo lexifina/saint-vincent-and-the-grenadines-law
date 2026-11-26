@@ -9,7 +9,10 @@ transitional/                         Schedule 2 to that Order (transitional pro
 order/                                The Order's own articles 1 to 3
 laws/cap-<n>-<slug>/                  A chapter of the Laws of Saint Vincent and the Grenadines, Revised Edition 2009
                                       (Cap. 1 to Cap. 4xx), one file per section
-acts/<year>/<NNN>-<slug>/             An Act of Parliament as passed: Act No. NNN of <year>
+laws/cap-<n>-<slug>/subsidiary/<slug>/
+                                      Subsidiary legislation printed under that chapter in the Revised Edition,
+                                      where the publisher gives it as a separate document
+acts/<year>/<NNN>-<slug>/             An Act of Parliament (or a pre-1969 Ordinance) as passed: Act No. NNN of <year>
 statutory-rules-and-orders/<year>/<NNN>-<slug>/
                                       A statutory rule or order (regulations, orders, rules) as made: S.R.O. NNN of <year>
 ```
