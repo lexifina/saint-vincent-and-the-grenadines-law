@@ -5,15 +5,15 @@
 <img alt="Saint Vincent and the Grenadines law in this repository: what it holds, changes by the year they took effect, completeness against the official sources, and the correctness of what is held" src="data/effort-light.svg" width="880">
 </picture>
 
-The law of Saint Vincent and the Grenadines as a git history: one file per section, one commit per version on the day it took effect, and the law that made each change as the commit's author. `git blame` names the law behind every line; `git log` lists every change to a section; picking a date gives the text in force that day. Each part here has one version so far, the text as made in 1979.
+The law of Saint Vincent and the Grenadines as a git history: one file per section, one commit per version on the day it took effect, and the law that made each change as the commit's author. `git blame` names the law behind every line; `git log` lists every change to a section; picking a date gives the text in force that day.
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Saint Vincent and the Grenadines' national law, which global-law reads at `saint-vincent-and-the-grenadines/national/acts/`.
 
-**What is in it now:** one law, the Saint Vincent Constitution Order 1979 (S.I. 1979/916), as made, in three parts with 121 provisions: the Constitution (Schedule 1: the preamble, sections 1 to 105 and its Schedule), the transitional provisions (Schedule 2, paragraphs 1 to 13) and the Order's own articles 1 to 3. [`data/laws.csv`](data/laws.csv) gives the Order's days; each folder's `README.md` lists its provisions.
+**What is in it now:** the Saint Vincent Constitution Order 1979 (S.I. 1979/916) as made, in three parts (`constitution/`, `transitional/`, `order/`); 17 chapters of the Laws of Saint Vincent and the Grenadines, Revised Edition 2009, under `laws/` (Cap. 143, Cap. 149, Cap. 151, Cap. 172, Cap. 174, Cap. 177, Cap. 251, Cap. 310, Cap. 312, Cap. 313, Cap. 314, Cap. 315, Cap. 343, Cap. 422, Cap. 435, Cap. 438, Cap. 439), with 1 subsidiary instrument(s) printed under them; 5 Acts as passed under `acts/` and 1 statutory rule(s) and order(s) under `statutory-rules-and-orders/`. The newest version took effect on 2019-12-31. [STRUCTURE.md](STRUCTURE.md) gives the layout and the dating rules; [`data/held.json`](data/held.json) lists the 27 texts found but not taken (mostly page scans without a text layer, which are not OCRed).
 
 Each part is a folder, one file per section or paragraph: `constitution/sec-010.md` is section 10 of the Constitution, protection of freedom of expression; `transitional/transitional-13.md` is transitional paragraph 13; `order/articles.md` holds the Order's three articles.
 
-The text is in English, as the Order was made. legislation.gov.uk has it only as a scanned PDF, so it was read by Tesseract OCR (software, not a language model) and spot-checked against the scan, not proof-read word by word; small slips are possible, and the original governs.
+The text is in English. The Constitution Order is the text as made; legislation.gov.uk has it only as a scanned PDF, so it was read by Tesseract OCR (software, not a language model) and spot-checked against the scan, not proof-read word by word; small slips are possible, and the original governs. Everything else is the publisher's own PDF text layer; no OCR was run for it. Everything else is the publisher's own PDF text layer; no OCR was run for it.
 
 ## Questions as git commands
 
