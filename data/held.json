@@ -337,7 +337,7 @@
  {
   "source": "https://faolex.fao.org/docs/pdf/stv111798.pdf",
   "title": "Geographical Indications Regulations, S.R.O. No. 46 of 2008.",
-  "reason": "another copy of this instrument is used (a longer one)"
+  "reason": "another copy of this instrument is already in the record"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv135212.pdf",
@@ -568,6 +568,16 @@
   "source": "https://www.eccb-centralbank.org/viewPDF/documents/2022-05-12-10-06-17-SVGAnti-Terrorist-Financing-and-Proliferation-Amendment-Act-2017.PDF",
   "title": "SVG Anti Terrorist Financing and Proliferation Amendment Act 2017",
   "reason": "no usable text layer (22 pages, 0 characters): page scans, not OCRed"
+ },
+ {
+  "source": "https://www.eccb-centralbank.org/viewPDF/documents/2022-05-12-09-48-23-SVGProcceds-of-Crime-Act2013.PDF",
+  "title": "SVG Procceds of Crime Act 2013",
+  "reason": "no usable text layer (188 pages, 0 characters): page scans, not OCRed"
+ },
+ {
+  "source": "https://www.eccb-centralbank.org/viewPDF/documents/2022-05-12-09-48-47-SVGProceeds-of-Crime-Amendment-Act-2017.PDF",
+  "title": "SVG Proceeds of Crime Amendment Act 2017",
+  "reason": "no usable text layer (14 pages, 0 characters): page scans, not OCRed"
  },
  {
   "source": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/vc/vc009en.pdf",
