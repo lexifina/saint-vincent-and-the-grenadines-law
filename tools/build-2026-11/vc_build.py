@@ -290,6 +290,8 @@ def plan(have, idx, table):
                 elif last[1] > 2009:
                     HELD.append((src, title, f"Cap. {cap}: consolidated to {('Act No.' if last[2] == 'act' else 'SRO')} {last[0]} of {last[1]}, whose day is not in the House of Assembly lists")); continue
             folder = f"laws/cap-{cap.lower()}-{slug(re.sub(r',?\s*(?:19|20)\d\d$', '', name))}"
+            if any(f.startswith(f"laws/cap-{cap.lower()}-") and f.count("/") == 1 for f in MAIN_DIRS):
+                HELD.append((src, title, f"another copy of Cap. {cap} is already in the record")); continue
             if cap.lower() in caps:
                 # two copies of one chapter: keep the longer
                 if len(text) <= caps[cap.lower()]["len"]:
