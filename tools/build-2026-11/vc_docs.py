@@ -42,7 +42,7 @@ os.makedirs(os.path.join(repo, "data"), exist_ok=True)
 json.dump([dict(source=u, title=t, reason=w) for u, t, w in held], open(os.path.join(repo, "data", "held.json"), "w", encoding="utf8", newline="\n"),
           ensure_ascii=False, indent=1)
 os.makedirs(os.path.join(repo, "tools", "build-2026-11"), exist_ok=True)
-for f in ("acquire.py", "acquire2.py", "vc_build.py", "vc_docs.py", "launch.py", "ship.py"):
+for f in ("acquire.py", "acquire2.py", "acquire3.py", "acquire_pages.py", "vc_build.py", "vc_docs.py", "launch.py", "ship.py"):
     if os.path.exists(os.path.join(ROOT, "tools", f)):
         shutil.copy(os.path.join(ROOT, "tools", f), os.path.join(repo, "tools", "build-2026-11", f))
 rp = os.path.join(repo, "REPRODUCE.md")
@@ -57,7 +57,9 @@ Added on top of the first build, as fast-import commits appended to `main` (no h
 1. `acquire.py` lists and fetches the PDFs: the Inland Revenue Department's legislation page (ird.gov.vc), the Financial
    Intelligence Unit's laws and regulations pages (svgfiu.com), the WIPO Lex profile for Saint Vincent and the Grenadines,
    and the House of Assembly's yearly lists of Acts 1993 to 2025 (assembly.gov.vc; used only for dates). `acquire2.py`
-   crawls the other gov.vc ministry and agency sites (legislation pages only) for more. One request in flight, 1 second
+   crawls the other gov.vc ministry and agency sites (legislation pages only) for more; `acquire3.py` takes the FAOLEX
+   records for Saint Vincent and the Grenadines listed in faolex.fao.org's documents sitemap (entries ending `-vct-<year>`);
+   `acquire_pages.py` takes the Eastern Caribbean Central Bank's legislation pages. One request in flight, 1 second
    apart, backing off on 429 and 5xx and stopping a host on 403 or a challenge.
 2. `vc_build.py <repo>` keeps only PDFs whose text layer has at least 300 characters a page (no OCR), splits each into
    sections and appends one commit per instrument, dated as [STRUCTURE.md](STRUCTURE.md) says. Instruments whose

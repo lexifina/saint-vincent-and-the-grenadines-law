@@ -80,12 +80,14 @@ Added on top of the first build, as fast-import commits appended to `main` (no h
 1. `acquire.py` lists and fetches the PDFs: the Inland Revenue Department's legislation page (ird.gov.vc), the Financial
    Intelligence Unit's laws and regulations pages (svgfiu.com), the WIPO Lex profile for Saint Vincent and the Grenadines,
    and the House of Assembly's yearly lists of Acts 1993 to 2025 (assembly.gov.vc; used only for dates). `acquire2.py`
-   crawls the other gov.vc ministry and agency sites (legislation pages only) for more. One request in flight, 1 second
+   crawls the other gov.vc ministry and agency sites (legislation pages only) for more; `acquire3.py` takes the FAOLEX
+   records for Saint Vincent and the Grenadines listed in faolex.fao.org's documents sitemap (entries ending `-vct-<year>`);
+   `acquire_pages.py` takes the Eastern Caribbean Central Bank's legislation pages. One request in flight, 1 second
    apart, backing off on 429 and 5xx and stopping a host on 403 or a challenge.
 2. `vc_build.py <repo>` keeps only PDFs whose text layer has at least 300 characters a page (no OCR), splits each into
    sections and appends one commit per instrument, dated as [STRUCTURE.md](STRUCTURE.md) says. Instruments whose
    `Source:` is already on `main` are skipped, so it can be re-run as more PDFs arrive.
 3. `vc_docs.py <repo>` writes this section, `STRUCTURE.md`, `LICENSE`, `corpus.json` and `data/held.json`.
 
-State at this build: 24 Revised Edition chapters, 1 subsidiary instruments under them, 23 Acts,
-12 statutory rules and orders; 117 texts held back (37 no Act or S.R.O. number found in the title or the text, 33 no usable text layer, 29 no in-force day found, 3 made in or after 2009 and no day found in the text, 2 the PDF is the Bill as printed, 1 Cap. 52: a chapter text whose edition).
+State at this build: 25 Revised Edition chapters, 1 subsidiary instruments under them, 23 Acts,
+12 statutory rules and orders; 119 texts held back (37 no Act or S.R.O. number found in the title or the text, 35 no usable text layer, 29 no in-force day found, 3 made in or after 2009 and no day found in the text, 2 the PDF is the Bill as printed, 2 another copy of this instrument is already in the record).
