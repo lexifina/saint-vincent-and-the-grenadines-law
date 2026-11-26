@@ -1,6 +1,24 @@
-The legal text is the Saint Vincent Constitution Order 1979 (S.I. 1979/916), as made, from legislation.gov.uk (The National Archives), read from the scanned PDF by OCR.
+Lexifina's own contributions (the arrangement of the history, the file layout, the commit messages, the tables and
+the tools) are dedicated to the public domain under CC0 1.0 Universal:
+https://creativecommons.org/publicdomain/zero/1.0/
 
-Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
+The legal text keeps its sources' own terms:
 
-Lexifina's own contributions (the arrangement of the history, the commit messages, the tables and the
-tools) are dedicated to the public domain under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+- The Saint Vincent Constitution Order 1979 (S.I. 1979/916), as made (constitution/, transitional/, order/): from
+  legislation.gov.uk (The National Archives), read from the scanned PDF by OCR in the first build. Contains public
+  sector information licensed under the Open Government Licence v3.0:
+  https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+
+- Chapters of the Laws of Saint Vincent and the Grenadines, Revised Edition 2009, and Acts and statutory rules and
+  orders (laws/, acts/, statutory-rules-and-orders/): official texts of the Government of Saint Vincent and the
+  Grenadines, as published by its Inland Revenue Department (https://ird.gov.vc/index.php/legislation), Ministry of
+  Finance (https://finance.gov.vc/), Financial Intelligence Unit (https://www.svgfiu.com/index.php/resources/law-regulations)
+  and other ministry and agency sites under gov.vc, and copies supplied to WIPO Lex
+  (https://www.wipo.int/wipolex/en/members/profile/VC). None of these sites states a licence or terms of use for the
+  texts. The laws are official texts of the State; this repository claims no rights in them. Each commit's Source
+  trailer names the PDF it was taken from.
+
+- Dates of Acts: from the House of Assembly's yearly lists of Acts (https://assembly.gov.vc/assembly/index.php/acts-sp-1308988606),
+  no stated terms.
+
+Not legal advice and not an official publication; the official texts govern.

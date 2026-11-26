@@ -1,0 +1,14 @@
+{
+  "corpus": "vc/national/acts",
+  "name": "Saint Vincent and the Grenadines: the Constitution Order 1979, chapters of the Revised Edition 2009, Acts and statutory rules and orders",
+  "label": "Saint Vincent and the Grenadines",
+  "language": "en",
+  "folders": [
+    "constitution",
+    "transitional",
+    "order",
+    "laws",
+    "acts",
+    "statutory-rules-and-orders"
+  ]
+}
