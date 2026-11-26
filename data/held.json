@@ -95,18 +95,8 @@
   "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
-  "source": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/vc/vc015en_1.pdf",
-  "title": "Copyright Act, 2003 (Act No. 21 of 2003)",
-  "reason": "no in-force day found"
- },
- {
   "source": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/vc/vc028en_1.pdf",
   "title": "Eastern Caribbean Supreme Court Civil Procedure Rules (Revised Edition) 2023",
-  "reason": "no in-force day found"
- },
- {
-  "source": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/vc/vc007en.pdf",
-  "title": "Geographical Indications Regulations, 2008",
   "reason": "no in-force day found"
  },
  {
@@ -118,6 +108,466 @@
   "source": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/vc/vc014en.pdf",
   "title": "Constitution of Saint Vincent and the Grenadines",
   "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "http://foreign.gov.vc/foreign/images/stories/Foreign_Affairs/import-and-export-control-regulations.pdf",
+  "title": "Import and Export Control Regulations",
+  "reason": "no usable text layer (9 pages, 0 characters): page scans, not OCRed"
+ },
+ {
+  "source": "http://foreign.gov.vc/foreign/images/stories/Foreign_Affairs/price-control-order.pdf",
+  "title": "Price Control Order",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "http://foreign.gov.vc/foreign/images/stories/Trade/Article_pdf/price control motor vehicles amendment order.pdf",
+  "title": "Motor Vehicles Price Control Order",
+  "reason": "no usable text layer (1 pages, 0 characters): page scans, not OCRed"
+ },
+ {
+  "source": "http://foreign.gov.vc/foreign/images/stories/Trade/Article_pdf/price control order deletion of articles.pdf",
+  "title": "Deletion of Articles Price Control Order",
+  "reason": "no usable text layer (3 pages, 0 characters): page scans, not OCRed"
+ },
+ {
+  "source": "http://foreign.gov.vc/foreign/images/stories/Trade/Article_pdf/price control order lpg.pdf",
+  "title": "LPG Price Control Order",
+  "reason": "no usable text layer (1 pages, 0 characters): page scans, not OCRed"
+ },
+ {
+  "source": "https://tourism.gov.vc/tourism/images/stories/PDF/Tourism_Month_Of_Activites2019.pdf",
+  "title": "Tourism_Month_Of_Activites2019.pdf",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "http://audit.gov.vc/audit/images/stories/Acts/Finance_Adminiatration_Act.pdf",
+  "title": "Finance Administration Act",
+  "reason": "no usable text layer (46 pages, 0 characters): page scans, not OCRed"
+ },
+ {
+  "source": "http://audit.gov.vc/audit/images/stories/Acts/svgconstitutionorder19791.pdf",
+  "title": "Saint Vincent and the Grenadines Constitution Order 1979",
+  "reason": "no usable text layer (21 pages, 0 characters): page scans, not OCRed"
+ },
+ {
+  "source": "http://pmoffice.gov.vc/pmoffice/images/stories/PDF/Letter_dd_61022_to_UNFCCC_RE_THE_PARTICIPATION_OF_THE_REPUBLIC_OF_CHINA_TAIWAN_IN_THE_UNFCCC_AND_ITS_ACTIVITIES_1.pdf",
+  "title": "Letter to the Executive Secretary, UNFCCC RE the Participation of the Republic of China (Taiwan) in the UNFCCC and it's Activities",
+  "reason": "no usable text layer (2 pages, 0 characters): page scans, not OCRed"
+ },
+ {
+  "source": "https://www.gov.vc/images/PoliciesActsAndBills/SVG_Freedom_of_Information_Act_2003.pdf",
+  "title": "Freedom of Information Act",
+  "reason": "no usable text layer (26 pages, 0 characters): page scans, not OCRed"
+ },
+ {
+  "source": "https://www.gov.vc/images/PoliciesActsAndBills/SVG_Cybercrime_Act_2016.pdf",
+  "title": "Cybercrime Act",
+  "reason": "no usable text layer (32 pages, 0 characters): page scans, not OCRed"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv2109.pdf",
+  "title": "Maritime Areas Act, 1983 (Act No. 15).",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv2112.pdf",
+  "title": "Fisheries Act, 1986 (Cap. 52).",
+  "reason": "Cap. 52: a chapter text whose edition (1990 or 2009) cannot be told from it"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv2114.pdf",
+  "title": "Merchant Shipping Act, 1982 (Act No. 22).",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv3367.pdf",
+  "title": "Forests Ordinance (No. 25 of 1945).",
+  "reason": "Cap. 23: a chapter text whose edition (1990 or 2009) cannot be told from it"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv5746.pdf",
+  "title": "Wildlife Protection Act, 1987.",
+  "reason": "Cap. 55: a chapter text whose edition (1990 or 2009) cannot be told from it"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv8000.pdf",
+  "title": "Caribbean Food Corporation (Saint Vincent) Act, 1981 (Act No. 11 of 1981).",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv8001.pdf",
+  "title": "Beach Protection Act 1981 (Act No. 10 of 1981).",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv8002.pdf",
+  "title": "Saint Vincent and the Grenadines Port Authority Act, 1987 (Act No. 26 of 1987).",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv17783.pdf",
+  "title": "Crown Lands (Rent) Regulations (S.R.O. No. 25 of 1983).",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv17787.pdf",
+  "title": "Agriculture Act No. 23 of 1951.",
+  "reason": "Cap. 40: a chapter text whose edition (1990 or 2009) cannot be told from it"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv17787original.pdf",
+  "title": "Agriculture Act No. 23 of 1951.",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv17851.pdf",
+  "title": "Agricultural Small Tenancies Act, 1957 (Cap. 29).",
+  "reason": "Cap. 29: a chapter text whose edition (1990 or 2009) cannot be told from it"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv17852.pdf",
+  "title": "Agriculture (Amendment) Ordinance, 1956 (No. 21 of 1956).",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv17854.pdf",
+  "title": "Pesticides Control Act, 1973.",
+  "reason": "Cap. 42: a chapter text whose edition (1990 or 2009) cannot be told from it"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv17857.pdf",
+  "title": "Town and Country Planning Act, 1976 (No. 8 of 1976).",
+  "reason": "the PDF is the Bill as printed (Act number left blank), not the Act"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv41513.pdf",
+  "title": "Banana (Protection and Quality Control) Regulations.",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv41515.pdf",
+  "title": "Birds and Fish Protection Ordinance.",
+  "reason": "Cap. 14: a chapter text whose edition (1990 or 2009) cannot be told from it"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv41516.pdf",
+  "title": "Birds and Fish Protection (Amendment) Ordinance (No. 36 of 1946).",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv41517.pdf",
+  "title": "Birds and Fish Protection (Amendment) Ordinance (No. 18 of 1954).",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv41850.pdf",
+  "title": "Crown Lands (Sale) Regulations (S.R.O. No. 24 of 1983).",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv48698.pdf",
+  "title": "Miscellaneous Amendments Act, 1991 (Act No. 16 of 1991).",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv48934o.pdf",
+  "title": "Central Water and Sewerage Authority Act 1991 (Chapter 403).",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv48938.pdf",
+  "title": "Central Water and Sewerage Authority (Water Supply) Regulations, 1991 (S.R O No. 29 of 1991).",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv48942.pdf",
+  "title": "Central Water and Sewerage Authority (Sewerage) Regulations, 1991 (S.R O No. 30 of 1991).",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv48944.pdf",
+  "title": "Environmental Health Services Act, 1991 (No. 14 of 1991).",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv48946.pdf",
+  "title": "Litter Act (No. 15 of 1991).",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv77974.pdf",
+  "title": "Fisheries (Fish and Fish Products) Regulations (S.R.O. No. 12 of 2006).",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv77975.pdf",
+  "title": "Beekeeping and Bee Products Act (Chapter 50).",
+  "reason": "Cap. 50: a chapter text whose edition (1990 or 2009) cannot be told from it"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv77976.pdf",
+  "title": "National Parks Act, 2002 (No. 33 of 2002).",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv78011.pdf",
+  "title": "Application of English Law Act (Cap. 8).",
+  "reason": "Cap. 8: a chapter text whose edition (1990 or 2009) cannot be told from it"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv102999.pdf",
+  "title": "Crown Lands (Sale) (Amendment) Regulations (S.R.O. No. 11 of 2010).",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv106874.pdf",
+  "title": "Chateaubelair Town Board (Market) By-Laws (S.R.O. No. 17 of 2010).",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv111713.pdf",
+  "title": "Central Water and Sewerage Authority (Sewerage) (Amendment) Regulations, 2012 (S.R.O No. 3 of 2012).",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv111715.pdf",
+  "title": "Central Water and Sewerage Authority (Water Supply) (Amendment) Regulations, 2012 (S.R.O No. 4 of 2012).",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv111798.pdf",
+  "title": "Geographical Indications Regulations, S.R.O. No. 46 of 2008.",
+  "reason": "another copy of this instrument is used (a longer one)"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv135212.pdf",
+  "title": "Constitution of St. Vincent and the Grenadines.",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv137162.pdf",
+  "title": "National Emergency and Disaster Management Act (No. 15 of 2006).",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv141059.pdf",
+  "title": "National Economic and Social Development Plan 2013-2025.",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv143765.pdf",
+  "title": "Energy Action Plan for St. Vincent and the Grenadines.",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv145970.pdf",
+  "title": "Merchant Shipping (Amendment) Act, 2007 (Act No. 31 of 2007).",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv145971.pdf",
+  "title": "Ship and Port Facility Security Regulations 2004.",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv146076.pdf",
+  "title": "Notice No. 60 on Archipelagic Closing Lines of Saint Vincent and the Grenadines.",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv169572.pdf",
+  "title": "Convention on Biological Diversity (CBD) Strategy and Action Plan.",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv169702.pdf",
+  "title": "National Strategic Health Plan 2007-2012.",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv172922.pdf",
+  "title": "Food and Nutrition Security Policy and Action Plan",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv172929.pdf",
+  "title": "Policy Framework and Strategic Plan for Agricultural Development 2012-2018",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv175207.pdf",
+  "title": "Forest Resource Conservation Act, 1992 (No. 47 of 1992).",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv176342.pdf",
+  "title": "Geothermal Resources Development Act No. 13 of 2015.",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv176419.pdf",
+  "title": "Land Acquisition Act, Cap. 241.",
+  "reason": "Cap. 241: a chapter text whose edition (1990 or 2009) cannot be told from it"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv176420.pdf",
+  "title": "Noise Control Act No. 18 of 1988.",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv176800.pdf",
+  "title": "National Parks (Amendment) Act (No. 13 of 2010).",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv177132.pdf",
+  "title": "Agricultural Produce and Livestock (Prevention of Theft) Act No. 49 of 2007.",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv185380.pdf",
+  "title": "Saint Vincent & the Grenadines Revised National Biodiversity Strategy and Action Plan 2015 - 2020.",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv191690.pdf",
+  "title": "St. Vincent and the Grenadines Intended Nationally Determined Contribution.",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv192156.pdf",
+  "title": "Cooperative Societies Act No. 12 of 2012.",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv192198.pdf",
+  "title": "National Adaptation Plan of Saint Vincent and Grenadines.",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv192498.pdf",
+  "title": "Customs (Control and Management) Act Cap. 422.",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv199829.pdf",
+  "title": "National Climate Change Policy of Saint Vincent and the Grenadines 2019.",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv199830.pdf",
+  "title": "National Environmental Management Strategy and Action Plan 2004-2006.",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv199838.pdf",
+  "title": "Comprehensive Disaster Management Policy 2014.",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv199865.pdf",
+  "title": "National Energy Policy - Sustainable Energy for Saint Vincent and Grenadines.",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv199866.pdf",
+  "title": "Energy Action Plan for Saint Vincent and the Grenadines.",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv218037.pdf",
+  "title": "National Implementation Plan for the Stockholm Convention on Persistent Organic Pollutants.",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv219972.pdf",
+  "title": "Public Procurement Act (No. 34 of 2018)",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv220026.pdf",
+  "title": "Second National Communication on Climate Change.",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv223437.pdf",
+  "title": "The Plant Breeders' Protection Act (No. 28 of 2019)",
+  "reason": "another copy of this instrument is already in the record"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv223440.pdf",
+  "title": "The Trade Marks Regulations, Statutory Rules and Orders No. 13 of 2004.",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv225917.pdf",
+  "title": "The Imported Aerated Waters (Special Levy) Act (No. 23 of 1983) Chapter 434.",
+  "reason": "Cap. 434: a chapter text whose edition (1990 or 2009) cannot be told from it"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv225984.pdf",
+  "title": "Import and Export (Control) Regulations, Statutory Instrument No. 55 of 2008.",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv225985.pdf",
+  "title": "Import and Export (Control) (Amendment) Regulations, Statutory Instrument No. 38 of 2022.",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv240038.pdf",
+  "title": "Saint Vincent and the Grenadines Updated Nationally Determined Contribution for the period 2020-2030.",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv243758.pdf",
+  "title": "National Action Plan for the Prevention and Control of Non-Communicable Diseases 2017-2025.",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv243997.pdf",
+  "title": "Fisheries (Prohibition on Harvest) Regulations, 2017.",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv243998.pdf",
+  "title": "Fisheries (Prevention of Illegal, Unreported and Unregulated Fishing) Regulations, 2017.",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://faolex.fao.org/docs/pdf/stv248172.pdf",
+  "title": "St. Vincent and the Grenadines National Biodiversity Strategy and Action Plan (NBSAP) 2026-2030",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://www.eccb-centralbank.org/viewPDF/documents/2022-05-12-10-06-10-AMLCFTSectionsofSVG-LegislationDesignating.pdf",
+  "title": "AML CFT Sections of SVG Legislation Designating",
+  "reason": "no usable text layer (2 pages, 0 characters): page scans, not OCRed"
+ },
+ {
+  "source": "https://www.eccb-centralbank.org/viewPDF/documents/2022-05-12-09-45-02-SVG-AMLCFT-Legislation-Regulations-2014.PDF",
+  "title": "SVG AML CFT Legislation Regulations 2014",
+  "reason": "no usable text layer (48 pages, 0 characters): page scans, not OCRed"
+ },
+ {
+  "source": "https://www.eccb-centralbank.org/viewPDF/documents/2022-05-12-10-06-13-SVGAMLTFAmendmentRegulations2017.PDF",
+  "title": "SVG AML TF Amendment Regulations 2017",
+  "reason": "no usable text layer (4 pages, 0 characters): page scans, not OCRed"
+ },
+ {
+  "source": "https://www.eccb-centralbank.org/viewPDF/documents/2022-05-12-09-46-06-SVGAML-CFT-Code-2017.PDF",
+  "title": "SVG AML CFT Code 2017",
+  "reason": "no usable text layer (100 pages, 0 characters): page scans, not OCRed"
+ },
+ {
+  "source": "https://www.eccb-centralbank.org/viewPDF/documents/2022-05-12-09-47-28-SVGAnti-TerroristFinancingandProliferationAct2015.PDF",
+  "title": "SVG Anti-Terrorist Financing and Proliferation Act 2015",
+  "reason": "no usable text layer (78 pages, 0 characters): page scans, not OCRed"
+ },
+ {
+  "source": "https://www.eccb-centralbank.org/viewPDF/documents/2022-05-12-10-06-17-SVGAnti-Terrorist-Financing-and-Proliferation-Amendment-Act-2017.PDF",
+  "title": "SVG Anti Terrorist Financing and Proliferation Amendment Act 2017",
+  "reason": "no usable text layer (22 pages, 0 characters): page scans, not OCRed"
  },
  {
   "source": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/vc/vc009en.pdf",

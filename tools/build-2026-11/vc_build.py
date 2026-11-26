@@ -58,6 +58,9 @@ def acts_lists(idx):
             chunk = t[prev:m.start()]
             prev = m.end()
             dates = []
+            chunk = re.sub(r"\b(\d{1,2})\s*/\s*(\d{1,2})(?=\s*[./]\s*\d{1,2}\s*[./])", r"\2", chunk)  # "26/27. 06. 03": the later day
+            chunk = re.sub(r"\b(\d{1,2})\s*(?:st|nd|rd|th)?\s+([A-Za-z]{3,})\.?,?\s+(\d{2})\b(?!\d)",
+                           lambda m: f"{m.group(1)} {m.group(2)} {('19' if int(m.group(3)) > 50 else '20') + m.group(3)}", chunk)
             for dm in re.finditer(DAY + r"|(\d{1,2})\s*[./]\s*(\d{1,2})\s*[./]\s*(\d{2,4})", chunk):
                 g = dm.groups()
                 if g[0]:
@@ -113,7 +116,7 @@ SCHED = re.compile(r"^\s*(?:(?:FIRST|SECOND|THIRD|FOURTH|FIFTH|SIXTH|SEVENTH|EIG
 
 
 def run_of(ms):
-    starts = [i for i, m in enumerate(ms) if m.group(1) == "1"]
+    starts = [i for i, m in enumerate(ms) if m.group(1) == "1"][:40]  # bound the work on long texts
     best = []
     for s in starts:
         seq, last = [ms[s]], numkey("1")
@@ -177,10 +180,16 @@ def done_sources(repo):
 
 
 SUBS = []
+NUMS = {}
+MAIN_DIRS = set()
 
 
 def clean_title(t):
     t = re.sub(r"^Cap\.?\s*\d+[A-Z]?\s+", "", t)
+    t = re.sub(r"\s*\((?:Chapter|Cap\.)[^)]*\)\.?\s*$", "", t).rstrip(".")
+    t = re.sub(r"\s*\((?:S\.?\s?R\.?\s?O\.?|Act|No\.)[^)]*\)\.?", "", t)
+    t = re.sub(r",?\s*(?:Chapter|Cap\.?)\s*(?:No\.?\s*)?\d+[A-Z]?\b.*$", "", t)
+    t = re.sub(r",?\s*No\.?\s*\d+\s*(?:of\s*(?:(?:19|20)\d\d)?)?\.?\s*$", "", t)
     t = re.sub(r",?\s*Cap\.?\s*\d+[A-Z]?\b.*$", "", t)
     t = re.sub(r"\s*\((?:Act|S\.?R\.?O)[^)]*\)\s*$", "", t)
     t = re.sub(r"\s*\((?:Act|S\.?R\.?O)[^)]*\)\s*$", "", t)
@@ -225,6 +234,8 @@ def plan(have, idx, table):
         src = r["url"].split("?")[0] if "wipolex-res" in r["url"] else r["url"]
         title = re.sub(r"\s+", " ", r["title"]).strip()
         title = re.sub(r"\s*\([\d.]+\s*[kKM]B\)\s*$", "", title)
+        title = re.sub(r"\bno\.\s*(?=\d)", "No. ", title)
+        title = re.sub(r",\s*(No\. \d{1,3} of (?:19|20)\d\d)\.?(?=\s|$)", r" (\1)", title)
         if src in have or url in have:
             continue
         if r.get("status") != 200 or not r.get("file"):
@@ -246,7 +257,12 @@ def plan(have, idx, table):
             files = [("text.md", text)]
         source_name = ("WIPO Lex (text supplied by the Government of Saint Vincent and the Grenadines)" if r["source"].startswith("WIPO")
                        else {"ird.gov.vc": "Inland Revenue Department, Saint Vincent and the Grenadines (ird.gov.vc)",
-                             "svgfiu.com": "Financial Intelligence Unit, Saint Vincent and the Grenadines (svgfiu.com)"}.get(r["source"], r["source"]))
+                             "svgfiu.com": "Financial Intelligence Unit, Saint Vincent and the Grenadines (svgfiu.com)",
+                             "faolex.fao.org": "FAOLEX, the FAO database of national legislation (a copy of the official text)",
+                             "eccb-centralbank.org": "the Eastern Caribbean Central Bank (a copy of the official text)"}
+                       .get(r["source"], f"the Government of Saint Vincent and the Grenadines ({r['source']})"))
+        if r["source"] == "faolex.fao.org":
+            page = r.get("record")
         page = r["source"].split(" ", 2)[2] if r["source"].startswith("WIPO Lex ") else None
         if cm and re.search(r"(?i)Revised|Act\s+No\.|ARRANGEMENT", head):
             cap = cm.group(1)
@@ -263,6 +279,8 @@ def plan(have, idx, table):
                 continue
             amends = [(int(a[1] or a[3]), int(a[2] or a[4]), "act" if a[1] else "sro") for a in AMEND.findall(head[:4000])]
             last = max(amends, key=lambda x: (x[1], x[2] == "act")) if amends else None
+            if r["source"] == "faolex.fao.org" and (last is None or last[1] <= 1990):
+                HELD.append((src, title, f"Cap. {cap}: a chapter text whose edition (1990 or 2009) cannot be told from it")); continue
             d, basis = EDITION, ("1 January 2009: the Revised Edition 2009 states the laws in operation on that day; "
                                  "the chapter lists its amending laws, and its text is the revised text")
             if last and last[1] >= 2009:
@@ -305,16 +323,41 @@ def plan(have, idx, table):
         ty = re.search(r"\b((?:19|20)\d\d)\b", title)
         m = next((x for x in ms_ if ty and x.group(2) == ty.group(1)), None) or (None if ty else (ms_[0] if ms_ else None))
         sm_ = re.search(r"\b(?:S\.\s?R\.\s?(?:&|and)\s?O\.|SRO|S\.R\.O\.)\s*(?:No\.?\s*)?(\d{1,3})\s+of\s+((?:19|20)\d\d)", title + "\n" + head[:3000], re.I)
-        is_sro = bool(re.search(r"Regulations?|Order|Rules|Code\b", title)) and not re.search(r"\bAct\b", title)
+        is_sro = bool(re.search(r"Regulations?|Order|Rules|Code\b|By-?Laws|Notice|Proclamation", title)) and not re.search(r"\bAct\b", title)
         if is_sro and sm_:
             n, y = int(sm_.group(1)), int(sm_.group(2))
         elif not is_sro and m:
             n, y = int(m.group(1)), int(m.group(2))
+        elif re.search(r"\((?:Act |S\.R\.O\. )?No\.?\s*(\d{1,3})\s+of\s+((?:19|20)\d\d)\)", title):
+            g = re.search(r"\((?:Act |S\.R\.O\. )?No\.?\s*(\d{1,3})\s+of\s+((?:19|20)\d\d)\)", title)
+            n, y = int(g.group(1)), int(g.group(2))
+        elif is_sro and re.search(r"(?i)^statutory rules and orders?\s*(?:no\.?\s*)?(\d{1,3})\b", title) and \
+                re.search(r"^\s*((?:19|20)\d\d)\s+NO\.\s*(\d{1,3})\s*$", head[:800], re.M):
+            g = re.search(r"^\s*((?:19|20)\d\d)\s+NO\.\s*(\d{1,3})\s*$", head[:800], re.M); n, y = int(g.group(2)), int(g.group(1))
+        elif not is_sro and ty and re.search(r"\((?:Act )?No\.?\s*(\d{1,3})\)", title):
+            n, y = int(re.search(r"\((?:Act )?No\.?\s*(\d{1,3})\)", title).group(1)), int(ty.group(1))
+        elif ty and re.search(r"\bAct No\.?\s*(\d{1,3}) of ((?:19|20)\d\d)", title):
+            g = re.search(r"\bAct No\.?\s*(\d{1,3}) of ((?:19|20)\d\d)", title); n, y = int(g.group(1)), int(g.group(2))
+        elif is_sro and re.search(r"(?i)^statutory rules and orders?\s*(?:no\.?\s*)?(\d{1,3})\b", title) and \
+                re.search(r"^\s*((?:19|20)\d\d)\s+NO\.\s*(\d{1,3})\s*$", head[:800], re.M):
+            g = re.search(r"^\s*((?:19|20)\d\d)\s+NO\.\s*(\d{1,3})\s*$", head[:800], re.M); n, y = int(g.group(2)), int(g.group(1))
         elif is_sro and re.search(r"((?:19|20)\d\d)\s*$", title):
             n, y = None, int(re.search(r"((?:19|20)\d\d)\s*$", title).group(1))
         else:
             HELD.append((src, title, "no Act or S.R.O. number found in the title or the text")); continue
-        short = re.sub(r"\s*\((?:Act No|as amended|Revised Edition)[^)]*\)?.*$", "", title).strip().rstrip(",")
+        short = re.sub(r"\s*\((?:Act No|S\.\s?R\.\s?O|SRO|No\.|Cap\.|as amended|Revised Edition)[^)]*\)?.*$", "", title).strip().rstrip(".,")
+        short = clean_title(short) or short
+        if re.match(r"(?i)statutory rules", short):
+            own = re.search(r"^\s*([A-Z][A-Z0-9 ()&,.'’-]{8,}?(?:REGULATIONS|ORDER|RULES|NOTICE|PROCLAMATION|BY-LAWS)[ ,]*(?:19|20)\d\d)\s*$",
+                            head[:4000], re.M)
+            cited = re.search(r"may be cited as (?:the\s+)?(.{8,160}?(?:19|20)\d\d)", re.sub(r"\s+", " ", head[:6000]))
+            if cited:
+                short = cited.group(1).strip()
+            elif own:
+                short = re.sub(r"[A-Za-z]+", lambda w: w.group(0) if w.group(0) in ("and", "of", "the", "for", "in", "no")
+                               else w.group(0).capitalize(), re.sub(r"\s+", " ", own.group(1)).lower()).replace("(no.", "(No.")
+            else:
+                short = re.sub(r"(?i)^statutory rules and orders?\s*(?:no\.?\s*)?\d+(?:\s+of\s+\d{4})?[,\s]*", "", short) or short
         d, basis = (None, None)
         upto = re.search(r"as amended (?:up )?to (?:Act No\.?\s*)?(\d{1,3}) of ((?:19|20)\d\d)", title, re.I) or \
             re.search(r"as amended by Act No\.?\s*(\d{1,3}) of ((?:19|20)\d\d)\)?\s*$", title, re.I)
@@ -334,6 +377,21 @@ def plan(have, idx, table):
             if c and abs(c.year - y) <= 2:
                 d, basis = c, "commencement day stated in the text"
         if d is None:
+            cm2 = re.search(r"\[\s*Date of commencement:?\s*" + DAY, text[:20000], re.I)
+            cm2 = mkdate(*cm2.groups()) if cm2 else None
+            if cm2 and abs(cm2.year - y) <= 3:
+                d, basis = cm2, "date of commencement printed under the title"
+        if d is None:
+            gz = re.search(r"\(\s*Gazetted\s+" + DAY, text[:8000], re.I)
+            gz = mkdate(*gz.groups()) if gz else None
+            if gz and abs(gz.year - y) <= 1:
+                d, basis = gz, "day of publication in the Gazette printed at the head of the text (in operation on publication unless it provides otherwise)"
+        if d is None:
+            br = re.search(r"\[\s*" + DAY + r"\.?\s*\]", text[:8000])
+            br = mkdate(*br.groups()) if br else None
+            if br and abs(br.year - y) <= 1:
+                d, basis = br, "date printed in brackets under the long title (the day of commencement or publication the Act records)"
+        if d is None:
             mde = re.search(r"MADE\s+(?:by.{0,200}?)?(?:this\s+)?" + DAY, text, re.I | re.S)
             mde = mkdate(*mde.groups()[-3:]) if mde else None
             if mde and abs(mde.year - y) <= 1:
@@ -343,9 +401,19 @@ def plan(have, idx, table):
         kind = "sro" if is_sro else "act"
         folder = ((f"statutory-rules-and-orders/{y}/" + (f"{n:03d}-" if n else "") + slug(short)) if is_sro
                   else f"acts/{y}/{n:03d}-{slug(short)}")
+        if n and not consolidated:
+            prefix = folder.rsplit("/", 1)[0] + f"/{n:03d}-"
+            if any(f.startswith(prefix) for f in MAIN_DIRS):
+                HELD.append((src, title, "another copy of this instrument is already in the record")); continue
+            if prefix in NUMS:
+                other = NUMS[prefix]
+                if len(text) <= other["len"]:
+                    HELD.append((src, title, "another copy of this instrument is used (a longer one)")); continue
+                rows.remove(other["row"]); HELD.append((other["src"], other["title"], "another copy of this instrument is used (a longer one)"))
         rows.append(dict(date=d, folder=folder, files=files,
                          author=((f"S.R.O. {n} of {y}" if n else short) if is_sro else
-                                 f"Act No. {consolidated[0] if consolidated else n} of {consolidated[1] if consolidated else y}"),
+                                 ("Ordinance No." if "Ordinance" in title and not consolidated else "Act No.") +
+                                 f" {consolidated[0] if consolidated else n} of {consolidated[1] if consolidated else y}"),
                          email=(f"act-{consolidated[1]}-{consolidated[0]}@gov.vc.invalid" if consolidated else
                                 f"{kind}-{y}-{n}@gov.vc.invalid" if n else f"{slug(short)[:50]}@gov.vc.invalid"), kind="enactment",
                          subject=(f"{short}: as amended up to Act No. {consolidated[0]} of {consolidated[1]}, in force {d.isoformat()}"
@@ -357,6 +425,8 @@ def plan(have, idx, table):
                                  f"{len(files)} files: the front matter, one per section and each schedule.")],
                          trailers=[("In-force", d.isoformat()), ("In-force-basis", basis), ("Text-source", tsrc),
                                    ("Source", src), ("Source-sha256", r["sha256"])] + ([("Source-page", page)] if page else [])))
+        if n and not consolidated:
+            NUMS[folder.rsplit("/", 1)[0] + f"/{n:03d}-"] = dict(len=len(text), row=rows[-1], src=src, title=title)
     plan_subs(caps, rows)
     return rows
 
@@ -373,6 +443,8 @@ def main():
     idx = json.load(open(os.path.join(ROOT, "leg", "fetched.json"), encoding="utf-8"))
     table = acts_lists(idx)
     json.dump(table, open(os.path.join(ROOT, "leg", "acts_lists.json"), "w", encoding="utf-8"), indent=0)
+    MAIN_DIRS.update(subprocess.run(["git", "-C", repo, "ls-tree", "-r", "-d", "--name-only", "main"],
+                                    capture_output=True, text=True).stdout.split())
     rows = plan(done_sources(repo), idx, table)
     rows.sort(key=lambda r: (r["date"], r["folder"]))
     json.dump(HELD, open(os.path.join(ROOT, "leg", "held.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)

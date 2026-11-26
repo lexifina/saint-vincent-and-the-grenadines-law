@@ -13,9 +13,10 @@ The legal text keeps its sources' own terms:
   orders (laws/, acts/, statutory-rules-and-orders/): official texts of the Government of Saint Vincent and the
   Grenadines, as published by its Inland Revenue Department (https://ird.gov.vc/index.php/legislation), Ministry of
   Finance (https://finance.gov.vc/), Financial Intelligence Unit (https://www.svgfiu.com/index.php/resources/law-regulations)
-  and other ministry and agency sites under gov.vc, and copies supplied to WIPO Lex
-  (https://www.wipo.int/wipolex/en/members/profile/VC). None of these sites states a licence or terms of use for the
-  texts. The laws are official texts of the State; this repository claims no rights in them. Each commit's Source
+  and other ministry and agency sites under gov.vc; and copies of official texts held by WIPO Lex
+  (https://www.wipo.int/wipolex/en/members/profile/VC), FAOLEX (https://faolex.fao.org/; FAO asks that FAOLEX be
+  acknowledged as the source of the copy) and the Eastern Caribbean Central Bank (https://www.eccb-centralbank.org/).
+  The government sites state no licence or terms of use for the texts. The laws are official texts of the State; this repository claims no rights in them. Each commit's Source
   trailer names the PDF it was taken from.
 
 - Dates of Acts: from the House of Assembly's yearly lists of Acts (https://assembly.gov.vc/assembly/index.php/acts-sp-1308988606),

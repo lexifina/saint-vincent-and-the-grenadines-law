@@ -87,5 +87,5 @@ Added on top of the first build, as fast-import commits appended to `main` (no h
    `Source:` is already on `main` are skipped, so it can be re-run as more PDFs arrive.
 3. `vc_docs.py <repo>` writes this section, `STRUCTURE.md`, `LICENSE`, `corpus.json` and `data/held.json`.
 
-State at this build: 17 Revised Edition chapters, 1 subsidiary instruments under them, 5 Acts,
-1 statutory rules and orders; 27 texts held back (18 no usable text layer, 3 no in-force day found, 3 made in or after 2009 and no day found in the text, 2 no Act or S.R.O. number found in the title or the text, 1 the PDF is the Bill as printed).
+State at this build: 24 Revised Edition chapters, 1 subsidiary instruments under them, 23 Acts,
+12 statutory rules and orders; 117 texts held back (37 no Act or S.R.O. number found in the title or the text, 33 no usable text layer, 29 no in-force day found, 3 made in or after 2009 and no day found in the text, 2 the PDF is the Bill as printed, 1 Cap. 52: a chapter text whose edition).
