@@ -31,8 +31,11 @@ def numkey(n):
 
 def mkdate(dd, mm, yy):
     mm = mm.lower().rstrip(".")
-    if mm not in MONTHS:
-        return None
+    if mm not in MONTHS:   # the House of Assembly lists abbreviate: "Feb", "Sept", "Nov"
+        full = [m for m in MONTHS if len(mm) >= 3 and m.startswith(mm[:3]) and (len(mm) <= 4 or m.startswith(mm))]
+        if len(full) != 1:
+            return None
+        mm = full[0]
     try:
         return datetime.date(int(yy), MONTHS[mm], int(dd))
     except ValueError:
@@ -109,14 +112,54 @@ def ocr_text(r):
     return pages
 
 
+PROCL_RX = re.compile(r"(?i)\[\s*By\s+Proclamation\s*\]|(?:come|comes)\s+into\s+(?:operation|force)\s+on\s+(?:such\s+)?(?:a\s+)?"
+                      r"(?:day|date)s?\s+(?:to\s+be\s+)?(?:as\s+)?(?:appointed\s+)?(?:by\s+)?(?:the\s+)?(?:Governor|Minister)")
+
+
+def procl_day(short):
+    """The day a Gazette-listed proclamation (an S.R.O.) appoints for this Act to come into operation, or None."""
+    want = words_key(slug(short))
+    for y, rows in GAZ.get("sro", {}).items():
+        for n, g in rows.items():
+            m = re.search(r"(?i)proclaim\w*\s+(?:the\s+)?(\d{1,2})\s*(?:st|nd|rd|th)?\s+day\s+of\s+([A-Za-z]+),?\s+((?:19|20)\d\d)\s+as\s+"
+                          r"the\s+day\s+(?:on|in)\s+which\s+(?:the\s+)?(.+?)\s+(?:comes?|shall\s+come)\s+into\s+(?:operation|force)", g["title"])
+            if m and words_key(slug(m.group(4))) == want:
+                d = mkdate(m.group(1), m.group(2), m.group(3))
+                if d:
+                    return d, (f"day appointed by proclamation, S.R.O. No. {n} of {y}, as listed in the Gazette notice "
+                               f"({g['gazette']})")
+    return None
+
+
+def words_key(folder_name):
+    """The significant words of a folder name, for spotting one instrument under two spellings."""
+    w = re.sub(r"^\d{3}-", "", folder_name).split("-")
+    return frozenset(x for x in w if x not in ("and", "the", "of", "act", "no", "svg", "aml", "cft", "tf") and not x.isdigit()) or None
+
+
 def title_of(text):
-    """A title from the text itself: its short-title section, or its own heading line."""
+    """A title from the text itself: its short-title section ("may be cited as ..."), with marginal notes that the text
+    layer or OCR wove into it ("Short title", "Citation and commencement") removed."""
     flat = re.sub(r"\s+", " ", text[:20000])
-    c = re.search(r"(?:may be cited as|shall be cited as)\s+(?:the\s+)?[\"'“]?(.{6,160}?(?:Act|Regulations?|Order|Rules|Notice|By-?Laws|Code)(?:,?\s*(?:19|20)\d\d)?)", flat)
+    flat = re.sub(r"\b(?:[Ss]hort [Tt]itle|Citation)(?: and(?: (?:commencement|application|duration))?)?\b[.]? ?", "", flat)
+    c = re.search(r"(?:may be cited as|shall be cited as)\s+(?:the\s+)?[\"'“]?(.{6,150}?,?\s*(?:19|20)\d\d)\b", flat)
+    if c and re.search(r"\.\s+\d\.|\bIn these\b|\bIn this\b|\(\d\)|\b[Ss]ection\b", c.group(1)):
+        c = None
+    if not c:
+        c = re.search(r"(?:may be cited as|shall be cited as)\s+(?:the\s+)?[\"'“]?(.{6,160}?(?:Act|Regulations?|Order|Rules|Notice|By-?Laws|Code)(?:,?\s*(?:19|20)\d\d)?)", flat)
     if not c:
         return None
-    t = c.group(1).strip(" ,.\"'”")
-    no = re.search(r"\b(?:ACT|Act)\s*(?:NO|No)\.?\s*(\d{1,3})\s+(?:OF|of)\s+((?:19|20)\d\d)", text[:3000])
+    t = re.sub(r"\s+", " ", c.group(1)).strip(" ,.\"'”")
+    t = re.sub(r"(?i)\s*[—–-]?\s*\b(?:Short title|Citation)(?: and(?: (?:commencement|application|duration))?)?\b ?", "", t).strip()
+    t = re.sub(r"\s+,\s+(?=[A-Z])", " ", t).strip(" —–-")   # "Money , Laundering"; a trailing dash
+    t = re.sub(r"(?<=[a-z])\](?=\s)", "l", t)                  # OCR "Virtua]" for "Virtual"
+    t = re.sub(r"\s+[—–-]\s+(?=Act\b|\()", " ", t)     # a stray dash (a removed marginal note's) before "Act" or "("
+    # OCR splits inside a word ("Bene fits", "Regula tions"): join two pieces when the joined word occurs in the text
+    words = set(re.findall(r"[A-Za-z]{4,}", flat))
+    t = re.sub(r"\b([A-Za-z]{2,})\s([a-z]{2,})\b", lambda m: m.group(1) + m.group(2)
+               if (m.group(1) + m.group(2)) in words and not (m.group(1) in words and m.group(2) in words) else m.group(0), t)
+    t = re.sub(r" commencement(?= )", "", t)
+    no = re.search(r"\b(?:ACT|Act)\s*(?:NO|No)\.?\s*(\d{1,3})\s+(?:OF|of|0F)\s+((?:19|20)\d\d)", text[:40000])
     sro = re.search(r"(?i)S\.?\s?R\.?\s?(?:&|and)\s?O\.?\s*(?:No\.?\s*)?(\d{1,3})\s+of\s+((?:19|20)\d\d)", text[:3000])
     if no and re.search(r"\bAct\b", t):
         t += f" (Act No. {no.group(1)} of {no.group(2)})"
@@ -231,7 +274,15 @@ def clean_title(t):
 
 def plan_subs(caps, rows):
     for s in SUBS:
-        base = caps.get(s["cap"], {}).get("row", {}).get("folder") or f"laws/cap-{s['cap']}-{slug(s['capname'])}"
+        head = "\n".join(t for _, t in s["files"])[:5000]
+        parent = caps.get(s["cap"], {}).get("row", {}).get("folder") or next(
+            (f for f in MAIN_DIRS if f.startswith(f"laws/cap-{s['cap']}-") and f.count("/") == 1), None)
+        if "2009" not in head + s["title"]:
+            HELD.append((s["src"], s["title"], f"subsidiary legislation under Cap. {s['cap'].upper()}: the text does not show "
+                                               "that it is the 2009 Revised Edition (1990 chapter numbers differ)")); continue
+        if not parent:
+            HELD.append((s["src"], s["title"], f"subsidiary legislation under Cap. {s['cap'].upper()}, a chapter not yet in the record")); continue
+        base = parent
         folder = f"{base}/subsidiary/{slug(re.sub(r',?\s*(?:19|20)\d\d$', '', s['name']))}"
         y = re.search(r"((?:19|20)\d\d)\s*$", clean_title(s["title"]))
         d, basis = EDITION, "1 January 2009: printed under its chapter in the Revised Edition 2009, which states the laws in operation on that day"
@@ -269,8 +320,14 @@ def plan(have, idx, table):
         title = re.sub(r"\s*\([\d.]+\s*[kKM]B\)\s*$", "", title)
         title = re.sub(r"\bno\.\s*(?=\d)", "No. ", title)
         title = re.sub(r",\s*(No\. \d{1,3} of (?:19|20)\d\d)\.?(?=\s|$)", r" (\1)", title)
+        title = re.sub(r"\s*\|\s*(No\. ?\d{1,3})\.? of ((?:19|20)\d\d)\W*$", r" (\1 of \2)", title)  # NTRC: "... | No. 16 of 2002**"
         if src in have or url in have:
             continue
+        if re.search(r"(?i)/vct_res\d+\.pdf|quest\d*_svg|mesicic\d_(?:svg|vct)_(?:rep|resp|inf|draft)|_natl_econ|_soc_med_id_pol|_man_guid", src):
+            HELD.append((src, title, "not a law: a country report or questionnaire answer filed with the OAS")); continue
+        if r.get("source") in ("www.eccb-centralbank.org", "eccb-centralbank.org") and "Cap" not in title:
+            HELD.append((src, title, "a copy, posted by the Eastern Caribbean Central Bank, of a text taken from the Financial "
+                                     "Intelligence Unit (svgfiu.com)")); continue
         if r.get("status") != 200 or not r.get("file"):
             HELD.append((src, title, f"not fetched (HTTP {r.get('status')})")); continue
         pages = max(1, r.get("pages") or 1)
@@ -280,8 +337,12 @@ def plan(have, idx, table):
             if ocr is None:
                 HELD.append((src, title, f"no usable text layer ({r.get('pages')} pages, {r.get('chars')} characters): page scans, OCR not yet done or unreadable")); continue
         text, npages = page_lines(os.path.join(ROOT, r["file"]), ocr)
-        if r.get("title_from_text"):
+        if r.get("title_from_text") or r.get("source") in ("nissvg.org", "fsasvg.com") or re.fullmatch(r"(?i)\s*(download|click here|view|read more|pdf|here|open)?\s*", title or ""):
+            orig = title
             title = title_of(text) or title
+            fn_no = re.search(r"(?i)\bAct[ _]+(?:No[._ ]*)?(\d{1,3})[ _]+of[ _]+((?:19|20)\d\d)\b", orig)
+            if fn_no and title != orig and "(Act No." not in title:   # the publisher's file name gives the number
+                title = re.sub(r"\s*\(Act No\. \d+ of \d{4}\)$", "", title) + f" (Act No. {fn_no.group(1)} of {fn_no.group(2)})"
         head = text[:6000]
         if re.search(r"^\s*[A-Z][A-Z ,()&'-]+ BILL,? (?:19|20)\d\d\s*$", head[:1500], re.M):
             HELD.append((src, title, "the PDF is the Bill as printed (Act number left blank), not the Act")); continue
@@ -297,7 +358,14 @@ def plan(have, idx, table):
                        else {"ird.gov.vc": "Inland Revenue Department, Saint Vincent and the Grenadines (ird.gov.vc)",
                              "svgfiu.com": "Financial Intelligence Unit, Saint Vincent and the Grenadines (svgfiu.com)",
                              "faolex.fao.org": "FAOLEX, the FAO database of national legislation (a copy of the official text)",
-                             "eccb-centralbank.org": "the Eastern Caribbean Central Bank (a copy of the official text)"}
+                             "eccb-centralbank.org": "the Eastern Caribbean Central Bank (a copy of the official text)",
+                             "www.eccb-centralbank.org": "the Eastern Caribbean Central Bank (a copy of the official text)",
+                             "fsasvg.com": "the Financial Services Authority, Saint Vincent and the Grenadines (fsasvg.com)",
+                             "nissvg.org": "the National Insurance Services, Saint Vincent and the Grenadines (nissvg.org)",
+                             "www.ntrc.vc": "the National Telecommunications Regulatory Commission, Saint Vincent and the Grenadines (ntrc.vc)",
+                             "www.ecsrc.com": "the Eastern Caribbean Securities Regulatory Commission (a copy of the official text)",
+                             "www.svgfiu.com": "Financial Intelligence Unit, Saint Vincent and the Grenadines (svgfiu.com)",
+                             "legal.gov.vc": "the Ministry of Legal Affairs, Saint Vincent and the Grenadines (legal.gov.vc)"}
                        .get(r["source"], f"the Government of Saint Vincent and the Grenadines ({r['source']})"))
         if r["source"] == "faolex.fao.org":
             page = r.get("record")
@@ -306,13 +374,27 @@ def plan(have, idx, table):
             ts = r["ia_ts"]
             source_name += f", as captured by the Internet Archive on {ts[:4]}-{ts[4:6]}-{ts[6:8]}"
             page = r["ia"]
+        if re.search(r"(?i)\bconstitution\b", title) and re.search(r"(?i)constitution order|THE CONSTITUTION OF", head[:3000]) \
+                and not re.search(r"(?i)amendment", title):
+            HELD.append((src, title, "a copy of the Constitution, which is already in the record (constitution/)")); continue
+        if cm and re.search(r"(?i)REVISED\s+EDITION\s+(?:19\d\d|1[0-9 ]{3})\b", head[:3000]) and not re.search(r"Issue\s*\d+/2009", head):
+            HELD.append((src, title, f"Cap. {cm.group(1)} of an earlier Revised Edition (the text says so), not the 2009 edition; "
+                                     "its chapter number is not a 2009 chapter number")); continue
         if cm and re.search(r"(?i)Revised|Act\s+No\.|ARRANGEMENT", head):
             cap = cm.group(1)
             name = re.sub(r",?\s*(?:19|20)\d\d$", "", clean_title(title)).strip()
             if name.isupper():
                 name = re.sub(r"[A-Za-z]+", lambda w: w.group(0) if w.group(0) in ("and", "of", "the", "for", "in") else w.group(0).capitalize(), name.lower())
-            if not name or re.fullmatch(r"(?i)acts?|cap", name):
-                name = re.sub(r"\s+", " ", cm.group(2)).strip().title().replace("And ", "and ").replace("Of ", "of ").replace("The ", "the ")
+            name = re.sub(r"(\w)- (\w)", r"\1\2", name).strip(" -")
+            if not name or r.get("title_from_text") or re.fullmatch(r"(?i)acts?|cap|download|view|here|act no\.?.*", name):
+                own = cm.group(2)
+                nxt = re.search(r"^\s*CHAPTER\s+" + re.escape(cap) + r"\s*\n\s*.+?\s*\n\s*(.+?)\s*$", head, re.M)
+                if re.search(r"(?i)[(]$|\band$|\bof$", own.strip()) and nxt:   # a heading broken over two lines
+                    own = own.strip() + " " + nxt.group(1)
+                if re.match(r"(?i)act\s+no", own):   # Revised Edition cover: the title stands above "CHAPTER N"
+                    above = re.search(r"(?m)^\s*([A-Z][A-Z0-9 ,()&'’-]{5,}?)\s*\n\s*CHAPTER\s+" + re.escape(cap) + r"\s*$", head)
+                    own = above.group(1) if above else own
+                name = re.sub(r"\s+", " ", own).strip().title().replace("And ", "and ").replace("Of ", "of ").replace("The ", "the ")
                 name = name[0].upper() + name[1:]
             if re.search(r"Regulations?|Order|Rules\b", name) and not re.search(r"\bAct\b", name):
                 capname = re.sub(r"[A-Za-z]+", lambda w: w.group(0).capitalize(), re.sub(r"\s+", " ", cm.group(2)).lower())
@@ -321,7 +403,7 @@ def plan(have, idx, table):
                 continue
             amends = [(int(a[1] or a[3]), int(a[2] or a[4]), "act" if a[1] else "sro") for a in AMEND.findall(head[:4000])]
             last = max(amends, key=lambda x: (x[1], x[2] == "act")) if amends else None
-            if r["source"] == "faolex.fao.org" and (last is None or last[1] <= 1990):
+            if (last is None or last[1] <= 1990) and "2009" not in head[:5000] + title:
                 HELD.append((src, title, f"Cap. {cap}: a chapter text whose edition (1990 or 2009) cannot be told from it")); continue
             d, basis = EDITION, ("1 January 2009: the Revised Edition 2009 states the laws in operation on that day; "
                                  "the chapter lists its amending laws, and its text is the revised text")
@@ -367,8 +449,12 @@ def plan(have, idx, table):
         ty = re.search(r"\b((?:19|20)\d\d)\b", title)
         m = next((x for x in ms_ if ty and x.group(2) == ty.group(1)), None) or (None if ty else (ms_[0] if ms_ else None))
         sm_ = re.search(r"\b(?:S\.\s?R\.\s?(?:&|and)\s?O\.|SRO|S\.R\.O\.)\s*(?:No\.?\s*)?(\d{1,3})\s+of\s+((?:19|20)\d\d)", title + "\n" + head[:3000], re.I)
-        is_sro = bool(re.search(r"Regulations?|Order|Rules|Code\b|By-?Laws|Notice|Proclamation", title)) and not re.search(r"\bAct\b", title)
-        if is_sro and sm_:
+        is_sro = bool(re.search(r"Regulations?|Order|Rules|Code\b|By-?Laws|Notice|Proclamation", title) or
+                      re.search(r"(?i)statutory\s+rules\s+(?:and|&)\s+orders", head[:2000])) and not re.search(r"\bAct\b", title)
+        own_no = re.search(r"(?i)STATUTORY\s+RULES\s+(?:AND|&)\s+ORDERS[,\s]+((?:19|20)\d\d)[,\s]+No\.?\s*(\d{1,3})\b", head[:3000])
+        if is_sro and own_no:   # the S.R.O.'s own heading ("STATUTORY RULES AND ORDERS 2008 No. 10")
+            n, y = int(own_no.group(2)), int(own_no.group(1))
+        elif is_sro and sm_:
             n, y = int(sm_.group(1)), int(sm_.group(2))
         elif not is_sro and m:
             n, y = int(m.group(1)), int(m.group(2))
@@ -387,6 +473,12 @@ def plan(have, idx, table):
             g = re.search(r"^\s*((?:19|20)\d\d)\s+NO\.\s*(\d{1,3})\s*$", head[:800], re.M); n, y = int(g.group(2)), int(g.group(1))
         elif is_sro and re.search(r"((?:19|20)\d\d)\s*$", title):
             n, y = None, int(re.search(r"((?:19|20)\d\d)\s*$", title).group(1))
+        elif not is_sro and re.search(r"(?m)^\s*(?:ACT|Act)\s*(?:NO|No)\.?\s*(\d{1,3})\s+(?:OF|of|0F|Of)\s+((?:19|20)\d\d)\s*$", text[:40000]):
+            # the Act's own heading line ("ACT NO. 5 OF 2015"), after its arrangement of sections
+            g = re.search(r"(?m)^\s*(?:ACT|Act)\s*(?:NO|No)\.?\s*(\d{1,3})\s+(?:OF|of|0F|Of)\s+((?:19|20)\d\d)\s*$", text[:40000])
+            if ty and g.group(2) != ty.group(1):
+                HELD.append((src, title, f"the Act number in the text (No. {g.group(1)} of {g.group(2)}) is not of the title's year")); continue
+            n, y = int(g.group(1)), int(g.group(2))
         else:
             HELD.append((src, title, "no Act or S.R.O. number found in the title or the text")); continue
         short = re.sub(r"\s*\((?:Act No|S\.\s?R\.\s?O|SRO|No\.|Cap\.|as amended|Revised Edition)[^)]*\)?.*$", "", title).strip().rstrip(".,")
@@ -417,11 +509,18 @@ def plan(have, idx, table):
                 HELD.append((src, title, f"consolidated to Act No. {un} of {uy}, whose day is not in the House of Assembly lists")); continue
             basis = f"the text is as amended up to Act No. {un} of {uy}; {bb}"
             consolidated = (un, uy)
+        by_procl = not is_sro and bool(PROCL_RX.search(text[:40000]))
         if not is_sro and d is None:
             d, basis = act_day(table, n, y)
+            if d is not None and by_procl and basis.startswith("day of publication"):
+                d, basis = None, None   # commenced by proclamation: the day of publication is not its day
+        if not is_sro and d is None and by_procl:
+            pd = procl_day(short)
+            if pd:
+                d, basis = pd
         if not is_sro and d is None and n and GAZ.get("act", {}).get(str(y), {}).get(str(n)):
             g = GAZ["act"][str(y)][str(n)]
-            if not re.search(r"(?i)(?:come|comes) into (?:operation|force) on (?:such )?(?:a )?(?:day|date)s? (?:as )?(?:the )?(?:Governor|Minister)", text[:40000]):
+            if not by_procl:
                 d = datetime.date.fromisoformat(g["published"])
                 basis = (f"day of publication in the Gazette ({g['gazette']}: the notice lists Act No. {n} of {y} as published in that issue); "
                          "an Act comes into operation on publication unless it provides otherwise")
@@ -460,6 +559,14 @@ def plan(have, idx, table):
         kind = "sro" if is_sro else "act"
         folder = ((f"statutory-rules-and-orders/{y}/" + (f"{n:03d}-" if n else "") + slug(short)) if is_sro
                   else f"acts/{y}/{n:03d}-{slug(short)}")
+        # the same instrument under another title spelling or without its number: same year, same words
+        key = words_key(folder.rsplit("/", 1)[1])
+        twin = next((f for f in list(MAIN_DIRS) + [x["folder"] for x in rows]
+                     if f.count("/") == 2 and f.rsplit("/", 1)[0] == folder.rsplit("/", 1)[0] and words_key(f.rsplit("/", 1)[1]) == key), None)
+        if (folder in MAIN_DIRS or any(x["folder"] == folder for x in rows)) and not consolidated:
+            HELD.append((src, title, f"another copy of this instrument is already in the record ({folder})")); continue
+        if twin and twin != folder and (not n or not re.match(r"\d{3}-", twin.rsplit("/", 1)[1])):
+            HELD.append((src, title, f"another copy of this instrument is already taken ({twin})")); continue
         if n and not consolidated:
             prefix = folder.rsplit("/", 1)[0] + f"/{n:03d}-"
             if any(f.startswith(prefix) for f in MAIN_DIRS):
@@ -500,8 +607,9 @@ def git_when(d, seq):
 def main():
     repo = sys.argv[1]
     idx = json.load(open(os.path.join(ROOT, "leg", "fetched.json"), encoding="utf-8"))
-    iap = os.path.join(ROOT, "leg", "fetched-ia.json")
-    if os.path.exists(iap):
+    import glob
+    # live copies first, so an Internet Archive capture of the same address (or of a twin) never shadows them
+    for iap in sorted(glob.glob(os.path.join(ROOT, "leg", "fetched-*.json")), key=lambda p: p.endswith("fetched-ia.json")):
         for k, v in json.load(open(iap, encoding="utf-8")).items():
             idx.setdefault(v["url"], v)
     table = acts_lists(idx)

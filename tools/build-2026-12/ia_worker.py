@@ -30,8 +30,8 @@ def log(m: str) -> None:
         f.write(time.strftime('%Y-%m-%d %H:%M:%S ') + m + '\n')
 
 
-def fetch(url: str, timeout: int = 300) -> tuple[int, bytes]:
-    for attempt in range(5):
+def fetch(url: str, timeout: int = 300, tries: int = 5) -> tuple[int, bytes]:
+    for attempt in range(tries):
         wait = PACE - (time.time() - _last[0])
         if wait > 0:
             time.sleep(wait)
@@ -65,10 +65,10 @@ def run_job(j: dict) -> bool:
         url = 'https://web.archive.org/cdx/search/cdx?' + urllib.parse.urlencode(q)
         for f in (filters if isinstance(filters, list) else [filters]):
             url += '&' + urllib.parse.urlencode({'filter': f})
-        code, b = fetch(url, timeout=600)
+        code, b = fetch(url, timeout=600, tries=2)
         if code != 200:
             log(f'cdx fail {code} {j["id"]}')
-            return code in (404, 403)
+            return True   # marked done; vcfleet re-queues failed listings by hand (cdx fail lines in worker.log)
         out.write_bytes(b)
         log(f'cdx ok {j["id"]} {len(b.splitlines())} rows')
         return True

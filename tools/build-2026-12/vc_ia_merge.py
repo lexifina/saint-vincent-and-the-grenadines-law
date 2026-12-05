@@ -6,6 +6,7 @@ vc_build.py to take from the text ('title_from_text'). Re-runnable.
 import hashlib, json, os, re, shutil, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pymupdf
+from acquire import replace_retry as A_replace
 
 W = os.path.join(os.path.expanduser("~"), "Documents", "vcfleet")
 OUT = os.path.join(W, "leg", "fetched-ia.json")
@@ -51,7 +52,7 @@ def main():
         got[key] = rec
         n += 1
     json.dump(got, open(OUT + ".tmp", "w", encoding="utf8"), ensure_ascii=False, indent=0)
-    os.replace(OUT + ".tmp", OUT)
+    A_replace(OUT + ".tmp", OUT)
     print(f"merged {n}; total {len(got)}")
 
 

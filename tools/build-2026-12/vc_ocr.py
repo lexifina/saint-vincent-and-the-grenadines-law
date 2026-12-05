@@ -22,10 +22,12 @@ def queue():
         got = json.load(open(os.path.join(W, "leg", "fetched.json"), encoding="utf8"))
     except Exception:
         return []
-    try:
-        got.update(json.load(open(os.path.join(W, "leg", "fetched-ia.json"), encoding="utf8")))
-    except Exception:
-        pass
+    import glob
+    for fp in glob.glob(os.path.join(W, "leg", "fetched-*.json")):
+        try:
+            got.update(json.load(open(fp, encoding="utf8")))
+        except Exception:
+            pass
     q = []
     for r in got.values():
         if r.get("kind") not in (None, "text", "gazette") or r.get("status") != 200 or not r.get("file"):
