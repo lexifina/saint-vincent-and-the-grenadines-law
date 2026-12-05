@@ -31,8 +31,11 @@ def numkey(n):
 
 def mkdate(dd, mm, yy):
     mm = mm.lower().rstrip(".")
-    if mm not in MONTHS:
-        return None
+    if mm not in MONTHS:   # the House of Assembly lists abbreviate: "Feb", "Sept", "Nov"
+        full = [m for m in MONTHS if len(mm) >= 3 and m.startswith(mm[:3]) and (len(mm) <= 4 or m.startswith(mm))]
+        if len(full) != 1:
+            return None
+        mm = full[0]
     try:
         return datetime.date(int(yy), MONTHS[mm], int(dd))
     except ValueError:
@@ -109,6 +112,25 @@ def ocr_text(r):
     return pages
 
 
+PROCL_RX = re.compile(r"(?i)\[\s*By\s+Proclamation\s*\]|(?:come|comes)\s+into\s+(?:operation|force)\s+on\s+(?:such\s+)?(?:a\s+)?"
+                      r"(?:day|date)s?\s+(?:to\s+be\s+)?(?:as\s+)?(?:appointed\s+)?(?:by\s+)?(?:the\s+)?(?:Governor|Minister)")
+
+
+def procl_day(short):
+    """The day a Gazette-listed proclamation (an S.R.O.) appoints for this Act to come into operation, or None."""
+    want = words_key(slug(short))
+    for y, rows in GAZ.get("sro", {}).items():
+        for n, g in rows.items():
+            m = re.search(r"(?i)proclaim\w*\s+(?:the\s+)?(\d{1,2})\s*(?:st|nd|rd|th)?\s+day\s+of\s+([A-Za-z]+),?\s+((?:19|20)\d\d)\s+as\s+"
+                          r"the\s+day\s+(?:on|in)\s+which\s+(?:the\s+)?(.+?)\s+(?:comes?|shall\s+come)\s+into\s+(?:operation|force)", g["title"])
+            if m and words_key(slug(m.group(4))) == want:
+                d = mkdate(m.group(1), m.group(2), m.group(3))
+                if d:
+                    return d, (f"day appointed by proclamation, S.R.O. No. {n} of {y}, as listed in the Gazette notice "
+                               f"({g['gazette']})")
+    return None
+
+
 def words_key(folder_name):
     """The significant words of a folder name, for spotting one instrument under two spellings."""
     w = re.sub(r"^\d{3}-", "", folder_name).split("-")
@@ -121,7 +143,7 @@ def title_of(text):
     flat = re.sub(r"\s+", " ", text[:20000])
     flat = re.sub(r"\b(?:Short title|Citation|Commencement)(?: and(?: (?:commencement|application|duration))?)?\b[.]? ?", "", flat)
     c = re.search(r"(?:may be cited as|shall be cited as)\s+(?:the\s+)?[\"'“]?(.{6,150}?,?\s*(?:19|20)\d\d)\b", flat)
-    if c and re.search(r"\.\s+\d\.|\bIn these\b|\bIn this\b", c.group(1)):
+    if c and re.search(r"\.\s+\d\.|\bIn these\b|\bIn this\b|\(\d\)|\b[Ss]ection\b", c.group(1)):
         c = None
     if not c:
         c = re.search(r"(?:may be cited as|shall be cited as)\s+(?:the\s+)?[\"'“]?(.{6,160}?(?:Act|Regulations?|Order|Rules|Notice|By-?Laws|Code)(?:,?\s*(?:19|20)\d\d)?)", flat)
@@ -134,7 +156,8 @@ def title_of(text):
     # OCR splits inside a word ("Bene fits", "Regula tions"): join two pieces when the joined word occurs in the text
     words = set(re.findall(r"[A-Za-z]{4,}", flat))
     t = re.sub(r"\b([A-Za-z]{2,})\s([a-z]{2,})\b", lambda m: m.group(1) + m.group(2)
-               if (m.group(1) + m.group(2)) in words else m.group(0), t)
+               if (m.group(1) + m.group(2)) in words and not (m.group(1) in words and m.group(2) in words) else m.group(0), t)
+    t = re.sub(r" commencement(?= )", "", t)
     no = re.search(r"\b(?:ACT|Act)\s*(?:NO|No)\.?\s*(\d{1,3})\s+(?:OF|of|0F)\s+((?:19|20)\d\d)", text[:40000])
     sro = re.search(r"(?i)S\.?\s?R\.?\s?(?:&|and)\s?O\.?\s*(?:No\.?\s*)?(\d{1,3})\s+of\s+((?:19|20)\d\d)", text[:3000])
     if no and re.search(r"\bAct\b", t):
@@ -465,11 +488,18 @@ def plan(have, idx, table):
                 HELD.append((src, title, f"consolidated to Act No. {un} of {uy}, whose day is not in the House of Assembly lists")); continue
             basis = f"the text is as amended up to Act No. {un} of {uy}; {bb}"
             consolidated = (un, uy)
+        by_procl = not is_sro and bool(PROCL_RX.search(text[:40000]))
         if not is_sro and d is None:
             d, basis = act_day(table, n, y)
+            if d is not None and by_procl and basis.startswith("day of publication"):
+                d, basis = None, None   # commenced by proclamation: the day of publication is not its day
+        if not is_sro and d is None and by_procl:
+            pd = procl_day(short)
+            if pd:
+                d, basis = pd
         if not is_sro and d is None and n and GAZ.get("act", {}).get(str(y), {}).get(str(n)):
             g = GAZ["act"][str(y)][str(n)]
-            if not re.search(r"(?i)(?:come|comes) into (?:operation|force) on (?:such )?(?:a )?(?:day|date)s? (?:as )?(?:the )?(?:Governor|Minister)", text[:40000]):
+            if not by_procl:
                 d = datetime.date.fromisoformat(g["published"])
                 basis = (f"day of publication in the Gazette ({g['gazette']}: the notice lists Act No. {n} of {y} as published in that issue); "
                          "an Act comes into operation on publication unless it provides otherwise")
@@ -512,6 +542,8 @@ def plan(have, idx, table):
         key = words_key(folder.rsplit("/", 1)[1])
         twin = next((f for f in list(MAIN_DIRS) + [x["folder"] for x in rows]
                      if f.count("/") == 2 and f.rsplit("/", 1)[0] == folder.rsplit("/", 1)[0] and words_key(f.rsplit("/", 1)[1]) == key), None)
+        if folder in MAIN_DIRS and not consolidated:
+            HELD.append((src, title, f"another copy of this instrument is already in the record ({folder})")); continue
         if twin and twin != folder and (not n or not re.match(r"\d{3}-", twin.rsplit("/", 1)[1])):
             HELD.append((src, title, f"another copy of this instrument is already taken ({twin})")); continue
         if n and not consolidated:

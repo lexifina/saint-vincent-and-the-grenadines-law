@@ -5,11 +5,6 @@
   "reason": "the PDF is the Bill as printed (Act number left blank), not the Act"
  },
  {
-  "source": "https://www.svgfiu.com/images/pdf/legislation/POCA_2013.pdf",
-  "title": "Proceeds of Crime Act, 2013",
-  "reason": "no in-force day found"
- },
- {
   "source": "https://www.svgfiu.com/images/pdf/legislation/Acts__1_confiscation_in_the_magistrates_court_regs.pdf",
   "title": "Prev",
   "reason": "no Act or S.R.O. number found in the title or the text"
@@ -106,23 +101,23 @@
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv5746.pdf",
-  "title": "Wildlife Protection Act, 1987.",
-  "reason": "Cap. 55: a chapter text whose edition (1990 or 2009) cannot be told from it"
+  "title": "Wildlife Protection Act",
+  "reason": "Cap. 55 of an earlier Revised Edition (the text says so), not the 2009 edition; its chapter number is not a 2009 chapter number"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv8000.pdf",
-  "title": "Caribbean Food Corporation (Saint Vincent) Act, 1981 (Act No. 11 of 1981).",
-  "reason": "no in-force day found"
+  "title": "Caribbean Food Cor￾poration (Saint Vincent) Act. 1981",
+  "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv8001.pdf",
-  "title": "Beach Protection Act 1981 (Act No. 10 of 1981).",
+  "title": "Beach Protection Aet. 3hod title 1981",
   "reason": "no in-force day found"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv8002.pdf",
-  "title": "Saint Vincent and the Grenadines Port Authority Act, 1987 (Act No. 26 of 1987).",
-  "reason": "no in-force day found"
+  "title": "stv8002",
+  "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv17783.pdf",
@@ -195,44 +190,34 @@
   "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
-  "source": "https://faolex.fao.org/docs/pdf/stv48938.pdf",
-  "title": "Central Water and Sewerage Authority (Water Supply) Regulations, 1991 (S.R O No. 29 of 1991).",
-  "reason": "no Act or S.R.O. number found in the title or the text"
- },
- {
-  "source": "https://faolex.fao.org/docs/pdf/stv48942.pdf",
-  "title": "Central Water and Sewerage Authority (Sewerage) Regulations, 1991 (S.R O No. 30 of 1991).",
-  "reason": "no Act or S.R.O. number found in the title or the text"
- },
- {
   "source": "https://faolex.fao.org/docs/pdf/stv48944.pdf",
-  "title": "Environmental Health Services Act, 1991 (No. 14 of 1991).",
-  "reason": "no in-force day found"
+  "title": "stv48944",
+  "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv48946.pdf",
-  "title": "Litter Act (No. 15 of 1991).",
+  "title": "Litter Act, 1991 (Act No. 15 of 1991)",
   "reason": "no in-force day found"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv77974.pdf",
-  "title": "Fisheries (Fish and Fish Products) Regulations (S.R.O. No. 12 of 2006).",
+  "title": "Fisheries (Fish and Fish Products) Regulations, 2006",
   "reason": "no in-force day found"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv77975.pdf",
-  "title": "Beekeeping and Bee Products Act (Chapter 50).",
-  "reason": "Cap. 50: a chapter text whose edition (1990 or 2009) cannot be told from it"
+  "title": "Beekeeping and Bee Products : Act. BEEKEEPING AND BEE PRODUCTS ACT : 13th May 1947",
+  "reason": "Cap. 50 of an earlier Revised Edition (the text says so), not the 2009 edition; its chapter number is not a 2009 chapter number"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv77976.pdf",
-  "title": "National Parks Act, 2002 (No. 33 of 2002).",
+  "title": "National Parks Act, 2002 (Act No. 33 of 2002)",
   "reason": "no in-force day found"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv78011.pdf",
-  "title": "Application of English Law Act (Cap. 8).",
-  "reason": "Cap. 8: a chapter text whose edition (1990 or 2009) cannot be told from it"
+  "title": "Application of English Law Act",
+  "reason": "Cap. 8 of an earlier Revised Edition (the text says so), not the 2009 edition; its chapter number is not a 2009 chapter number"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv102999.pdf",
@@ -257,7 +242,7 @@
  {
   "source": "https://faolex.fao.org/docs/pdf/stv111798.pdf",
   "title": "Geographical Indications Regulations, 2008",
-  "reason": "another copy of this instrument is already in the record"
+  "reason": "another copy of this instrument is already in the record (statutory-rules-and-orders/2008/046-geographical-indications-regulations-2008)"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv135212.pdf",
@@ -278,11 +263,6 @@
   "source": "https://faolex.fao.org/docs/pdf/stv143765.pdf",
   "title": "stv143765",
   "reason": "no Act or S.R.O. number found in the title or the text"
- },
- {
-  "source": "https://faolex.fao.org/docs/pdf/stv145970.pdf",
-  "title": "Shipping (Amendment) Act 2mt. (2) Section l0 of this Act is taken to have come into force on the same day that the Shipping Act 2004 (Act No. 31 of 2007)",
-  "reason": "no in-force day found"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv145971.pdf",
@@ -505,11 +485,6 @@
   "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
-  "source": "https://fsasvg.com/wp-content/uploads/2024/11/Cooperatives-Societies-Act_ocred.pdf",
-  "title": "Co-operative Societies Act, 2012 (Act No. 12 of 2012)",
-  "reason": "no in-force day found"
- },
- {
   "source": "https://fsasvg.com/wp-content/uploads/2024/11/Anti-Money-Laundering-Regulations-2014.pdf",
   "title": "Anti-Money Laundering Terrorist Financing Regulations, 2014",
   "reason": "another copy of this instrument is already taken (statutory-rules-and-orders/2014/anti-money-laundering-and-terrorist-financing-regulations-2014)"
@@ -520,14 +495,9 @@
   "reason": "another copy of Cap. 143 is already in the record"
  },
  {
-  "source": "https://fsasvg.com/wp-content/uploads/2024/11/FATCA-Act-2015.pdf",
-  "title": "Foreign Account Tax Compliance (Implementation and Enforcement of Inter-Governmental Agreement) Act 2015 (Act No. 17 of 2015)",
-  "reason": "no in-force day found"
- },
- {
   "source": "https://fsasvg.com/wp-content/uploads/2024/11/Income-Tax-Amendment-Act-2020.pdf",
   "title": "Income Tax (Amendment) Act, 2020 (Act No. 20 of 2020)",
-  "reason": "another copy of this instrument is already in the record"
+  "reason": "another copy of this instrument is already in the record (acts/2020/020-income-tax-amendment-act-2020)"
  },
  {
   "source": "https://fsasvg.com/wp-content/uploads/2024/11/Financial-Services-Authority-Act.pdf",
@@ -537,7 +507,7 @@
  {
   "source": "https://fsasvg.com/wp-content/uploads/2024/11/IBC-Amendment-Act.pdf",
   "title": "International Business Companies (Amendment and Consolidation) (Amendment) Act, 2018 (Act No. 36 of 2018)",
-  "reason": "another copy of this instrument is already in the record"
+  "reason": "another copy of this instrument is already in the record (acts/2018/036-international-business-companies-amendment-and-consolidation-amendment)"
  },
  {
   "source": "https://fsasvg.com/wp-content/uploads/2024/11/International-Business-Company-Act-Cap149.doc.pdf",
@@ -566,7 +536,7 @@
  },
  {
   "source": "https://www.nissvg.org/wp-content/uploads/NIS-Dertermination-of-Questions-1-1.pdf",
-  "title": "National Insurance (Determination of Questions) Regulations, 1995",
+  "title": "National Insurance (Determination of Ques tions) Regulations, 1995",
   "reason": "no in-force day found"
  },
  {
@@ -612,7 +582,7 @@
  {
   "source": "http://ntrc.vc/setup/docs/legislations/SVG_Electronic_Transactions_Act_2015.pdf",
   "title": "Electronic Transactions Act 2015",
-  "reason": "another copy of this instrument is already in the record"
+  "reason": "another copy of this instrument is already in the record (acts/2015/006-electronic-transactions-act-2015)"
  },
  {
   "source": "https://www.ecsrc.com/files/documents/Securities%20Act/SVG-Act_No_12_Securities_Act_2021_17082021.pdf",
