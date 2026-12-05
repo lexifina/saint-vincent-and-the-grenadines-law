@@ -269,8 +269,12 @@ def plan(have, idx, table):
         title = re.sub(r"\s*\([\d.]+\s*[kKM]B\)\s*$", "", title)
         title = re.sub(r"\bno\.\s*(?=\d)", "No. ", title)
         title = re.sub(r",\s*(No\. \d{1,3} of (?:19|20)\d\d)\.?(?=\s|$)", r" (\1)", title)
+        title = re.sub(r"\s*\|\s*(No\. ?\d{1,3})\.? of ((?:19|20)\d\d)\W*$", r" (\1 of \2)", title)  # NTRC: "... | No. 16 of 2002**"
         if src in have or url in have:
             continue
+        if r.get("source") in ("www.eccb-centralbank.org", "eccb-centralbank.org") and "Cap" not in title:
+            HELD.append((src, title, "a copy, posted by the Eastern Caribbean Central Bank, of a text taken from the Financial "
+                                     "Intelligence Unit (svgfiu.com)")); continue
         if r.get("status") != 200 or not r.get("file"):
             HELD.append((src, title, f"not fetched (HTTP {r.get('status')})")); continue
         pages = max(1, r.get("pages") or 1)
@@ -280,7 +284,7 @@ def plan(have, idx, table):
             if ocr is None:
                 HELD.append((src, title, f"no usable text layer ({r.get('pages')} pages, {r.get('chars')} characters): page scans, OCR not yet done or unreadable")); continue
         text, npages = page_lines(os.path.join(ROOT, r["file"]), ocr)
-        if r.get("title_from_text"):
+        if r.get("title_from_text") or r.get("source") == "nissvg.org" or re.fullmatch(r"(?i)\s*(download|click here|view|read more|pdf|here|open)?\s*", title or ""):
             title = title_of(text) or title
         head = text[:6000]
         if re.search(r"^\s*[A-Z][A-Z ,()&'-]+ BILL,? (?:19|20)\d\d\s*$", head[:1500], re.M):
@@ -297,7 +301,14 @@ def plan(have, idx, table):
                        else {"ird.gov.vc": "Inland Revenue Department, Saint Vincent and the Grenadines (ird.gov.vc)",
                              "svgfiu.com": "Financial Intelligence Unit, Saint Vincent and the Grenadines (svgfiu.com)",
                              "faolex.fao.org": "FAOLEX, the FAO database of national legislation (a copy of the official text)",
-                             "eccb-centralbank.org": "the Eastern Caribbean Central Bank (a copy of the official text)"}
+                             "eccb-centralbank.org": "the Eastern Caribbean Central Bank (a copy of the official text)",
+                             "www.eccb-centralbank.org": "the Eastern Caribbean Central Bank (a copy of the official text)",
+                             "fsasvg.com": "the Financial Services Authority, Saint Vincent and the Grenadines (fsasvg.com)",
+                             "nissvg.org": "the National Insurance Services, Saint Vincent and the Grenadines (nissvg.org)",
+                             "www.ntrc.vc": "the National Telecommunications Regulatory Commission, Saint Vincent and the Grenadines (ntrc.vc)",
+                             "www.ecsrc.com": "the Eastern Caribbean Securities Regulatory Commission (a copy of the official text)",
+                             "www.svgfiu.com": "Financial Intelligence Unit, Saint Vincent and the Grenadines (svgfiu.com)",
+                             "legal.gov.vc": "the Ministry of Legal Affairs, Saint Vincent and the Grenadines (legal.gov.vc)"}
                        .get(r["source"], f"the Government of Saint Vincent and the Grenadines ({r['source']})"))
         if r["source"] == "faolex.fao.org":
             page = r.get("record")
@@ -367,7 +378,8 @@ def plan(have, idx, table):
         ty = re.search(r"\b((?:19|20)\d\d)\b", title)
         m = next((x for x in ms_ if ty and x.group(2) == ty.group(1)), None) or (None if ty else (ms_[0] if ms_ else None))
         sm_ = re.search(r"\b(?:S\.\s?R\.\s?(?:&|and)\s?O\.|SRO|S\.R\.O\.)\s*(?:No\.?\s*)?(\d{1,3})\s+of\s+((?:19|20)\d\d)", title + "\n" + head[:3000], re.I)
-        is_sro = bool(re.search(r"Regulations?|Order|Rules|Code\b|By-?Laws|Notice|Proclamation", title)) and not re.search(r"\bAct\b", title)
+        is_sro = bool(re.search(r"Regulations?|Order|Rules|Code\b|By-?Laws|Notice|Proclamation", title) or
+                      re.search(r"(?i)statutory\s+rules\s+(?:and|&)\s+orders", head[:2000])) and not re.search(r"\bAct\b", title)
         if is_sro and sm_:
             n, y = int(sm_.group(1)), int(sm_.group(2))
         elif not is_sro and m:
@@ -387,6 +399,12 @@ def plan(have, idx, table):
             g = re.search(r"^\s*((?:19|20)\d\d)\s+NO\.\s*(\d{1,3})\s*$", head[:800], re.M); n, y = int(g.group(2)), int(g.group(1))
         elif is_sro and re.search(r"((?:19|20)\d\d)\s*$", title):
             n, y = None, int(re.search(r"((?:19|20)\d\d)\s*$", title).group(1))
+        elif not is_sro and re.search(r"(?m)^\s*(?:ACT|Act)\s*(?:NO|No)\.?\s*(\d{1,3})\s+(?:OF|of|0F|Of)\s+((?:19|20)\d\d)\s*$", text[:40000]):
+            # the Act's own heading line ("ACT NO. 5 OF 2015"), after its arrangement of sections
+            g = re.search(r"(?m)^\s*(?:ACT|Act)\s*(?:NO|No)\.?\s*(\d{1,3})\s+(?:OF|of|0F|Of)\s+((?:19|20)\d\d)\s*$", text[:40000])
+            if ty and g.group(2) != ty.group(1):
+                HELD.append((src, title, f"the Act number in the text (No. {g.group(1)} of {g.group(2)}) is not of the title's year")); continue
+            n, y = int(g.group(1)), int(g.group(2))
         else:
             HELD.append((src, title, "no Act or S.R.O. number found in the title or the text")); continue
         short = re.sub(r"\s*\((?:Act No|S\.\s?R\.\s?O|SRO|No\.|Cap\.|as amended|Revised Edition)[^)]*\)?.*$", "", title).strip().rstrip(".,")
@@ -500,8 +518,8 @@ def git_when(d, seq):
 def main():
     repo = sys.argv[1]
     idx = json.load(open(os.path.join(ROOT, "leg", "fetched.json"), encoding="utf-8"))
-    iap = os.path.join(ROOT, "leg", "fetched-ia.json")
-    if os.path.exists(iap):
+    import glob
+    for iap in sorted(glob.glob(os.path.join(ROOT, "leg", "fetched-*.json"))):
         for k, v in json.load(open(iap, encoding="utf-8")).items():
             idx.setdefault(v["url"], v)
     table = acts_lists(idx)

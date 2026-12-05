@@ -110,6 +110,6 @@ Added on top of the November build, as fast-import commits appended to `main` (n
 5. `vc_build.py <repo>` (the November builder, extended) appends one commit per instrument, dated as
    [STRUCTURE.md](STRUCTURE.md) says. `vc_docs2.py <repo>` writes this section and `data/held.json`.
 
-State at this build: 26 Revised Edition chapters, 1 subsidiary instruments under them, 29 Acts,
-21 statutory rules and orders; 13 texts read by OCR. 106 texts held back
-(41 no Act or S.R.O. number found in the title or the text; 29 no in-force day found; 17 no usable text layer; 3 made in or after 2009 and no day found in the text; 2 the PDF is the Bill as printed; 2 another copy of this instrument is already in the record; 1 another copy of Cap. 422 is already in the record; 1 Cap. 52: a chapter text whose edition).
+State at this build: 46 Revised Edition chapters, 2 subsidiary instruments under them, 45 Acts,
+41 statutory rules and orders; 33 texts read by OCR. 151 texts held back
+(50 no Act or S.R.O. number found in the title or the text; 36 no in-force day found; 26 no usable text layer; 7 a copy, posted by the Eastern Caribbean Central Bank, of a text taken ; 4 another copy of this instrument is already in the record; 3 made in or after 2009 and no day found in the text; 3 not fetched; 2 the PDF is the Bill as printed).
