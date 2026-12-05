@@ -32,10 +32,11 @@ One commit per version, dated noon America/St_Vincent (UTC-04:00) on the day the
 carries:
 
 - `In-force:` the day (YYYY-MM-DD) and `In-force-basis:` how it was found;
-- `Text-source:` `PDF text layer`: the publisher's own text layer (Word-generated for the Revised Edition chapters).
-  No OCR is run for new material; PDFs that are page scans are held back and listed in `data/held.json`;
+- `Text-source:` `PDF text layer`: the publisher's own text layer (Word-generated for the Revised Edition chapters),
+  or `OCR of the scanned pages (Tesseract 5.4, eng, 300 dpi), not corrected` where the PDF is page scans only
+  (from December 2026); texts that cannot be read or dated are held back and listed in `data/held.json`;
 - `Source:` the PDF's address and `Source-sha256:` its hash; `Source-page:` the catalogue page where the PDF is a WIPO
-  Lex copy.
+  Lex copy, or the Internet Archive capture the PDF was taken from where the publisher no longer serves it.
 
 The author of each commit is the law that made the version: `Act No. N of YYYY`, `S.R.O. N of YYYY`, or, for a Revised
 Edition chapter, `Laws of Saint Vincent and the Grenadines, Revised Edition 2009`; the committer is Lexifina.
@@ -50,5 +51,7 @@ known, the chapter is held back. `Commenced:` gives the original Act's date of c
 ### Acts and S.R.O.s
 
 An Act is dated on its day of proclamation in the House of Assembly's yearly list of Acts, or else its day of
-publication (an Act comes into operation on publication unless it provides otherwise), or else a commencement day
-stated in its text. An S.R.O. is dated on a commencement day stated in it, or the day it was made.
+publication (an Act comes into operation on publication unless it provides otherwise), or else its day of publication in
+the Gazette (the Gazette notice on legal.gov.vc that lists it, when the Act does not leave its commencement to a
+proclamation or order), or else a commencement day stated in its text. An S.R.O. is dated on a commencement day
+stated in it, or the day it was made, or else its day of publication in the Gazette (the Gazette notice that lists it).

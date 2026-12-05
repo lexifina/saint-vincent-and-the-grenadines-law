@@ -1,38 +1,8 @@
 [
  {
-  "source": "https://ird.gov.vc/images/pdf/Excise_Act_Cap_429.pdf",
-  "title": "Excise Act Cap. 429",
-  "reason": "no usable text layer (77 pages, 0 characters): page scans, not OCRed"
- },
- {
-  "source": "https://ird.gov.vc/images/pdf/VAT_Act_Cap_445.pdf",
-  "title": "VAT Act Cap. 445",
-  "reason": "no usable text layer (133 pages, 0 characters): page scans, not OCRed"
- },
- {
   "source": "https://finance.gov.vc/finance/images/PDF/Acts/Tax_Administration_Act_2019.pdf",
   "title": "Tax Administration Act, 2019",
-  "reason": "no usable text layer (62 pages, 0 characters): page scans, not OCRed"
- },
- {
-  "source": "https://finance.gov.vc/finance/images/PDF/Acts/Income_Tax_Amendment_Act_2020_1.pdf",
-  "title": "Income Tax Amendment Act 2020",
-  "reason": "no usable text layer (6 pages, 0 characters): page scans, not OCRed"
- },
- {
-  "source": "https://finance.gov.vc/finance/images/PDF/Acts/International_Cooperation_Economic_Substance_Act_2020.pdf",
-  "title": "International Cooperation (Economic Substance) Act 2020",
-  "reason": "no usable text layer (36 pages, 0 characters): page scans, not OCRed"
- },
- {
-  "source": "https://finance.gov.vc/finance/images/PDF/Acts/Provisional_Collection_of_Taxes_Order_No_8_of_2023_001.pdf",
-  "title": "Provisional Collection of Taxes Order 2023",
-  "reason": "no usable text layer (4 pages, 0 characters): page scans, not OCRed"
- },
- {
-  "source": "https://finance.gov.vc/finance/images/PDF/Acts/Finance_Act_No_10_of_2023_30_to_28_tax_rate_001.pdf",
-  "title": "Finance Act of 2023",
-  "reason": "no usable text layer (4 pages, 0 characters): page scans, not OCRed"
+  "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
   "source": "https://www.svgfiu.com/images/pdf/legislation/Acts__3_Exchange_Of_Information_Act_2008.pdf",
@@ -42,52 +12,17 @@
  {
   "source": "https://www.svgfiu.com/images/pdf/legislation/POCA_2013.pdf",
   "title": "Proceeds of Crime Act, 2013",
-  "reason": "no usable text layer (188 pages, 0 characters): page scans, not OCRed"
- },
- {
-  "source": "https://www.svgfiu.com/images/pdf/legislation/AML_and_TF_Regulations_2014.pdf",
-  "title": "Anti-Money Laundering and Terrorist Financing Regulations, 2014",
-  "reason": "no usable text layer (48 pages, 0 characters): page scans, not OCRed"
+  "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
   "source": "https://www.svgfiu.com/images/pdf/legislation/Anti-Terrorist_Financing_and_Proliferation_Act_2015.pdf",
   "title": "Anti-Terrorist Financing and Proliferation Act 2015",
-  "reason": "no usable text layer (78 pages, 0 characters): page scans, not OCRed"
- },
- {
-  "source": "https://www.svgfiu.com/images/pdf/legislation/AML&TF_(Amendment)_Regulations_2017.pdf",
-  "title": "Anti-Money Laundering and Terrorist Financing (Amendment) Regulations 2017",
-  "reason": "no usable text layer (4 pages, 0 characters): page scans, not OCRed"
- },
- {
-  "source": "https://www.svgfiu.com/images/pdf/legislation/AML-CFT-Code-2017-bigger-print.pdf",
-  "title": "Anti-Money Laundering and Terrorist Financing Code 2017",
-  "reason": "no usable text layer (100 pages, 0 characters): page scans, not OCRed"
- },
- {
-  "source": "https://www.svgfiu.com/images/pdf/legislation/Anti-Terrorist-Financing-and-Proliferation-Amendment-Act-2017.pdf",
-  "title": "Anti Terrorist Financing and Proliferation Amendment Act 2017",
-  "reason": "no usable text layer (22 pages, 0 characters): page scans, not OCRed"
- },
- {
-  "source": "https://www.svgfiu.com/images/pdf/legislation/Anti-Money_Laundering_and_Terrorist_Financing__Non_Regulated_Service_Providers_Regulations_2022.pdf",
-  "title": "Anti-Money Laundering and Terrorist Financing (Non Regulated Service Providers Regulations) 2022",
-  "reason": "no usable text layer (12 pages, 0 characters): page scans, not OCRed"
- },
- {
-  "source": "https://www.svgfiu.com/images/pdf/legislation/Immigration-Restriction-Amendment-Act-2017.pdf",
-  "title": "Immigration Restriction Amendment Act 2017",
-  "reason": "no usable text layer (8 pages, 0 characters): page scans, not OCRed"
- },
- {
-  "source": "https://www.svgfiu.com/images/pdf/legislation/Proceeds-of-Crime-Amendment-Act-2017.pdf",
-  "title": "Proceeds of Crime Amendment Act 2017",
-  "reason": "no usable text layer (14 pages, 0 characters): page scans, not OCRed"
+  "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
   "source": "https://www.svgfiu.com/images/pdf/legislation/Acts__1_confiscation_in_the_magistrates_court_regs.pdf",
   "title": "Prev",
-  "reason": "no usable text layer (4 pages, 0 characters): page scans, not OCRed"
+  "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
   "source": "https://www.svgfiu.com/images/pdf/legislation/Amendment__1_Financial_Intelligence_Unit_Act_2002.pdf",
@@ -102,7 +37,7 @@
  {
   "source": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/vc/vc025en.pdf",
   "title": "Customs (Control and Management) Act, 1999 (Act No. 14 of 1999, as amended up to Act No. 33 of 2007)",
-  "reason": "no usable text layer (99 pages, 0 characters): page scans, not OCRed"
+  "reason": "another copy of Cap. 422 is already in the record"
  },
  {
   "source": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/vc/vc014en.pdf",

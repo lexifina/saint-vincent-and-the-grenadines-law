@@ -91,3 +91,25 @@ Added on top of the first build, as fast-import commits appended to `main` (no h
 
 State at this build: 24 Revised Edition chapters, 1 subsidiary instruments under them, 23 Acts,
 12 statutory rules and orders; 119 texts held back (37 no Act or S.R.O. number found in the title or the text, 35 no usable text layer, 29 no in-force day found, 3 made in or after 2009 and no day found in the text, 2 the PDF is the Bill as printed, 2 another copy of this instrument is already in the record).
+
+## Build of December 2026
+
+Added on top of the November build, as fast-import commits appended to `main` (no history rewritten; the previous
+`main` is kept at `refs/backup/main-20261205`). Tools in [`tools/build-2026-12/`](tools/build-2026-12/):
+
+1. `vc_acquire.py` re-runs the November catalogue (ird.gov.vc, svgfiu.com, WIPO Lex, the House of Assembly's yearly
+   lists of Acts) and adds the Ministry of Legal Affairs' Gazette pages for 2016 to 2026 (legal.gov.vc): every Gazette
+   issue, and the S.R.O.s published beside them. One request in flight, 1 second apart; a host that answers 403 or a
+   challenge is dropped. `pymupdf.py` stands in for PyMuPDF on pypdfium2.
+2. `ia_worker.py` (one request every 15 seconds) lists Internet Archive captures (CDX) of the gov.vc hosts and of
+   FAOLEX's Saint Vincent and the Grenadines PDFs (faolex.fao.org is now behind a challenge, so only the Archive's copies
+   are used) and fetches them; `vc_ia_merge.py` adds them to the catalogue.
+3. `vc_gazette.py` reads each Gazette's notice of the Acts and S.R.O.s published in that issue, giving their day of
+   publication.
+4. `vc_ocr.py` reads PDFs that are page scans with Tesseract 5.4 (eng, 300 dpi) on this machine; no language model.
+5. `vc_build.py <repo>` (the November builder, extended) appends one commit per instrument, dated as
+   [STRUCTURE.md](STRUCTURE.md) says. `vc_docs2.py <repo>` writes this section and `data/held.json`.
+
+State at this build: 26 Revised Edition chapters, 1 subsidiary instruments under them, 29 Acts,
+21 statutory rules and orders; 13 texts read by OCR. 106 texts held back
+(41 no Act or S.R.O. number found in the title or the text; 29 no in-force day found; 17 no usable text layer; 3 made in or after 2009 and no day found in the text; 2 the PDF is the Bill as printed; 2 another copy of this instrument is already in the record; 1 another copy of Cap. 422 is already in the record; 1 Cap. 52: a chapter text whose edition).
