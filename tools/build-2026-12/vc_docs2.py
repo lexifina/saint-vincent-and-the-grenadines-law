@@ -82,7 +82,8 @@ open(sp, "w", encoding="utf8", newline="\n").write(st)
 td = os.path.join(repo, "tools", "build-2026-12")
 os.makedirs(td, exist_ok=True)
 for f in ("vc_acquire.py", "acquire.py", "acquire2.py", "pymupdf.py", "ia_worker.py", "iaq.py", "vc_ia_merge.py",
-          "vc_gazette.py", "vc_ocr.py", "vc_build.py", "vc_docs2.py", "launch.py", "remeasure_vc.py"):
+          "vc_gazette.py", "vc_ocr.py", "vc_build.py", "vc_docs2.py", "launch.py", "remeasure_vc.py",
+          "vc_sites.py", "vc_extra.py", "vc_iaqueue.py", "vc_ship.py"):
     if os.path.exists(os.path.join(HERE, f)):
         shutil.copy(os.path.join(HERE, f), os.path.join(td, f))
 

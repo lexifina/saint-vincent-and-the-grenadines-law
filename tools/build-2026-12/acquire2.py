@@ -8,6 +8,7 @@ import os, sys, re, json, time, hashlib, urllib.parse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import acquire as A
+A_replace = A.replace_retry
 
 HOSTS = ["https://agriculture.gov.vc/", "http://education.gov.vc/education/", "http://foreign.gov.vc/foreign/",
          "http://health.gov.vc/health/", "http://mobilization.gov.vc/", "https://security.gov.vc/security/",
@@ -77,7 +78,7 @@ def main():
                 rec.update(pages=0, chars=-1)
             rec.update(file="leg/pdf/" + h[:16] + ".pdf", sha256=h)
         got[key] = rec
-        json.dump(got, open(fp + ".tmp", "w", encoding="utf8"), ensure_ascii=False, indent=0); os.replace(fp + ".tmp", fp)
+        json.dump(got, open(fp + ".tmp", "w", encoding="utf8"), ensure_ascii=False, indent=0); A_replace(fp + ".tmp", fp)
         A.log(f"pdf2 {i + 1}/{len(cat)} {st} {rec.get('pages')}p {rec.get('chars')}ch {c['title'][:60]}")
     A.log("DONE acquire2")
 

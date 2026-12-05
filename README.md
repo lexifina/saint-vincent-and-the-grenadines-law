@@ -9,11 +9,11 @@ The law of Saint Vincent and the Grenadines as a git history: one file per secti
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Saint Vincent and the Grenadines' national law, which global-law reads at `saint-vincent-and-the-grenadines/national/acts/`.
 
-**What is in it now:** the Saint Vincent Constitution Order 1979 (S.I. 1979/916) as made; 26 chapters of the Laws of Saint Vincent and the Grenadines, Revised Edition 2009, under `laws/`; 29 Acts as passed under `acts/` and 21 statutory rules and orders under `statutory-rules-and-orders/`. The newest version took effect on 2026-11-26. [STRUCTURE.md](STRUCTURE.md) gives the layout and the dating rules; [`data/held.json`](data/held.json) lists the 106 texts found but not taken, with the reason for each.
+**What is in it now:** the Saint Vincent Constitution Order 1979 (S.I. 1979/916) as made; 51 chapters of the Laws of Saint Vincent and the Grenadines, Revised Edition 2009, under `laws/`; 55 Acts as passed under `acts/` and 71 statutory rules and orders under `statutory-rules-and-orders/`. The newest version took effect on 2026-11-26. [STRUCTURE.md](STRUCTURE.md) gives the layout and the dating rules; [`data/held.json`](data/held.json) lists the 367 texts found but not taken, with the reason for each.
 
 Each part is a folder, one file per section or paragraph: `constitution/sec-010.md` is section 10 of the Constitution, protection of freedom of expression; `transitional/transitional-13.md` is transitional paragraph 13; `order/articles.md` holds the Order's three articles.
 
-The text is in English. The Constitution Order is the text as made; legislation.gov.uk has it only as a scanned PDF, so it was read by Tesseract OCR (software, not a language model) and spot-checked against the scan, not proof-read word by word; small slips are possible, and the original governs. Everything else is the publisher's own PDF text layer, except 13 texts published only as page scans, which were read by Tesseract OCR and say so in their commit's `Text-source:` trailer; they are not proof-read, and the original governs.
+The text is in English. The Constitution Order is the text as made; legislation.gov.uk has it only as a scanned PDF, so it was read by Tesseract OCR (software, not a language model) and spot-checked against the scan, not proof-read word by word; small slips are possible, and the original governs. Everything else is the publisher's own PDF text layer, except 59 texts published only as page scans, which were read by Tesseract OCR and say so in their commit's `Text-source:` trailer; they are not proof-read, and the original governs.
 
 ## Questions as git commands
 

@@ -15,6 +15,16 @@ UA = "Mozilla/5.0 (compatible; lexifina-law-archive)"
 delay = 1.0
 
 
+def replace_retry(a, b):
+    """os.replace with retries: a reader holding the file open on Windows makes it fail for a moment."""
+    for i in range(30):
+        try:
+            return os.replace(a, b)
+        except PermissionError:
+            time.sleep(1 + i)
+    return os.replace(a, b)
+
+
 def log(m):
     with open(LOG, "a", encoding="utf8") as f:
         f.write(time.strftime("%Y-%m-%d %H:%M:%S ") + "leg " + m + "\n")
@@ -116,7 +126,7 @@ def main():
                 rec.update(pages=0, chars=-1)
             rec.update(file="leg/pdf/" + h[:16] + ".pdf", sha256=h)
         got[key] = rec
-        json.dump(got, open(fp + ".tmp", "w", encoding="utf8"), ensure_ascii=False, indent=0); os.replace(fp + ".tmp", fp)
+        json.dump(got, open(fp + ".tmp", "w", encoding="utf8"), ensure_ascii=False, indent=0); replace_retry(fp + ".tmp", fp)
         log(f"pdf {i + 1}/{len(cat)} {st} {rec.get('pages')}p {rec.get('chars')}ch {c['title'][:60]}")
     log("DONE acquire")
 
