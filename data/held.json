@@ -37,7 +37,7 @@
  {
   "source": "http://foreign.gov.vc/foreign/images/stories/Foreign_Affairs/import-and-export-control-regulations.pdf",
   "title": "Import and Export Control Regulations",
-  "reason": "no usable text layer (9 pages, 0 characters): page scans, OCR not yet done or unreadable"
+  "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
   "source": "http://foreign.gov.vc/foreign/images/stories/Foreign_Affairs/price-control-order.pdf",
@@ -47,17 +47,17 @@
  {
   "source": "http://foreign.gov.vc/foreign/images/stories/Trade/Article_pdf/price control motor vehicles amendment order.pdf",
   "title": "Motor Vehicles Price Control Order",
-  "reason": "no usable text layer (1 pages, 0 characters): page scans, OCR not yet done or unreadable"
+  "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
   "source": "http://foreign.gov.vc/foreign/images/stories/Trade/Article_pdf/price control order deletion of articles.pdf",
   "title": "Deletion of Articles Price Control Order",
-  "reason": "no usable text layer (3 pages, 0 characters): page scans, OCR not yet done or unreadable"
+  "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
   "source": "http://foreign.gov.vc/foreign/images/stories/Trade/Article_pdf/price control order lpg.pdf",
   "title": "LPG Price Control Order",
-  "reason": "no usable text layer (1 pages, 0 characters): page scans, OCR not yet done or unreadable"
+  "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
   "source": "https://tourism.gov.vc/tourism/images/stories/PDF/Tourism_Month_Of_Activites2019.pdf",
@@ -86,22 +86,22 @@
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv2109.pdf",
-  "title": "Maritime Areas Act, 1983 (Act No. 15).",
+  "title": "stv2109",
   "reason": "no in-force day found"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv2112.pdf",
-  "title": "Fisheries Act, 1986 (Cap. 52).",
-  "reason": "Cap. 52: a chapter text whose edition (1990 or 2009) cannot be told from it"
+  "title": "Fisheries Act",
+  "reason": "Cap. 52 of an earlier Revised Edition (the text says so), not the 2009 edition; its chapter number is not a 2009 chapter number"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv2114.pdf",
-  "title": "Merchant Shipping Act, 1982 (Act No. 22).",
+  "title": "stv2114",
   "reason": "no in-force day found"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv3367.pdf",
-  "title": "Forests Ordinance (No. 25 of 1945).",
+  "title": "stv3367",
   "reason": "Cap. 23: a chapter text whose edition (1990 or 2009) cannot be told from it"
  },
  {
@@ -161,27 +161,27 @@
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv41513.pdf",
-  "title": "Banana (Protection and Quality Control) Regulations.",
+  "title": "stv41513",
   "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv41515.pdf",
-  "title": "Birds and Fish Protection Ordinance.",
+  "title": "stv41515",
   "reason": "Cap. 14: a chapter text whose edition (1990 or 2009) cannot be told from it"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv41516.pdf",
-  "title": "Birds and Fish Protection (Amendment) Ordinance (No. 36 of 1946).",
-  "reason": "no in-force day found"
+  "title": "stv41516",
+  "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv41517.pdf",
-  "title": "Birds and Fish Protection (Amendment) Ordinance (No. 18 of 1954).",
-  "reason": "no in-force day found"
+  "title": "Birds and Fish Protection (Amendment) Ordinance, 1954",
+  "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv41850.pdf",
-  "title": "Crown Lands (Sale) Regulations (S.R.O. No. 24 of 1983).",
+  "title": "Crown Lands {Sale)\" Regulations·· 1983",
   "reason": "no in-force day found"
  },
  {
@@ -356,22 +356,22 @@
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv192156.pdf",
-  "title": "Cooperative Societies Act No. 12 of 2012.",
+  "title": "Co-operative Societies Act, 2012 (Act No. 12 of 2012)",
   "reason": "no in-force day found"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv192198.pdf",
-  "title": "National Adaptation Plan of Saint Vincent and Grenadines.",
+  "title": "stv192198",
   "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv192498.pdf",
-  "title": "Customs (Control and Management) Act Cap. 422.",
-  "reason": "no in-force day found"
+  "title": "Customs (Control and Management) Act, 1999 (Act No. 14 of 1999)",
+  "reason": "another copy of Cap. 422 is already in the record"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv199829.pdf",
-  "title": "National Climate Change Policy of Saint Vincent and the Grenadines 2019.",
+  "title": "stv199829",
   "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
@@ -400,11 +400,6 @@
   "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
-  "source": "https://faolex.fao.org/docs/pdf/stv219972.pdf",
-  "title": "Public Procurement Act (No. 34 of 2018)",
-  "reason": "no in-force day found"
- },
- {
   "source": "https://faolex.fao.org/docs/pdf/stv220026.pdf",
   "title": "Second National Communication on Climate Change.",
   "reason": "no Act or S.R.O. number found in the title or the text"
@@ -415,23 +410,13 @@
   "reason": "another copy of this instrument is already in the record"
  },
  {
-  "source": "https://faolex.fao.org/docs/pdf/stv223440.pdf",
-  "title": "The Trade Marks Regulations, Statutory Rules and Orders No. 13 of 2004.",
-  "reason": "no Act or S.R.O. number found in the title or the text"
- },
- {
   "source": "https://faolex.fao.org/docs/pdf/stv225917.pdf",
-  "title": "The Imported Aerated Waters (Special Levy) Act (No. 23 of 1983) Chapter 434.",
+  "title": "Imported Aerated Waters (Special Levy) Act (Act No. 23 of 1983)",
   "reason": "Cap. 434: a chapter text whose edition (1990 or 2009) cannot be told from it"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv225984.pdf",
   "title": "Import and Export (Control) Regulations, Statutory Instrument No. 55 of 2008.",
-  "reason": "no Act or S.R.O. number found in the title or the text"
- },
- {
-  "source": "https://faolex.fao.org/docs/pdf/stv225985.pdf",
-  "title": "Import and Export (Control) (Amendment) Regulations, Statutory Instrument No. 38 of 2022.",
   "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
@@ -530,11 +515,6 @@
   "reason": "another copy of this instrument is already taken (statutory-rules-and-orders/2014/anti-money-laundering-and-terrorist-financing-regulations-2014)"
  },
  {
-  "source": "https://fsasvg.com/wp-content/uploads/2025/09/Automatic-Exchange-of-Information-Regulations.pdf",
-  "title": "Automatic Exchange of Financial Information (Common Reporting Standards) Regulations",
-  "reason": "no usable text layer (20 pages, 0 characters): page scans, OCR not yet done or unreadable"
- },
- {
   "source": "https://fsasvg.com/wp-content/uploads/2024/11/Companies-Act-Cap143.pdf",
   "title": "Companies Act - Cap 143",
   "reason": "another copy of Cap. 143 is already in the record"
@@ -610,31 +590,6 @@
   "reason": "no in-force day found"
  },
  {
-  "source": "https://www.nissvg.org/wp-content/uploads/Benefit-Amendment-2013-1.pdf",
-  "title": "National Insurance: NIS Regulations Amended 2013 Benefit Amendment",
-  "reason": "no usable text layer (8 pages, 0 characters): page scans, OCR not yet done or unreadable"
- },
- {
-  "source": "https://www.nissvg.org/wp-content/uploads/Contribution-Amendment-2013-1.pdf",
-  "title": "National Insurance: Contribution Amendment",
-  "reason": "no usable text layer (2 pages, 0 characters): page scans, OCR not yet done or unreadable"
- },
- {
-  "source": "https://www.nissvg.org/wp-content/uploads/Employment-Injury-Amendment-2013-1.pdf",
-  "title": "National Insurance: Employment Injury Amendment",
-  "reason": "no usable text layer (2 pages, 0 characters): page scans, OCR not yet done or unreadable"
- },
- {
-  "source": "https://www.nissvg.org/wp-content/uploads/Financial-and-Accounting-Amendement-2013-1.pdf",
-  "title": "National Insurance: Financial and Accounting Amendment",
-  "reason": "no usable text layer (1 pages, 0 characters): page scans, OCR not yet done or unreadable"
- },
- {
-  "source": "https://www.nissvg.org/wp-content/uploads/Persons-Abroad-Voluntary-Cont-Amendment-2013-1.pdf",
-  "title": "National Insurance: Persons Abroad & Voluntary Contributors Amendment",
-  "reason": "no usable text layer (3 pages, 0 characters): page scans, OCR not yet done or unreadable"
- },
- {
   "source": "http://faolex.fao.org/docs/pdf/stv137162.pdf",
   "title": "National Emergency and Disaster Management Act, 2006",
   "reason": "no Act or S.R.O. number found in the title or the text"
@@ -645,14 +600,9 @@
   "reason": "the Act number in the text (No. 1 of 2001) is not of the title's year"
  },
  {
-  "source": "https://ntrc.vc/docs/legislations/USF%20Fund%20Contribution.pdf",
-  "title": "Telecommunications (Universal Service Fund Contribution) Order 2017 (No. 4 of 2017)",
-  "reason": "no usable text layer (3 pages, 0 characters): page scans, OCR not yet done or unreadable"
- },
- {
   "source": "https://ntrc.vc/docs/legislations/Telecommunications_Fees_Amendment_Regulations.pdf",
   "title": "Telecommunications (Fees Amendment) 2008 (No. 10 of 2008)",
-  "reason": "another copy of this instrument is used (a longer one)"
+  "reason": "another copy of this instrument is already in the record"
  },
  {
   "source": "https://ntrc.vc/docs/legislations/Licence_classification_2002_SRO_NO_14.pdf",
@@ -688,11 +638,6 @@
   "source": "https://pmoffice.gov.vc/pmoffice/images/stories/PDF/Letter_dd_61022_to_UNFCCC_RE_THE_PARTICIPATION_OF_THE_REPUBLIC_OF_CHINA_TAIWAN_IN_THE_UNFCCC_AND_ITS_ACTIVITIES_1.pdf",
   "title": "Letter to the Executive Secretary, UNFCCC RE the Participation of the Republic of China (Taiwan) in the UNFCCC and it's Activities",
   "reason": "no Act or S.R.O. number found in the title or the text"
- },
- {
-  "source": "https://customs.gov.vc/downloads/SRO_VAT_AND_VEHICLE SURCHARGE AMENDMENTS 2018.pdf",
-  "title": "Download",
-  "reason": "no usable text layer (5 pages, 0 characters): page scans, OCR not yet done or unreadable"
  },
  {
   "source": "https://customs.gov.vc/downloads/act-control-and-management.pdf",
