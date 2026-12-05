@@ -1,10 +1,5 @@
 [
  {
-  "source": "https://finance.gov.vc/finance/images/PDF/Acts/Tax_Administration_Act_2019.pdf",
-  "title": "Tax Administration Act, 2019",
-  "reason": "no Act or S.R.O. number found in the title or the text"
- },
- {
   "source": "https://www.svgfiu.com/images/pdf/legislation/Acts__3_Exchange_Of_Information_Act_2008.pdf",
   "title": "Exchange of Information Act, Cap 146 of the Revised Laws of 2009",
   "reason": "the PDF is the Bill as printed (Act number left blank), not the Act"
@@ -12,12 +7,7 @@
  {
   "source": "https://www.svgfiu.com/images/pdf/legislation/POCA_2013.pdf",
   "title": "Proceeds of Crime Act, 2013",
-  "reason": "no Act or S.R.O. number found in the title or the text"
- },
- {
-  "source": "https://www.svgfiu.com/images/pdf/legislation/Anti-Terrorist_Financing_and_Proliferation_Act_2015.pdf",
-  "title": "Anti-Terrorist Financing and Proliferation Act 2015",
-  "reason": "no Act or S.R.O. number found in the title or the text"
+  "reason": "no in-force day found"
  },
  {
   "source": "https://www.svgfiu.com/images/pdf/legislation/Acts__1_confiscation_in_the_magistrates_court_regs.pdf",
@@ -42,12 +32,12 @@
  {
   "source": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/vc/vc014en.pdf",
   "title": "Constitution of Saint Vincent and the Grenadines",
-  "reason": "no Act or S.R.O. number found in the title or the text"
+  "reason": "a copy of the Constitution, which is already in the record (constitution/)"
  },
  {
   "source": "http://foreign.gov.vc/foreign/images/stories/Foreign_Affairs/import-and-export-control-regulations.pdf",
   "title": "Import and Export Control Regulations",
-  "reason": "no usable text layer (9 pages, 0 characters): page scans, not OCRed"
+  "reason": "no usable text layer (9 pages, 0 characters): page scans, OCR not yet done or unreadable"
  },
  {
   "source": "http://foreign.gov.vc/foreign/images/stories/Foreign_Affairs/price-control-order.pdf",
@@ -57,17 +47,17 @@
  {
   "source": "http://foreign.gov.vc/foreign/images/stories/Trade/Article_pdf/price control motor vehicles amendment order.pdf",
   "title": "Motor Vehicles Price Control Order",
-  "reason": "no usable text layer (1 pages, 0 characters): page scans, not OCRed"
+  "reason": "no usable text layer (1 pages, 0 characters): page scans, OCR not yet done or unreadable"
  },
  {
   "source": "http://foreign.gov.vc/foreign/images/stories/Trade/Article_pdf/price control order deletion of articles.pdf",
   "title": "Deletion of Articles Price Control Order",
-  "reason": "no usable text layer (3 pages, 0 characters): page scans, not OCRed"
+  "reason": "no usable text layer (3 pages, 0 characters): page scans, OCR not yet done or unreadable"
  },
  {
   "source": "http://foreign.gov.vc/foreign/images/stories/Trade/Article_pdf/price control order lpg.pdf",
   "title": "LPG Price Control Order",
-  "reason": "no usable text layer (1 pages, 0 characters): page scans, not OCRed"
+  "reason": "no usable text layer (1 pages, 0 characters): page scans, OCR not yet done or unreadable"
  },
  {
   "source": "https://tourism.gov.vc/tourism/images/stories/PDF/Tourism_Month_Of_Activites2019.pdf",
@@ -75,29 +65,24 @@
   "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
-  "source": "http://audit.gov.vc/audit/images/stories/Acts/Finance_Adminiatration_Act.pdf",
-  "title": "Finance Administration Act",
-  "reason": "no usable text layer (46 pages, 0 characters): page scans, not OCRed"
- },
- {
   "source": "http://audit.gov.vc/audit/images/stories/Acts/svgconstitutionorder19791.pdf",
   "title": "Saint Vincent and the Grenadines Constitution Order 1979",
-  "reason": "no usable text layer (21 pages, 0 characters): page scans, not OCRed"
+  "reason": "a copy of the Constitution, which is already in the record (constitution/)"
  },
  {
   "source": "http://pmoffice.gov.vc/pmoffice/images/stories/PDF/Letter_dd_61022_to_UNFCCC_RE_THE_PARTICIPATION_OF_THE_REPUBLIC_OF_CHINA_TAIWAN_IN_THE_UNFCCC_AND_ITS_ACTIVITIES_1.pdf",
   "title": "Letter to the Executive Secretary, UNFCCC RE the Participation of the Republic of China (Taiwan) in the UNFCCC and it's Activities",
-  "reason": "no usable text layer (2 pages, 0 characters): page scans, not OCRed"
+  "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
   "source": "https://www.gov.vc/images/PoliciesActsAndBills/SVG_Freedom_of_Information_Act_2003.pdf",
   "title": "Freedom of Information Act",
-  "reason": "no usable text layer (26 pages, 0 characters): page scans, not OCRed"
+  "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
   "source": "https://www.gov.vc/images/PoliciesActsAndBills/SVG_Cybercrime_Act_2016.pdf",
   "title": "Cybercrime Act",
-  "reason": "no usable text layer (32 pages, 0 characters): page scans, not OCRed"
+  "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv2109.pdf",
@@ -141,12 +126,12 @@
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv17783.pdf",
-  "title": "Crown Lands (Rent) Regulations (S.R.O. No. 25 of 1983).",
-  "reason": "no in-force day found"
+  "title": "stv17783",
+  "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv17787.pdf",
-  "title": "Agriculture Act No. 23 of 1951.",
+  "title": "Agriculture Act (Act No. 23 of 1951)",
   "reason": "Cap. 40: a chapter text whose edition (1990 or 2009) cannot be told from it"
  },
  {
@@ -156,22 +141,22 @@
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv17851.pdf",
-  "title": "Agricultural Small Tenancies Act, 1957 (Cap. 29).",
+  "title": "Agricultural Small Tenancies Act",
   "reason": "Cap. 29: a chapter text whose edition (1990 or 2009) cannot be told from it"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv17852.pdf",
-  "title": "Agriculture (Amendment) Ordinance, 1956 (No. 21 of 1956).",
-  "reason": "no in-force day found"
+  "title": "stv17852",
+  "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv17854.pdf",
-  "title": "Pesticides Control Act, 1973.",
-  "reason": "Cap. 42: a chapter text whose edition (1990 or 2009) cannot be told from it"
+  "title": "Pesticides Cqntrol Act",
+  "reason": "Cap. 42 of an earlier Revised Edition (the text says so), not the 2009 edition; its chapter number is not a 2009 chapter number"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv17857.pdf",
-  "title": "Town and Country Planning Act, 1976 (No. 8 of 1976).",
+  "title": "the..Town and Country ,Plan. Short ti.t1e and ning Act, 1976",
   "reason": "the PDF is the Bill as printed (Act number left blank), not the Act"
  },
  {
@@ -251,32 +236,32 @@
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv102999.pdf",
-  "title": "Crown Lands (Sale) (Amendment) Regulations (S.R.O. No. 11 of 2010).",
-  "reason": "no in-force day found"
+  "title": "Crown Lands (Sale) (Amendment) Regulations",
+  "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv106874.pdf",
-  "title": "Chateaubelair Town Board (Market) By-Laws (S.R.O. No. 17 of 2010).",
+  "title": "Chateaubelair Town Board (Market) By-Laws 2010",
   "reason": "no in-force day found"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv111713.pdf",
-  "title": "Central Water and Sewerage Authority (Sewerage) (Amendment) Regulations, 2012 (S.R.O No. 3 of 2012).",
+  "title": "Central Water and SewerageAuthority(Sewerage)(Amendment)Regulations",
   "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv111715.pdf",
-  "title": "Central Water and Sewerage Authority (Water Supply) (Amendment) Regulations, 2012 (S.R.O No. 4 of 2012).",
-  "reason": "no Act or S.R.O. number found in the title or the text"
+  "title": "Central Water and SewerageAuthority (Water Supply) (Amendment) Regulations, 2012",
+  "reason": "no in-force day found"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv111798.pdf",
-  "title": "Geographical Indications Regulations, S.R.O. No. 46 of 2008.",
+  "title": "Geographical Indications Regulations, 2008",
   "reason": "another copy of this instrument is already in the record"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv135212.pdf",
-  "title": "Constitution of St. Vincent and the Grenadines.",
+  "title": "stv135212",
   "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
@@ -291,22 +276,22 @@
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv143765.pdf",
-  "title": "Energy Action Plan for St. Vincent and the Grenadines.",
+  "title": "stv143765",
   "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv145970.pdf",
-  "title": "Merchant Shipping (Amendment) Act, 2007 (Act No. 31 of 2007).",
+  "title": "Shipping (Amendment) Act 2mt. (2) Section l0 of this Act is taken to have come into force on the same day that the Shipping Act 2004 (Act No. 31 of 2007)",
   "reason": "no in-force day found"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv145971.pdf",
-  "title": "Ship and Port Facility Security Regulations 2004.",
-  "reason": "no Act or S.R.O. number found in the title or the text"
+  "title": "Ship and Port Facility Security Regulations 2004",
+  "reason": "no in-force day found"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv146076.pdf",
-  "title": "Notice No. 60 on Archipelagic Closing Lines of Saint Vincent and the Grenadines.",
+  "title": "stv146076",
   "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
@@ -321,52 +306,52 @@
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv172922.pdf",
-  "title": "Food and Nutrition Security Policy and Action Plan",
+  "title": "stv172922",
   "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv172929.pdf",
-  "title": "Policy Framework and Strategic Plan for Agricultural Development 2012-2018",
+  "title": "stv172929",
   "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv175207.pdf",
-  "title": "Forest Resource Conservation Act, 1992 (No. 47 of 1992).",
-  "reason": "no in-force day found"
+  "title": "Forest Resource Conservation Act, 1992",
+  "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv176342.pdf",
-  "title": "Geothermal Resources Development Act No. 13 of 2015.",
+  "title": "Geothermal Resources Development Act, 2015 (Act No. 13 of 2015)",
   "reason": "no in-force day found"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv176419.pdf",
-  "title": "Land Acquisition Act, Cap. 241.",
+  "title": "Land A \" . cqUJSltJon Act",
   "reason": "Cap. 241: a chapter text whose edition (1990 or 2009) cannot be told from it"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv176420.pdf",
-  "title": "Noise Control Act No. 18 of 1988.",
+  "title": "Noise tootrol Act, 1988 (Act No. 18 of 1988)",
   "reason": "no in-force day found"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv176800.pdf",
-  "title": "National Parks (Amendment) Act (No. 13 of 2010).",
+  "title": "National Parks (Amendment) Act, 2010 (Act No. 13 of 2010)",
   "reason": "no in-force day found"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv177132.pdf",
-  "title": "Agricultural Produce and Livestock (Prevention of Theft) Act No. 49 of 2007.",
+  "title": "Agricultural Produce and Livestock (Prevention of Theft} Act 2007 (Act No. 49 of 2007)",
   "reason": "no in-force day found"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv185380.pdf",
-  "title": "Saint Vincent & the Grenadines Revised National Biodiversity Strategy and Action Plan 2015 - 2020.",
+  "title": "stv185380",
   "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv191690.pdf",
-  "title": "St. Vincent and the Grenadines Intended Nationally Determined Contribution.",
+  "title": "stv191690",
   "reason": "no Act or S.R.O. number found in the title or the text"
  },
  {
@@ -482,37 +467,37 @@
  {
   "source": "https://www.eccb-centralbank.org/viewPDF/documents/2022-05-12-09-45-02-SVG-AMLCFT-Legislation-Regulations-2014.PDF",
   "title": "SVG AML CFT Legislation Regulations 2014",
-  "reason": "no usable text layer (48 pages, 0 characters): page scans, not OCRed"
+  "reason": "a copy, posted by the Eastern Caribbean Central Bank, of a text taken from the Financial Intelligence Unit (svgfiu.com)"
  },
  {
   "source": "https://www.eccb-centralbank.org/viewPDF/documents/2022-05-12-10-06-13-SVGAMLTFAmendmentRegulations2017.PDF",
   "title": "SVG AML TF Amendment Regulations 2017",
-  "reason": "no usable text layer (4 pages, 0 characters): page scans, not OCRed"
+  "reason": "a copy, posted by the Eastern Caribbean Central Bank, of a text taken from the Financial Intelligence Unit (svgfiu.com)"
  },
  {
   "source": "https://www.eccb-centralbank.org/viewPDF/documents/2022-05-12-09-46-06-SVGAML-CFT-Code-2017.PDF",
   "title": "SVG AML CFT Code 2017",
-  "reason": "no usable text layer (100 pages, 0 characters): page scans, not OCRed"
+  "reason": "a copy, posted by the Eastern Caribbean Central Bank, of a text taken from the Financial Intelligence Unit (svgfiu.com)"
  },
  {
   "source": "https://www.eccb-centralbank.org/viewPDF/documents/2022-05-12-09-47-28-SVGAnti-TerroristFinancingandProliferationAct2015.PDF",
   "title": "SVG Anti-Terrorist Financing and Proliferation Act 2015",
-  "reason": "no usable text layer (78 pages, 0 characters): page scans, not OCRed"
+  "reason": "a copy, posted by the Eastern Caribbean Central Bank, of a text taken from the Financial Intelligence Unit (svgfiu.com)"
  },
  {
   "source": "https://www.eccb-centralbank.org/viewPDF/documents/2022-05-12-10-06-17-SVGAnti-Terrorist-Financing-and-Proliferation-Amendment-Act-2017.PDF",
   "title": "SVG Anti Terrorist Financing and Proliferation Amendment Act 2017",
-  "reason": "no usable text layer (22 pages, 0 characters): page scans, not OCRed"
+  "reason": "a copy, posted by the Eastern Caribbean Central Bank, of a text taken from the Financial Intelligence Unit (svgfiu.com)"
  },
  {
   "source": "https://www.eccb-centralbank.org/viewPDF/documents/2022-05-12-09-48-23-SVGProcceds-of-Crime-Act2013.PDF",
   "title": "SVG Procceds of Crime Act 2013",
-  "reason": "no usable text layer (188 pages, 0 characters): page scans, not OCRed"
+  "reason": "a copy, posted by the Eastern Caribbean Central Bank, of a text taken from the Financial Intelligence Unit (svgfiu.com)"
  },
  {
   "source": "https://www.eccb-centralbank.org/viewPDF/documents/2022-05-12-09-48-47-SVGProceeds-of-Crime-Amendment-Act-2017.PDF",
   "title": "SVG Proceeds of Crime Amendment Act 2017",
-  "reason": "no usable text layer (14 pages, 0 characters): page scans, not OCRed"
+  "reason": "a copy, posted by the Eastern Caribbean Central Bank, of a text taken from the Financial Intelligence Unit (svgfiu.com)"
  },
  {
   "source": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/vc/vc009en.pdf",
@@ -527,6 +512,216 @@
  {
   "source": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/vc/vc011en.pdf",
   "title": "Patents Regulations, 2009",
+  "reason": "made in or after 2009 and no day found in the text"
+ },
+ {
+  "source": "https://fsasvg.com/wp-content/uploads/2024/11/Code-of-Market-Conduct-for-Insurance-Brokers-.pdf",
+  "title": "Code of Market Conduct for Insurance Brokers",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://fsasvg.com/wp-content/uploads/2024/11/Cooperatives-Societies-Act_ocred.pdf",
+  "title": "Co-operative Societies Act, 2012 (Act No. 12 of 2012)",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://fsasvg.com/wp-content/uploads/2024/11/Anti-Money-Laundering-Regulations-2014.pdf",
+  "title": "Anti-Money Laundering Terrorist Financing Regulations, 2014",
+  "reason": "another copy of this instrument is already taken (statutory-rules-and-orders/2014/anti-money-laundering-and-terrorist-financing-regulations-2014)"
+ },
+ {
+  "source": "https://fsasvg.com/wp-content/uploads/2025/09/Automatic-Exchange-of-Information-Regulations.pdf",
+  "title": "Automatic Exchange of Financial Information (Common Reporting Standards) Regulations",
+  "reason": "no usable text layer (20 pages, 0 characters): page scans, OCR not yet done or unreadable"
+ },
+ {
+  "source": "https://fsasvg.com/wp-content/uploads/2024/11/Companies-Act-Cap143.pdf",
+  "title": "Companies Act - Cap 143",
+  "reason": "another copy of Cap. 143 is already in the record"
+ },
+ {
+  "source": "https://fsasvg.com/wp-content/uploads/2024/11/FATCA-Act-2015.pdf",
+  "title": "Foreign Account Tax Compliance (Implementation and Enforcement of Inter-Governmental Agreement) Act 2015 (Act No. 17 of 2015)",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://fsasvg.com/wp-content/uploads/2024/11/Income-Tax-Amendment-Act-2020.pdf",
+  "title": "Income Tax (Amendment) Act, 2020 (Act No. 20 of 2020)",
+  "reason": "another copy of this instrument is already in the record"
+ },
+ {
+  "source": "https://fsasvg.com/wp-content/uploads/2024/11/Financial-Services-Authority-Act.pdf",
+  "title": "Financial Services Authority Act 2011",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://fsasvg.com/wp-content/uploads/2024/11/IBC-Amendment-Act.pdf",
+  "title": "International Business Companies (Amendment and Consolidation) (Amendment) Act, 2018 (Act No. 36 of 2018)",
+  "reason": "another copy of this instrument is already in the record"
+ },
+ {
+  "source": "https://fsasvg.com/wp-content/uploads/2024/11/International-Business-Company-Act-Cap149.doc.pdf",
+  "title": "International Business Companies (Amendment and Consolidation) Act, 2007 (Act No. 34 of 2007)",
+  "reason": "another copy of Cap. 149 is already in the record"
+ },
+ {
+  "source": "https://fsasvg.com/wp-content/uploads/2024/11/svg_intl_co-op_tax_info_exchange_agree_act_2011.pdf",
+  "title": "International Co-operation (Tax Information Exchange Agreements) Act 2011",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://fsasvg.com/wp-content/uploads/2024/11/International-Tax-Co-operation-Economic-Substance-Act-2020.pdf",
+  "title": "International Tax Co-operation (Economic Substance) Act, 2020 (Act No. 21 of 2020)",
+  "reason": "another copy of this instrument is already in the record"
+ },
+ {
+  "source": "https://fsasvg.com/wp-content/uploads/2024/11/Limited-Liability-Companies-Act-Cap151.pdf",
+  "title": "Limited Liability Companies Act, 2008 (Act No. 36 of 2008)",
+  "reason": "another copy of Cap. 151 is already in the record"
+ },
+ {
+  "source": "https://fsasvg.com/wp-content/uploads/2025/06/Virtual-Asset-Business-Amendment-Act-2025-1.pdf",
+  "title": "Virtual Asset Business (Amendment) Act 2025",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://www.nissvg.org/wp-content/uploads/NIS-Dertermination-of-Questions-1-1.pdf",
+  "title": "National Insurance (Determination of Questions) Regulations, 1995",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://www.nissvg.org/wp-content/uploads/NIS-Financial-Accounting-1.pdf",
+  "title": "National Insurance (Financial and Accounting) Regulations, 1996",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://www.nissvg.org/wp-content/uploads/NIS-Recip-Agreement-Canada-1.pdf",
+  "title": "National Insurance (Reciprocal Arrangements) (Canada) Order, 1998",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://www.nissvg.org/wp-content/uploads/NIS-Registration-1.pdf",
+  "title": "National Insurance(Registration) Regulations",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://www.nissvg.org/wp-content/uploads/NIS-Ricip-Agreement-CARICOM-1.pdf",
+  "title": "National Insurance (Reciprocal Arrangements) (CARI COM) Order, 1999",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://www.nissvg.org/wp-content/uploads/Benefit-Amendment-2013-1.pdf",
+  "title": "National Insurance: NIS Regulations Amended 2013 Benefit Amendment",
+  "reason": "no usable text layer (8 pages, 0 characters): page scans, OCR not yet done or unreadable"
+ },
+ {
+  "source": "https://www.nissvg.org/wp-content/uploads/Contribution-Amendment-2013-1.pdf",
+  "title": "National Insurance: Contribution Amendment",
+  "reason": "no usable text layer (2 pages, 0 characters): page scans, OCR not yet done or unreadable"
+ },
+ {
+  "source": "https://www.nissvg.org/wp-content/uploads/Employment-Injury-Amendment-2013-1.pdf",
+  "title": "National Insurance: Employment Injury Amendment",
+  "reason": "no usable text layer (2 pages, 0 characters): page scans, OCR not yet done or unreadable"
+ },
+ {
+  "source": "https://www.nissvg.org/wp-content/uploads/Financial-and-Accounting-Amendement-2013-1.pdf",
+  "title": "National Insurance: Financial and Accounting Amendment",
+  "reason": "no usable text layer (1 pages, 0 characters): page scans, OCR not yet done or unreadable"
+ },
+ {
+  "source": "https://www.nissvg.org/wp-content/uploads/Persons-Abroad-Voluntary-Cont-Amendment-2013-1.pdf",
+  "title": "National Insurance: Persons Abroad & Voluntary Contributors Amendment",
+  "reason": "no usable text layer (3 pages, 0 characters): page scans, OCR not yet done or unreadable"
+ },
+ {
+  "source": "http://faolex.fao.org/docs/pdf/stv137162.pdf",
+  "title": "National Emergency and Disaster Management Act, 2006",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://ntrc.vc/docs/legislations/telecom_act_2001_SRO_NO_11.pdf",
+  "title": "Telecommunications Act (Cap 418) of the Revised Laws of St. Vincent and the Grenadines of 2009",
+  "reason": "the Act number in the text (No. 1 of 2001) is not of the title's year"
+ },
+ {
+  "source": "https://ntrc.vc/docs/legislations/USF%20Fund%20Contribution.pdf",
+  "title": "Telecommunications (Universal Service Fund Contribution) Order 2017 (No. 4 of 2017)",
+  "reason": "no usable text layer (3 pages, 0 characters): page scans, OCR not yet done or unreadable"
+ },
+ {
+  "source": "https://ntrc.vc/docs/legislations/Telecommunications_Fees_Amendment_Regulations.pdf",
+  "title": "Telecommunications (Fees Amendment) 2008 (No. 10 of 2008)",
+  "reason": "another copy of this instrument is used (a longer one)"
+ },
+ {
+  "source": "https://ntrc.vc/docs/legislations/Licence_classification_2002_SRO_NO_14.pdf",
+  "title": "Telecommunications (Licencing Classification) Regulations 2002 (No. 14 of 2002)",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "http://ntrc.vc/setup/docs/legislations/SVG_Electronic_Transactions_Act_2015.pdf",
+  "title": "Electronic Transactions Act 2015",
+  "reason": "another copy of this instrument is already in the record"
+ },
+ {
+  "source": "https://www.ecsrc.com/files/documents/Securities%20Act/SVG-Act_No_12_Securities_Act_2021_17082021.pdf",
+  "title": "Securities Act",
+  "reason": "not fetched (HTTP 404)"
+ },
+ {
+  "source": "https://www.ecsrc.com/files/documents/Investment%20Funds%20Act/SVG_ECCBLIB_1074035_v1_Investment_Funds__Act_2021_Saint_Vincent_and_the_Grenadines.pdf",
+  "title": "Investment Funds Act",
+  "reason": "not fetched (HTTP 404)"
+ },
+ {
+  "source": "https://www.ecsrc.com/files/documents/ECSRC%20Agreement%20Act/SVG_ECCBLIB_1074042_v1_Eastern_Caribbean_Securities_Regulatory_Agreement_Act_2021_Saint_Vincent_and_the_Grenadines_.pdf",
+  "title": "ECSRC Agreement Act",
+  "reason": "not fetched (HTTP 404)"
+ },
+ {
+  "source": "https://education.gov.vc/education/images/PDF/education_act_2006.pdf",
+  "title": "Education Act 2006",
+  "reason": "another copy of Cap. 202 is already in the record"
+ },
+ {
+  "source": "https://pmoffice.gov.vc/pmoffice/images/stories/PDF/Letter_dd_61022_to_UNFCCC_RE_THE_PARTICIPATION_OF_THE_REPUBLIC_OF_CHINA_TAIWAN_IN_THE_UNFCCC_AND_ITS_ACTIVITIES_1.pdf",
+  "title": "Letter to the Executive Secretary, UNFCCC RE the Participation of the Republic of China (Taiwan) in the UNFCCC and it's Activities",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://customs.gov.vc/downloads/SRO_VAT_AND_VEHICLE SURCHARGE AMENDMENTS 2018.pdf",
+  "title": "Download",
+  "reason": "no usable text layer (5 pages, 0 characters): page scans, OCR not yet done or unreadable"
+ },
+ {
+  "source": "https://customs.gov.vc/downloads/act-control-and-management.pdf",
+  "title": "Customs (Control and Management) Act, 1999 (Act No. 14 of 1999)",
+  "reason": "another copy of Cap. 422 is already in the record"
+ },
+ {
+  "source": "https://customs.gov.vc/downloads/act-cust-reg-cap302.pdf",
+  "title": "Customs Regulations",
+  "reason": "Cap. 302 of an earlier Revised Edition (the text says so), not the 2009 edition; its chapter number is not a 2009 chapter number"
+ },
+ {
+  "source": "https://customs.gov.vc/downloads/act-excise-tax-ch429.pdf",
+  "title": "Excise Act (Act No. 8 of 1933)",
+  "reason": "another copy of Cap. 429 is already in the record"
+ },
+ {
+  "source": "https://customs.gov.vc/downloads/act-vat.pdf",
+  "title": "Value Added Tax Act, 2006 (Act No. 25 of 2006)",
+  "reason": "another copy of Cap. 445 is already in the record"
+ },
+ {
+  "source": "https://customs.gov.vc/downloads/act-yacht-licenses.pdf",
+  "title": "Yacht Licence (Amendment) Act, — 1992 (Act No. 33 of 1992)",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://www.nissvg.org/wp-content/uploads/NIS-Contributions-1.pdf",
+  "title": "National Insurance (Contribution) Regulations. 37 [Issue 1/2009",
   "reason": "made in or after 2009 and no day found in the text"
  }
 ]

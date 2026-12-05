@@ -10,6 +10,7 @@ characters via pypdfium2, producer). Re-runnable; STOP file in ~/Documents/vcfle
 import hashlib, json, os, re, sys, time, urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import acquire as A
+A_replace = A.replace_retry
 import acquire2 as A2
 import pymupdf
 
@@ -66,7 +67,7 @@ def fetch_all(cat, got, fp, tag):
                 rec.update(pages=0, chars=-1)
             rec.update(file="leg/pdf/" + h[:16] + ".pdf", sha256=h)
         got[key] = rec
-        json.dump(got, open(fp + ".tmp", "w", encoding="utf8"), ensure_ascii=False, indent=0); os.replace(fp + ".tmp", fp)
+        json.dump(got, open(fp + ".tmp", "w", encoding="utf8"), ensure_ascii=False, indent=0); A_replace(fp + ".tmp", fp)
         A.log(f"{tag} {i + 1}/{len(cat)} {st} {rec.get('pages')}p {rec.get('chars')}ch {c['title'][:60]}")
 
 
