@@ -273,7 +273,15 @@ def clean_title(t):
 
 def plan_subs(caps, rows):
     for s in SUBS:
-        base = caps.get(s["cap"], {}).get("row", {}).get("folder") or f"laws/cap-{s['cap']}-{slug(s['capname'])}"
+        head = "\n".join(t for _, t in s["files"])[:5000]
+        parent = caps.get(s["cap"], {}).get("row", {}).get("folder") or next(
+            (f for f in MAIN_DIRS if f.startswith(f"laws/cap-{s['cap']}-") and f.count("/") == 1), None)
+        if "2009" not in head + s["title"]:
+            HELD.append((s["src"], s["title"], f"subsidiary legislation under Cap. {s['cap'].upper()}: the text does not show "
+                                               "that it is the 2009 Revised Edition (1990 chapter numbers differ)")); continue
+        if not parent:
+            HELD.append((s["src"], s["title"], f"subsidiary legislation under Cap. {s['cap'].upper()}, a chapter not yet in the record")); continue
+        base = parent
         folder = f"{base}/subsidiary/{slug(re.sub(r',?\s*(?:19|20)\d\d$', '', s['name']))}"
         y = re.search(r"((?:19|20)\d\d)\s*$", clean_title(s["title"]))
         d, basis = EDITION, "1 January 2009: printed under its chapter in the Revised Edition 2009, which states the laws in operation on that day"
@@ -385,7 +393,7 @@ def plan(have, idx, table):
                 continue
             amends = [(int(a[1] or a[3]), int(a[2] or a[4]), "act" if a[1] else "sro") for a in AMEND.findall(head[:4000])]
             last = max(amends, key=lambda x: (x[1], x[2] == "act")) if amends else None
-            if r["source"] == "faolex.fao.org" and (last is None or last[1] <= 1990):
+            if (last is None or last[1] <= 1990) and "2009" not in head[:5000] + title:
                 HELD.append((src, title, f"Cap. {cap}: a chapter text whose edition (1990 or 2009) cannot be told from it")); continue
             d, basis = EDITION, ("1 January 2009: the Revised Edition 2009 states the laws in operation on that day; "
                                  "the chapter lists its amending laws, and its text is the revised text")
@@ -542,7 +550,7 @@ def plan(have, idx, table):
         key = words_key(folder.rsplit("/", 1)[1])
         twin = next((f for f in list(MAIN_DIRS) + [x["folder"] for x in rows]
                      if f.count("/") == 2 and f.rsplit("/", 1)[0] == folder.rsplit("/", 1)[0] and words_key(f.rsplit("/", 1)[1]) == key), None)
-        if folder in MAIN_DIRS and not consolidated:
+        if (folder in MAIN_DIRS or any(x["folder"] == folder for x in rows)) and not consolidated:
             HELD.append((src, title, f"another copy of this instrument is already in the record ({folder})")); continue
         if twin and twin != folder and (not n or not re.match(r"\d{3}-", twin.rsplit("/", 1)[1])):
             HELD.append((src, title, f"another copy of this instrument is already taken ({twin})")); continue

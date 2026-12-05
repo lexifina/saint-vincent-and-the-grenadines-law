@@ -9,7 +9,7 @@ The law of Saint Vincent and the Grenadines as a git history: one file per secti
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Saint Vincent and the Grenadines' national law, which global-law reads at `saint-vincent-and-the-grenadines/national/acts/`.
 
-**What is in it now:** the Saint Vincent Constitution Order 1979 (S.I. 1979/916) as made; 51 chapters of the Laws of Saint Vincent and the Grenadines, Revised Edition 2009, under `laws/`; 53 Acts as passed under `acts/` and 63 statutory rules and orders under `statutory-rules-and-orders/`. The newest version took effect on 2026-11-26. [STRUCTURE.md](STRUCTURE.md) gives the layout and the dating rules; [`data/held.json`](data/held.json) lists the 268 texts found but not taken, with the reason for each.
+**What is in it now:** the Saint Vincent Constitution Order 1979 (S.I. 1979/916) as made; 51 chapters of the Laws of Saint Vincent and the Grenadines, Revised Edition 2009, under `laws/`; 55 Acts as passed under `acts/` and 66 statutory rules and orders under `statutory-rules-and-orders/`. The newest version took effect on 2026-11-26. [STRUCTURE.md](STRUCTURE.md) gives the layout and the dating rules; [`data/held.json`](data/held.json) lists the 338 texts found but not taken, with the reason for each.
 
 Each part is a folder, one file per section or paragraph: `constitution/sec-010.md` is section 10 of the Constitution, protection of freedom of expression; `transitional/transitional-13.md` is transitional paragraph 13; `order/articles.md` holds the Order's three articles.
 

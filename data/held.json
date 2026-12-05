@@ -392,7 +392,7 @@
  {
   "source": "https://faolex.fao.org/docs/pdf/stv225917.pdf",
   "title": "Imported Aerated Waters (Special Levy) Act (Act No. 23 of 1983)",
-  "reason": "Cap. 434: a chapter text whose edition (1990 or 2009) cannot be told from it"
+  "reason": "another copy of Cap. 434 is already in the record"
  },
  {
   "source": "https://faolex.fao.org/docs/pdf/stv225984.pdf",
@@ -566,22 +566,22 @@
  },
  {
   "source": "https://ntrc.vc/docs/legislations/telecom_act_2001_SRO_NO_11.pdf",
-  "title": "Telecommunications Act (Cap 418) of the Revised Laws of St. Vincent and the Grenadines of 2009",
-  "reason": "the Act number in the text (No. 1 of 2001) is not of the title's year"
+  "title": "Telecommunications and Act, 2000 (Act No. 1 of 2001)",
+  "reason": "no in-force day found"
  },
  {
   "source": "https://ntrc.vc/docs/legislations/Telecommunications_Fees_Amendment_Regulations.pdf",
-  "title": "Telecommunications (Fees Amendment) 2008 (No. 10 of 2008)",
+  "title": "Telecommunications (Fees) (Amendment) Regulations 2008",
   "reason": "another copy of this instrument is already in the record"
  },
  {
   "source": "https://ntrc.vc/docs/legislations/Licence_classification_2002_SRO_NO_14.pdf",
-  "title": "Telecommunications (Licencing Classification) Regulations 2002 (No. 14 of 2002)",
+  "title": "Telecommunications (Licence Classification) Notice, 2002",
   "reason": "no in-force day found"
  },
  {
   "source": "http://ntrc.vc/setup/docs/legislations/SVG_Electronic_Transactions_Act_2015.pdf",
-  "title": "Electronic Transactions Act 2015",
+  "title": "Electronic Transactions Act, 2015 (Act No. 6 of 2015)",
   "reason": "another copy of this instrument is already in the record (acts/2015/006-electronic-transactions-act-2015)"
  },
  {
@@ -652,7 +652,7 @@
  {
   "source": "http://www.gov.vc/contentmanager/articlefiles/2611-Employers%20and%20Servants%20Act.pdf",
   "title": "Employers and Servants Act",
-  "reason": "another copy of Cap. 145 is already in the record"
+  "reason": "Cap. 145: a chapter text whose edition (1990 or 2009) cannot be told from it"
  },
  {
   "source": "http://www.gov.vc/contentmanager/articlefiles/2611-Employment%20of%20Foreign%20Nationals%20_empted%20persons_%20order.pdf",
@@ -667,7 +667,7 @@
  {
   "source": "http://www.gov.vc/contentmanager/articlefiles/2611-Recruiting%20of%20Workers%20Act.pdf",
   "title": "Recruiting of Workers Act",
-  "reason": "another copy of Cap. 151 is already in the record"
+  "reason": "Cap. 151: a chapter text whose edition (1990 or 2009) cannot be told from it"
  },
  {
   "source": "http://www.gov.vc/contentmanager/articlefiles/2611-Recruiting%20of%20Workers%20Regulations.pdf",
@@ -677,7 +677,7 @@
  {
   "source": "http://www.gov.vc/contentmanager/articlefiles/2611-Trade%20Unions%20Act%20Cap%20154.pdf",
   "title": "Trade Union Act",
-  "reason": "another copy of Cap. 154 is already in the record"
+  "reason": "Cap. 154: a chapter text whose edition (1990 or 2009) cannot be told from it"
  },
  {
   "source": "http://www.gov.vc/contentmanager/articlefiles/2611-Wages%20Council%20_Sugar%20Industry_%20Order%20Booklet%206.pdf",
@@ -1338,5 +1338,355 @@
   "source": "http://customs.gov.vc/downloads/Tourist%20Duty_Free_Shopping_Act.pdf",
   "title": "Tourist (Duty Free) Shopping Act, 1999 (Act No. 16 of 1999)",
   "reason": "another copy of Cap. 442 is already in the record"
+ },
+ {
+  "source": "https://fsasvg.com/wp-content/uploads/2024/11/Cooperatives-Societies-Act.pdf",
+  "title": "Cooperatives-Societies-Act",
+  "reason": "no usable text layer (0 pages, -1 characters): page scans, OCR not yet done or unreadable"
+ },
+ {
+  "source": "https://fsasvg.com/wp-content/uploads/2024/11/International-Insurance-Act-Cap-307.pdf",
+  "title": "International Insurance (Amendment and Consolidation) Act, 1998 (Act No. 13 of 1998)",
+  "reason": "another copy of Cap. 307 is already in the record"
+ },
+ {
+  "source": "https://fsasvg.com/wp-content/uploads/2024/11/International-Trusts-SRO-2004-FEES-1.pdf",
+  "title": "International-Trusts-SRO-2004-FEES-1",
+  "reason": "no usable text layer (1 pages, 0 characters): page scans, OCR not yet done or unreadable"
+ },
+ {
+  "source": "https://fsasvg.com/wp-content/uploads/2024/11/S.-R-O-No.-45-Co-operative-Societies-Regulations-2023-29th-December-2023.pdf",
+  "title": "Co-operative Societies Regulations 2023",
+  "reason": "another copy of this instrument is already in the record (statutory-rules-and-orders/2023/co-operative-societies-regulations-2023)"
+ },
+ {
+  "source": "https://ntrc.vc/Annex%20D%20-%20International%20electronic%20communications%20access%20to%20essential%20facilities%20at%20Cable%20Landing%20Stations%20regulations.pdf",
+  "title": "Annex D - International electronic communications access to essential facilities at Cable Landing Stations regulations",
+  "reason": "no usable text layer (20 pages, 0 characters): page scans, OCR not yet done or unreadable"
+ },
+ {
+  "source": "http://www.ntrc.vc:80/consultation/Licensing%20and%20Authorisation%20Regulations%20241105%20Consultation.pdf",
+  "title": "– TELECOMMUNICATIONS (LICENSING AND AUTHORISATION) REGULATIONS 200 [-]. Interpretation 2. In these Regulations",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://ntrc.vc/docs/about/telecom_act_2001_SRO_NO_1.pdf",
+  "title": "Telecommunications and Act, 2000 (Act No. 1 of 2001)",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://www.ntrc.vc/docs/consultations/Amend%20Telecom%20Fees%20Regs/Cover%20Page%20-%20Comment%20on%20Comment%20-Revised%20Telecommunicaitons%20Fees%20Regulations%20Consultation%20220213.pdf",
+  "title": "Cover Page - Comment on Comment -Revised Telecommunicaitons Fees Regulations Consultation 220213",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://www.ntrc.vc/docs/consultations/Amend%20Telecom%20Fees%20Regs/ECTEL_%20Flow_Response_Fees%20Regulation_Satellite%20Services_January%2012_%202022.pdf",
+  "title": "ECTEL Flow Response Fees Regulation Satellite Services January 12 2022",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://ntrc.vc/docs/consultations/Comments%20on%20the%20Draft%20Regulatory%20Instruments/Digicel%20comments%20on%20proposed%20new%20Regulations%20on%20Electronic%20Communciations.pdf",
+  "title": "Digicel comments on proposed new Regulations on Electronic Communciations",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://ntrc.vc/docs/consultations/Comments%20on%20the%20Draft%20Regulatory%20Instruments/Green%20Dot%20Comments%20on%20Regulations.pdf",
+  "title": "Green Dot Comments on Regulations",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://www.ntrc.vc/docs/consultations/Digicel-comments-on-dispute-resolution-regulations.pdf",
+  "title": "Digicel-comments-on-dispute-resolution-regulations",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://www.ntrc.vc/docs/consultations/Draft%20EC%20bill%20revised%202/Digicel-response-ECTEL-roaming-regulation-consultation.pdf",
+  "title": "Digicel-response-ECTEL-roaming-regulation-consultation",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://www.ntrc.vc/docs/consultations/Draft%20EC%20bill%20revised%202/FLOW-Response-ECTEL-proposed-roaming-services-legislation-and-Regulation.pdf",
+  "title": "FLOW-Response-ECTEL-proposed-roaming-services-legislation-and-Regulation",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://www.ntrc.vc/docs/consultations/Draft%20EC%20Bill%20Revised/Electronic%20Communications%20(Dispute%20Resolution)%20Regulations%20Consultation%204%207%2016.pdf",
+  "title": "Electronic Communications (Dispute Resolution) Regulations Consultation 4 7 16",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://www.ntrc.vc/docs/consultations/Electronic%20Communications%20%28Quality%20of%20Service%29%20Regulations/Comments/Affordable%20Island%20Communication%20Inc-%20Comments%20on%20Revised%20and%20Updated%20Electronic%20Communications%20%28Quality%20of%20Service%29%20Regulations%20April%203%202023.pdf",
+  "title": "Affordable Island Communication Inc- Comments on Revised and Updated Electronic Communications (Quality of Service) Regulations April 3 2023",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://www.ntrc.vc/docs/consultations/Electronic%20Communications%20(Quality%20of%20Service)%20Regulations/Comments/Affordable%20Island%20Communication%20Inc-%20Comments%20on%20Revised%20and%20Updated%20Electronic%20Communications%20(Quality%20of%20Service)%20Regulations%20April%203%202023.pdf",
+  "title": "Affordable Island Communication Inc- Comments on Revised and Updated Electronic Communications (Quality of Service) Regulations April 3 2023",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://www.ntrc.vc/docs/consultations/Electronic%20Communications%20%28Quality%20of%20Service%29%20Regulations/Comments/Cable%20%26%20Wireless%20%28FLOW%29%20Response%20to%20ECTEL%20on%20Revised%20and%20Updated%20Electronic%20Communications%20QOS%20Regulations%20March%203%202023.pdf",
+  "title": "Cable & Wireless (FLOW) Response to ECTEL on Revised and Updated Electronic Communications QOS Regulations March 3 2023",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://www.ntrc.vc/docs/consultations/Electronic%20Communications%20(Quality%20of%20Service)%20Regulations/Comments/Cable%20%26%20Wireless%20(FLOW)%20Response%20to%20ECTEL%20on%20Revised%20and%20Updated%20Electronic%20Communications%20QOS%20Regulations%20March%203%202023.pdf",
+  "title": "Cable & Wireless (FLOW) Response to ECTEL on Revised and Updated Electronic Communications QOS Regulations March 3 2023",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://www.ntrc.vc/docs/consultations/Electronic%20Communications%20%28Quality%20of%20Service%29%20Regulations/Comments/DIGICEL%20Response%20to%20ECTEL%20Consultation%20on%20QOS%20Regulations%203rd%20April%202023.pdf",
+  "title": "DIGICEL Response to ECTEL Consultation on QOS Regulations 3rd April 2023",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://www.ntrc.vc/docs/consultations/Electronic%20Communications%20(Quality%20of%20Service)%20Regulations/Comments/DIGICEL%20Response%20to%20ECTEL%20Consultation%20on%20QOS%20Regulations%203rd%20April%202023.pdf",
+  "title": "DIGICEL Response to ECTEL Consultation on QOS Regulations 3rd April 2023",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://www.ntrc.vc/docs/consultations/Electronic%20Communications%20%28Quality%20of%20Service%29%20Regulations/Comments/NTRC%20Saint%20Lucia%20-%20Comments%20on%20Public%20Consultation%20on%20Revised%20and%20Updated%20QoS%20Regulations.pdf",
+  "title": "NTRC Saint Lucia - Comments on Public Consultation on Revised and Updated QoS Regulations",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://www.ntrc.vc/docs/consultations/Electronic%20Communications%20(Quality%20of%20Service)%20Regulations/Comments/NTRC%20Saint%20Lucia%20-%20Comments%20on%20Public%20Consultation%20on%20Revised%20and%20Updated%20QoS%20Regulations.pdf",
+  "title": "NTRC Saint Lucia - Comments on Public Consultation on Revised and Updated QoS Regulations",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://ntrc.vc/docs/consultations/new%20instruments%20notes/Explanatory%20note_Consumer%20Protection%20Regulation%20-%20Feb%2023%202016.pdf",
+  "title": "Explanatory note Consumer Protection Regulation - Feb 23 2016",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://www.ntrc.vc/docs/consultations/NTRC-SVG-Dispute-resolution-regulations-consultation.pdf",
+  "title": "NTRC-SVG-Dispute-resolution-regulations-consultation",
+  "reason": "no usable text layer (5 pages, 0 characters): page scans, OCR not yet done or unreadable"
+ },
+ {
+  "source": "https://www.ntrc.vc/docs/icode784/2023/Rules-%20iCode784%20Competition%202023-%20Open%20Categories.pdf",
+  "title": "Rules- iCode784 Competition 2023- Open Categories",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "http://www.ntrc.vc/docs/icode784/2023/Rules-%20iCode784%20Competition%202023-%20Secondary%20Categories.pdf",
+  "title": "Rules- iCode784 Competition 2023- Secondary Categories",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://www.ntrc.vc/docs/icode784/2025/iCode784%20Rules%20-%20Mobile%20App.pdf",
+  "title": "iCode784 Rules - Mobile App",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://www.ntrc.vc/docs/icode784/2025/iCode784%20Rules%20-%20Open.pdf",
+  "title": "iCode784 Rules - Open",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://www.ntrc.vc/docs/icode784/2025/iCode784%20Rules%20-%20Robotics.pdf",
+  "title": "iCode784 Rules - Robotics",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://www.ntrc.vc/docs/icode784/Rules-%20iCode784%20Competition%202021.pdf",
+  "title": "Rules- iCode784 Competition 2021",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "https://www.ntrc.vc/docs/icode784/Rules-iCode784Competition2022-Open.pdf",
+  "title": "Rules-iCode784Competition2022-Open",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://www.ntrc.vc/docs/icode784/Rules-iCode784Competition2022-Secondary.pdf",
+  "title": "Rules-iCode784Competition2022-Secondary",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "http://ntrc.vc/docs/legislations/Arrangement%20of%20Order.pdf",
+  "title": "Arrangement of Order",
+  "reason": "no usable text layer (3 pages, 0 characters): page scans, OCR not yet done or unreadable"
+ },
+ {
+  "source": "https://www.ntrc.vc/docs/mnp/ECTEL%20MNP%20Consumer%20Code%20Only%20-SVG.pdf",
+  "title": "ECTEL MNP Consumer Code Only -SVG",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://www.ntrc.vc/docs/numbering/Numbering_Regulations.pdf",
+  "title": "Telecommunications (Numbering) Regulations 2008",
+  "reason": "another copy of this instrument is already taken (statutory-rules-and-orders/2008/011-telecommunications-numbering-regulations-2008)"
+ },
+ {
+  "source": "http://ntrc.vc:80/docs/spectrum%20management/telecom_act_2001_SRO_NO_1.pdf",
+  "title": "Telecommunications and Act, 2000 (Act No. 1 of 2001)",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "http://ntrc.vc/docs/usf/Universal_Service_Fund_regulations_1-1.pdf",
+  "title": "Telecommunications (Universal Service Fund) Regulations 2008",
+  "reason": "another copy of this instrument is already taken (statutory-rules-and-orders/2008/045-telecommunications-universal-service-fund-regulations-2008)"
+ },
+ {
+  "source": "http://ntrc.vc/docs/usf/Universal_Service_Fund_regulations_20110418.pdf",
+  "title": "Telecommunications (Universal Service Fund) Regulations 2008",
+  "reason": "another copy of this instrument is already taken (statutory-rules-and-orders/2008/045-telecommunications-universal-service-fund-regulations-2008)"
+ },
+ {
+  "source": "http://www.ntrc.vc:80/regulations/Numbering_Regulations.pdf",
+  "title": "Telecommunications (Numbering) Regulations 2008",
+  "reason": "another copy of this instrument is already taken (statutory-rules-and-orders/2008/011-telecommunications-numbering-regulations-2008)"
+ },
+ {
+  "source": "http://www.ntrc.vc:80/regulations/telecom_act%202001%20SRO%20NO%201.pdf",
+  "title": "Telecommunications and Act, 2000 (Act No. 1 of 2001)",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "http://www.ntrc.vc:80/regulations/telecom_act.pdf",
+  "title": "Telecommunications and Act, 2000 (Act No. 1 of 2001)",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "http://www.ntrc.vc:80/rules%20for%20logo%20competition.pdf",
+  "title": "rules for logo competition",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://ntrc.vc/setup/docs/usf/Universal_Service_Fund_regulations_20110418.pdf",
+  "title": "Telecommunications (Universal Service Fund) Regulations 2008",
+  "reason": "another copy of this instrument is already taken (statutory-rules-and-orders/2008/045-telecommunications-universal-service-fund-regulations-2008)"
+ },
+ {
+  "source": "https://ntrc.vc/setup/docs/usf/USF_contribution_order20110418.pdf",
+  "title": "Telecommunications (Universal Service Fund Contribution) Order 2008",
+  "reason": "another copy of this instrument is already in the record (statutory-rules-and-orders/2008/telecommunications-universal-service-fund-contribution-order-2008)"
+ },
+ {
+  "source": "https://ntrc.vc/wp-content/uploads/2015/05/Brian_Lloyd_response_Amateur_Radio_Regulations.pdf",
+  "title": "Brian Lloyd response Amateur Radio Regulations",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://ntrc.vc/wp-content/uploads/2015/05/Revised_Retail_Tariff_Regulations.pdf",
+  "title": "Revised Retail Tariff Regulations",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://www.ntrc.vc/wp-content/uploads/2023/02/Extension-Notice-Consultation-on-Revised-and-Update-Electronic-Communicaitons-Quality-of-Service-Regulations-230223.pdf",
+  "title": "Extension-Notice-Consultation-on-Revised-and-Update-Electronic-Communicaitons-Quality-of-Service-Regulations-230223",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "https://www.ntrc.vc/wp-content/uploads/2023/03/Second-Extension-Notice-Consultation-on-Revised-and-Update-Electronic-Communicaitons-Quality-of-Service-Regulations-230314-final-Ver-2.0.pdf",
+  "title": "Second-Extension-Notice-Consultation-on-Revised-and-Update-Electronic-Communicaitons-Quality-of-Service-Regulations-230314-final-Ver-2.0",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "http://www.oas.org/juridico/PDFs/mesicic4_svg_aud_act.pdf",
+  "title": "Audit Act 2005 (Act No. 29 of 2005)",
+  "reason": "another copy of this instrument is already in the record"
+ },
+ {
+  "source": "http://www.oas.org:80/juridico/PDFs/mesicic4_svg_civ_soc_org_act_05.pdf",
+  "title": "Civil Society Organisations Act",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "http://www.oas.org/juridico/PDFs/mesicic4_svg_fre_info_act_03.pdf",
+  "title": "mesicic4 svg fre info act 03",
+  "reason": "another copy of this instrument is already in the record"
+ },
+ {
+  "source": "http://www.oas.org/juridico/english/mesicic3_svg_adm.pdf",
+  "title": "Finance Administration Act, 2004 (Act No. 28 of 2004)",
+  "reason": "another copy of this instrument is already in the record"
+ },
+ {
+  "source": "http://www.oas.org/juridico/english/mesicic3_svg_audit.pdf",
+  "title": "Audit Act 2005 (Act No. 29 of 2005)",
+  "reason": "another copy of this instrument is already in the record"
+ },
+ {
+  "source": "http://www.oas.org/juridico/english/mesicic3_svg_collection.pdf",
+  "title": "Provisional Collection of Taxes Act",
+  "reason": "Cap. 317: a chapter text whose edition (1990 or 2009) cannot be told from it"
+ },
+ {
+  "source": "http://www.oas.org/juridico/english/mesicic3_svg_companies.pdf",
+  "title": "Companies Act, 1994",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "http://www.oas.org/juridico/english/mesicic3_svg_criminal.pdf",
+  "title": "Criminal Code",
+  "reason": "Cap. 124: a chapter text whose edition (1990 or 2009) cannot be told from it"
+ },
+ {
+  "source": "http://www.oas.org/juridico/english/mesicic3_svg_income.pdf",
+  "title": "Income Tax Act",
+  "reason": "Cap. 312: a chapter text whose edition (1990 or 2009) cannot be told from it"
+ },
+ {
+  "source": "http://www.oas.org:80/juridico/mla/en/vct/en_vct-int-text-const.pdf",
+  "title": "Saint Vincent Constitution Order 1979",
+  "reason": "a copy of the Constitution, which is already in the record (constitution/)"
+ },
+ {
+  "source": "http://www.oas.org/JURIDICO/MLA/en/vct/en_vct-mla-law-ml_amend.pdf",
+  "title": "Proceeds of Crime and Money Laundering (Prevention) (Amendment) Act 2002",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "http://www.oas.org/JURIDICO/MLA/en/vct/en_vct-mla-law-ml_prevention.pdf",
+  "title": "Proceeds of Crime and Money Laundering (Prevention) Act, 2001 (Act No. 39 of 2001)",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "http://www.oas.org/juridico/PDFs/mesicic4_svg_civ_soc_ord_pub_serv_.pdf",
+  "title": "mesicic4 svg civ soc ord pub serv",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "http://www.oas.org/juridico/PDFs/mesicic4_svg_cod_pros.pdf",
+  "title": "mesicic4 svg cod pros",
+  "reason": "no usable text layer (32 pages, 0 characters): page scans, OCR not yet done or unreadable"
+ },
+ {
+  "source": "http://www.oas.org:80/juridico/PDFs/mesicic4_svg_const.pdf",
+  "title": "Saint Vincent Constitution Order 1979",
+  "reason": "a copy of the Constitution, which is already in the record (constitution/)"
+ },
+ {
+  "source": "http://www.oas.org/juridico/PDFs/mesicic4_svg_int_publ_life_bill.pdf",
+  "title": "Integrity in Public Life Act, 2004",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "http://www.oas.org/juridico/PDFs/mesicic4_svg_jud_leg_scr.pdf",
+  "title": "Judicial and Legal Service Commission Regulations, 1967",
+  "reason": "no in-force day found"
+ },
+ {
+  "source": "http://www.oas.org:80/juridico/PDFs/mesicic4_svg_man_guid_prep_case_file.pdf",
+  "title": "mesicic4 svg man guid prep case file",
+  "reason": "no usable text layer (112 pages, 0 characters): page scans, OCR not yet done or unreadable"
+ },
+ {
+  "source": "http://www.oas.org/juridico/PDFs/mesicic4_svg_natl_econ_soc_dvlp_plan.pdf",
+  "title": "mesicic4 svg natl econ soc dvlp plan",
+  "reason": "no Act or S.R.O. number found in the title or the text"
+ },
+ {
+  "source": "http://www.oas.org/juridico/PDFs/mesicic4_svg_natl_prosec_serv_med_prot.pdf",
+  "title": "mesicic4 svg natl prosec serv med prot",
+  "reason": "no usable text layer (10 pages, 0 characters): page scans, OCR not yet done or unreadable"
+ },
+ {
+  "source": "http://www.oas.org/juridico/PDFs/mesicic4_svg_prev_corr_bill.pdf",
+  "title": "Prevention of Corruption Act, Short Title 2004",
+  "reason": "no Act or S.R.O. number found in the title or the text"
  }
 ]
