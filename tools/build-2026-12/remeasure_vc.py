@@ -58,7 +58,8 @@ def main():
     sha = git('rev-parse', 'origin/main').strip() or git('rev-parse', 'main').strip()
     dirs = [d for d in git('ls-tree', '-r', '-d', '--name-only', sha, 'laws/', 'acts/').split('\n') if d]
     caps = sorted({int(m.group(1)) for d in dirs if (m := re.fullmatch(r'laws/cap-(\d{1,3})[a-z]?-[^/]+', d))})
-    cap_dirs = [d for d in dirs if re.fullmatch(r'laws/cap-[^/]+', d)]
+    own = {'/'.join(f.split('/')[:2]) for f in git('ls-tree', '-r', '--name-only', sha, 'laws/').split() if '/subsidiary/' not in f}
+    cap_dirs = [d for d in dirs if re.fullmatch(r'laws/cap-[^/]+', d) and d in own]   # a chapter's own text, not only its subsidiary
     act_dirs = [d for d in dirs if re.fullmatch(r'acts/\d{4}/[^/]+', d)]
     held = len(cap_dirs) + len(act_dirs)
     notes = git('grep', '-h', '-o', '-E', r'\[(Chapter [0-9]{1,3}[A-Z]?[.,]? ?)+', sha, '--', 'laws/')
