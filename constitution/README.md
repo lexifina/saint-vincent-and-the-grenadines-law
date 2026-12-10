@@ -1,6 +1,6 @@
 # The Constitution of Saint Vincent and the Grenadines (Schedule 1 to the Saint Vincent Constitution Order 1979)
 
-Constitution · 1 versions, from 1979-10-27 (latest in force: 1979-10-27) · <https://www.legislation.gov.uk/uksi/1979/916/made>
+Constitution · 2 versions, from 1979-10-27 (latest in force: 1989-04-14) · <https://www.legislation.gov.uk/uksi/1979/916/made>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -38,7 +38,7 @@ Constitution · 1 versions, from 1979-10-27 (latest in force: 1979-10-27) · <ht
 | Section 30 | [sec-030.md](sec-030.md) | 0 |  |
 | Section 31 | [sec-031.md](sec-031.md) | 0 |  |
 | Section 32 | [sec-032.md](sec-032.md) | 0 |  |
-| Section 33 | [sec-033.md](sec-033.md) | 0 |  |
+| Section 33 | [sec-033.md](sec-033.md) | 1 | 1989-04-14 |
 | Section 34 | [sec-034.md](sec-034.md) | 0 |  |
 | Section 35 | [sec-035.md](sec-035.md) | 0 |  |
 | Section 36 | [sec-036.md](sec-036.md) | 0 |  |
@@ -98,7 +98,7 @@ Constitution · 1 versions, from 1979-10-27 (latest in force: 1979-10-27) · <ht
 | Section 90 | [sec-090.md](sec-090.md) | 0 |  |
 | Section 91 | [sec-091.md](sec-091.md) | 0 |  |
 | Section 92 | [sec-092.md](sec-092.md) | 0 |  |
-| Section 93 | [sec-093.md](sec-093.md) | 0 |  |
+| Section 93 | [sec-093.md](sec-093.md) | 1 | 1989-04-14 |
 | Section 94 | [sec-094.md](sec-094.md) | 0 |  |
 | Section 95 | [sec-095.md](sec-095.md) | 0 |  |
 | Section 96 | [sec-096.md](sec-096.md) | 0 |  |
@@ -111,3 +111,46 @@ Constitution · 1 versions, from 1979-10-27 (latest in force: 1979-10-27) · <ht
 | Section 103 | [sec-103.md](sec-103.md) | 0 |  |
 | Section 104 | [sec-104.md](sec-104.md) | 0 |  |
 | Section 105 | [sec-105.md](sec-105.md) | 0 |  |
+
+## Amendments
+
+The text in force is the Constitution as enacted with two amendments, both printed in the Laws of Saint Vincent and
+the Grenadines, Revised Edition 1990, Chapter 2 ("amended by Act 21 of 1986, Act 15 of 1988"), committed together
+with In-force 1989-04-14:
+
+- Section 33(1): fifteen constituencies, not thirteen (Saint Vincent Constitution Order (Amendment) Act, 1986, No. 21
+  of 1986). By section 33(7) it took effect with the consequential Constituency Boundaries Commission order, which
+  the Revised Edition gives as "Commencement: 14th April 1989".
+- Section 93(2): the proviso allowing Parliament to have registration refused on grounds of defence, public safety
+  or public order is gone, and paragraph (d) ends with a full stop (Act 15 of 1988). Its own commencement day was
+  not found.
+
+The Revised Edition's editorial changes ("Saint Vincent and the Grenadines" for "Saint Vincent", the definition of
+"Saint Vincent" dropped from section 105(1), "Commissions of Inquiry Act" for "Commissions of Enquiry Ordinance")
+are not applied.
+
+Not in effect, so not applied: Act 6 of 2010 (Constitution of Saint Vincent and the Grenadines (Amendment) Act;
+passed 4 March 2010, assented 10 March 2010, published 12 March 2010) changes section 33(1) to seventeen
+constituencies, but by section 33(7) it takes effect only with a Commission order consequential on it; none has come
+into effect, and the elections of 2010, 2015, 2020 and 2025 were held in fifteen constituencies.
+
+Checked on 2026-12-10, no other amendment: the House of Assembly's yearly lists of Acts for 1993 to 2025 name no
+other Act amending the Constitution (1991 and 1992 were not checked); the 2026 Gazettes (Vol. 159, Nos. 1 to 58)
+list none; the Constitution of Saint Vincent and the Grenadines (Amendment) Bill 2026 was deferred on 21 April and
+2 July 2026 and has not been passed. The Saint Vincent and the Grenadines Constitution Bill 2009 was rejected at the
+referendum of 25 November 2009. No Act has replaced appeals to Her Majesty in Council (section 99) with the
+Caribbean Court of Justice.
+
+Sources (read on 2026-12-10):
+
+- Laws of Saint Vincent and the Grenadines, Revised Edition 1990, Chapter 2, as published by the Organization of
+  American States: <http://www.oas.org/juridico/spanish/vct_res17.pdf>, read from the Internet Archive capture
+  <https://web.archive.org/web/20130203204304id_/http://www.oas.org/juridico/spanish/vct_res17.pdf>; sha256
+  `53ad16477b9a1265545c104f3415cc89a48bfe83edfdc5c4cca72828784e98bc` (3,375,895 bytes, 54 pages, an OCR of the
+  printed pages).
+- House of Assembly, Acts of 2010: <https://assembly.gov.vc/assembly/images/Acts/2010.pdf>; sha256
+  `ec4a51d3e3c5dcea1fcc06e04c7e6018d1c43b307b3d94f4f937d8148f407cb9` (92,518 bytes); the yearly lists are linked
+  from <https://assembly.gov.vc/assembly/index.php/acts-sp-1308988606>.
+- Ministry of Legal Affairs, 2026 Gazettes: <https://legal.gov.vc/legal/index.php/publications/62-2026-gazettes>.
+
+Rebuilt by `tools/constitution/append.py`.
