@@ -154,3 +154,5 @@ Sources (read on 2026-12-10):
 - Ministry of Legal Affairs, 2026 Gazettes: <https://legal.gov.vc/legal/index.php/publications/62-2026-gazettes>.
 
 Rebuilt by `tools/constitution/append.py`.
+
+Status notes (provisions of the Saint Vincent Constitution Order 1979 that are spent) are in [notes.json](notes.json).
